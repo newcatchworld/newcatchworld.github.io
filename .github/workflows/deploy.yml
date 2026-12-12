@@ -23,11 +23,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - id: pages
         uses: actions/configure-pages@v5
-      - run: npm ci
+      - run: npm install --no-audit --no-fund
       - run: npx eleventy
         env:
           # vide avec un nom de domaine personnalisé, "/nom-du-depot" sinon
