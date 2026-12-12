@@ -14,6 +14,10 @@
 }
 
 html { scroll-behavior: smooth; }
+
+/* Largeur des pages : comme l'ancien site, 80 % de l'écran sur ordinateur */
+.container { max-width: 100%; }
+@media (min-width: 992px) { .container { max-width: 80vw; } }
 body {
   background: var(--fond-page);
   color: var(--texte);
@@ -32,8 +36,9 @@ img { max-width: 100%; height: auto; }
 /* ---------- Barre de navigation ---------- */
 #navbar { background: var(--fond-barre); padding: 16px 0; position: relative; z-index: 10; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.brand { margin-right: 8px; }
 .brand img { height: 120px; width: auto; }
-.nav-zone { display: flex; align-items: center; gap: 1rem; flex: 1; justify-content: center; }
+.nav-zone { display: flex; align-items: center; flex: 1; justify-content: flex-start; margin-left: 16px; }
 .nav-menu, .nav-social, .footer-social { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; }
 .nav-menu a {
   display: block;
@@ -46,9 +51,9 @@ img { max-width: 100%; height: auto; }
   text-decoration: none;
 }
 .nav-menu a:hover, .nav-menu a.actif { color: var(--orange); }
-.nav-icone { background: none; border: 0; color: #fff; padding: 8px 14px; cursor: pointer; }
+.nav-icone { background: none; border: 0; color: #fff; padding: 8px; margin-left: 24px; cursor: pointer; }
 .nav-icone:hover { color: var(--orange); }
-.nav-social { margin-left: 1.5rem; }
+.nav-social { margin-left: 24px; }
 .nav-social a, .footer-social a { color: #fff; display: inline-flex; padding: 8px 12px; }
 .nav-social a:hover, .footer-social a:hover { color: var(--orange); }
 .nav-toggle { display: none; background: none; border: 0; padding: 10px; cursor: pointer; }
@@ -64,7 +69,8 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 991px) {
   .brand img { height: 70px; }
   .nav-toggle { display: block; }
-  .nav-zone { display: none; flex-basis: 100%; flex-direction: column; align-items: flex-start; padding-top: 10px; }
+  .nav-zone { display: none; flex-basis: 100%; flex-direction: column; align-items: flex-start; padding-top: 10px; margin-left: 0; }
+  .nav-icone { margin-left: 0; }
   .menu-ouvert .nav-zone { display: flex; }
   .nav-menu { flex-direction: column; align-items: flex-start; }
   .nav-social { margin-left: 0; }
