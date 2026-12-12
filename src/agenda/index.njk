@@ -1,0 +1,41 @@
+---
+layout: base.njk
+title: Évènements NCW à venir et à l'affiche
+permalink: /agenda/index.html
+---
+<div class="view">
+  <div class="container">
+    <h1 class="view-title">{{ title }}</h1>
+    <ul class="agenda-items" id="agenda">
+      {% for e in collections.contenu | evenements %}
+      <li class="agenda-item" data-date="{{ e.data.date | dateIso }}">
+        <a class="agenda-image" href="{{ e.url }}">{% if e.data.image %}<img src="{{ e.data.image }}" alt="{{ e.data.title }}" loading="lazy">{% endif %}</a>
+        <div>
+          <h2 class="agenda-titre"><a href="{{ e.url }}">{{ e.data.title }}</a></h2>
+          <p class="agenda-date"><span class="date">Le {{ e.data.date | dateCourte }}</span>{% if e.data.date | heure %} <span class="time">à {{ e.data.date | heure }}</span>{% endif %}</p>
+          {% if e.data.lieu %}<p class="metas"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7m0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5"/></svg> {{ e.data.lieu }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    <p id="agenda-vide" hidden>Aucun évènement à venir pour le moment.</p>
+    <p><button type="button" class="btn btn-ncw" id="voir-passes">Voir aussi les évènements passés</button></p>
+  </div>
+</div>
+<script>
+  (function () {
+    // Masque automatiquement les évènements déjà passés (la veille ou avant)
+    var hier = new Date(); hier.setDate(hier.getDate() - 1);
+    var limite = hier.toISOString().slice(0, 10);
+    var items = document.querySelectorAll('#agenda .agenda-item'), visibles = 0;
+    items.forEach(function (li) {
+      if (li.dataset.date && li.dataset.date.slice(0, 10) < limite) { li.classList.add('passe'); }
+      else { visibles++; }
+    });
+    if (!visibles) document.getElementById('agenda-vide').hidden = false;
+    document.getElementById('voir-passes').addEventListener('click', function () {
+      document.getElementById('agenda').classList.toggle('montrer-passes');
+      this.textContent = document.getElementById('agenda').classList.contains('montrer-passes') ? 'Masquer les évènements passés' : 'Voir aussi les évènements passés';
+    });
+  })();
+</script>

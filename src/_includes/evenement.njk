@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+<div class="view view-evenement">
+  <div class="container">
+    {% if image %}<p class="text-center"><img class="img-fluid evenement-image" src="{{ image }}" alt="{{ title }}"></p>{% endif %}
+    <h1 class="view-title">{{ title }}</h1>
+    {% if date %}
+    <p class="view-subtitle">
+      <span class="date">Le {{ date | dateCourte }}</span>{% if date | heure %} <span class="time">à {{ date | heure }}</span>{% endif %}
+    </p>
+    {% endif %}
+    {% if lieu %}
+    <p class="metas"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7m0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5"/></svg> {{ lieu }}</p>
+    {% endif %}
+  </div>
+  {% include "simple.njk" %}
+  {% include "sections.njk" %}
+  {% if adresse %}
+  <div class="container">
+    <address>{% for l in adresse | lignes %}{% if loop.first %}<strong>{{ l }}</strong>{% else %}<br>{{ l }}{% endif %}{% endfor %}</address>
+  </div>
+  {% endif %}
+</div>

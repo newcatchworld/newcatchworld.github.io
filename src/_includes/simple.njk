@@ -1,0 +1,45 @@
+{# Champs simples remplis depuis l'administration : fiche roster, texte d'actualité, présentation d'évènement #}
+{% if photo or prise_de_finition or ville_origine or carriere or palmares %}
+<div class="row-container container">
+  <div class="row-content">
+    <div class="row">
+      <div class="col col-12 col-lg-auto" style="--largeur: 50%">
+        <div class="col-content col-text">
+          {% if photo %}<p class="text-center"><img src="{{ photo }}" alt="{{ title }}" width="500"></p>{% endif %}
+        </div>
+      </div>
+      <div class="col col-12 col-lg-auto" style="--largeur: 50%">
+        <div class="col-content col-text">
+          {% if prise_de_finition %}<p><strong>Prise de Finition :</strong> {{ prise_de_finition }}</p>{% endif %}
+          {% if ville_origine %}<p><strong>Ville d'Origine :</strong> {{ ville_origine }}</p>{% endif %}
+          {% if carriere %}<p><strong>Carrière :</strong> {{ carriere }}</p>{% endif %}
+          {% if palmares %}<p><strong>Palmarès :</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+{% if biographie %}
+<div class="row-container container">
+  <div class="row-content">
+    <h2 class="row-title">Biographie</h2>
+    <div class="col-text">{{ biographie | safe }}</div>
+  </div>
+</div>
+{% endif %}
+{% for h in historique %}
+<div class="row-container container">
+  <div class="row-content">
+    {% if h.titre %}<h2 class="row-title">{{ h.titre }}</h2>{% endif %}
+    <div class="col-text">{{ h.texte | safe }}</div>
+  </div>
+</div>
+{% endfor %}
+{% if contenu %}
+<div class="row-container container">
+  <div class="row-content">
+    <div class="col-text">{{ contenu | safe }}</div>
+  </div>
+</div>
+{% endif %}

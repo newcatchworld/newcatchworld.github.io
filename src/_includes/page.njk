@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<div class="view">
+  {% if page.url != "/" %}
+  <div class="container"><h1 class="view-title">{{ title }}</h1></div>
+  {% endif %}
+  {% include "simple.njk" %}
+  {% include "sections.njk" %}
+</div>

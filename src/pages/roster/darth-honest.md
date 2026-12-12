@@ -1,0 +1,36 @@
+---
+title: Darth
+sections:
+- colonnes:
+  - largeur: 50
+    texte: |-
+      <p class="text-center"><img alt="Catch Attack - Darth Honest" height="545" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-7de6a686-51ed-4704-b27c-8760d5457aa3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy03ZGU2YTY4Ni01MWVkLTQ3MDQtYjI3Yy04NzYwZDU0NTdhYTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qn-dluj24cmguvC0Ta-taMccY_sp3MVznHmbgm26GDo" width="500"/></p>
+  - largeur: 50
+    texte: |-
+      <p class="text-center"><img alt="Ring Championship" height="135" src="/medias/images/ncw-championship.png" width="300"/>  <a href="/pages/championships/ring-world-championship.html">NCW Champion</a></p>
+      <p><strong>Prises de Finition :</strong> Samoan Driver / Diving Moonsault</p>
+      <p><strong>Carrière :</strong> 2025-...</p>
+      <p><strong>Palmarès :</strong></p>
+      <p>- NCW World Champion : 1 Fois</p>
+      <p>- Vainqueur de la mallette d'opportunitée 2026</p>
+- titre: BIOGRAPHIE
+  colonnes:
+  - texte: |-
+      <p>Darth Honest est un être mystérieux, avec une voix grave qui trahit pourtant… un humour débordant. Contrairement aux figures sombres classiques, il détruit ses adversaires autant avec ses prises qu’avec ses blagues. Son credo ? “Le côté obscur a des cookies… et moi j’ai des jeux de mots.”</p>
+      <p>Il aime taquiner ses adversaires, parfois même en plein match, en balançant des punchlines à chaque prise. Il peut ridiculiser son opposant juste avant de l’écraser au sol, rendant sa défaite encore plus humiliante.</p>
+- titre: Débuts en solo (2024-2025)
+  colonnes:
+  - texte: |-
+      <p>Darth Honest débute en 2024 avec une gimmick très originale : un mélange de maître Jedi et de Sith, mais avec une personnalité qui adore l’humour et les jeux de mots. Très vite, il devient un chouchou du public grâce à ses promos pleines de références geek et de punchlines absurdes.</p>
+      <p>Malgré son style humoristique, il prouve qu’il peut être sérieux dans le ring, remportant plusieurs victoires notables en début de carrière.</p>
+      <p>Darth Honest entre en rivalité amicale avec Granpita et Sora Knight, avec qui il forme un trio occasionnel. Ensemble, ils affrontent Les Anarchistes (Azazyel &amp; Bonono) et The Titorup dans un 6-Man Tag Team Match à Catchmania 2025, mais ils s’inclinent.<br/>
+      Cette défaite devient un moment marquant pour Darth, qui en fait même des blagues en interview, disant que « la Force l’avait abandonné ce soir-là ».</p>
+      <p>Darth apparaît comme l’un des premiers obstacles sérieux de Dan après Catchfest. Dès octobre 2025, il s’illustre dans plusieurs confrontations importantes, mais s’incline face à Dan à Uprising puis lors de Glory Storm 2025 dans un match pour le National Championship.</p>
+      <p>Malgré plusieurs tentatives pour détrôner le champion, Darth échoue de nouveau à Uprising Armageddon, puis une dernière fois lors de Revolution (13 décembre 2025).<br/>
+      Ces défaites successives renforcent sa réputation de challenger persistant mais malchanceux, cherchant toujours à renverser l’ordre établi.</p>
+- titre: Rivalité avec Dan (2026-...)
+  colonnes:
+  - texte: |-
+      <p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>
+      <p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d'après-match, interrompue par Dan avant même qu'elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu'ils auront plus souvent l'occasion de s'affronter sur le ring.</p>
+---

@@ -1,0 +1,37 @@
+---
+title: Granpita
+sections:
+- colonnes:
+  - largeur: 50
+    texte: |-
+      <p class="text-center"><img alt="Granpita" height="545" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-1aac59ce-9615-4a9b-88be-8e74d59f1371.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0xYWFjNTljZS05NjE1LTRhOWItODhiZS04ZTc0ZDU5ZjEzNzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.6GvLaSIOw4sDLCsAY50EoHAhoe0g9G-1OSJFnUanrOs" width="500"/></p>
+  - largeur: 50
+    texte: |-
+      <p><strong>Prise de Finition :</strong> Tombstone Piledriver</p>
+      <p><strong>Surnom :</strong> The Unbreakable Titan / Le Batman</p>
+      <p><strong>Carrière :</strong> 2024-...</p>
+      <p><strong>Palmarès :</strong></p>
+      <p>- King of the Ring 2026</p>
+      <p>- Television Champion : 2 Fois</p>
+      <p>- NCW Tag Team Champion : 1 Fois</p>
+      <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/granpita">TWITCH</a></p>
+- titre: Biographie
+  colonnes:
+  - texte: |-
+      <p>Catcheur expérimenté avec un style direct et brutal, Granpita est respecté pour sa résilience. Il a souvent défié les plus grands et se remet toujours debout après des défaites. Détestant le rose et les chats, il incarne une philosophie simple mais percutante, se concentrant uniquement sur ses performances. Mais adore qu'on le surnome Granpitou.</p>
+      <p>- Perd contre Dan pour le Ring World Title à Supreme Confrontation.</p>
+      <p>- Reconnu pour son style unique et ses commentaires acerbes envers les autres Superstars.</p>
+- titre: Débuts et Rivalité avec Antho et Twitch Champion (2024-2025)
+  colonnes:
+  - texte: |-
+      <p>Granpita fait ses débuts lors de Catch Attack Episode 01 (21 septembre 2024) dans un match par équipes. Il s’associe à Azazyel &amp; Dexter pour affronter The Titorup, Bonono, Dan &amp; Excess Ritalin.</p>
+      <p>Granpita entre dans une rivalité brutale avec Antho au début de l’année 2025. Le 30 janvier 2025 : Granpita bat Antho dans un match simple, confirmant sa supériorité dans ce duel. Le 4 février 2025 : Les deux s’affrontent dans un Ambulance Match / Qualification pour l’Elimination Chamber. Le combat est d’une violence extrême. Granpita remporte la victoire, envoyant Antho à l’hôpital. Antho subit une blessure à la tête et est déclaré inapte pour plusieurs semaines. De plus, la stipulation du match stipule que tant que Granpita sera champion Twitch, Antho ne pourra plus jamais concourir pour ce titre.</p>
+      <p>Granpita obtient une place dans le Men’s Elimination Chamber Match pour devenir challenger au National Championship. Granpita est éliminé par Bonono, qui remportera finalement le match. Malgré sa défaite, Granpita impressionne par sa puissance et son endurance dans l’environnement impitoyable de la Chamber.</p>
+      <p>Lors de Catchmania, Granpita participe à un 6-Man Tag Team Match aux côtés de Darth Honest &amp; Sora Knight, face aux Anarchistes (Azazyel &amp; Bonono) et The Titorup. Granpita et son équipe s’inclinent, offrant une grande victoire collective aux Anarchistes et Titorup.</p>
+- titre: Perte du titre et Alliance avec les Loubards (2025)
+  colonnes:
+  - texte: |-
+      <p>Ancien Twitch Champion, Granpita reste une figure centrale après Catchfest 2025. Il connaît une période instable à l’automne, alternant victoires de prestige et défaites douloureuses. Le 11 octobre à Glory Storm, il s’impose contre Sora Knight, confirmant son statut de main eventer crédible.</p>
+      <p>Fin novembre, sa carrière bascule lorsqu’il entre dans une rivalité violente avec Dan et Antho. Le 24 novembre à AfterShock, lui et R32 subissent une attaque sauvage de Dan &amp; Antho durant leur entrée, amorçant une feud majeure. Malgré cette hostilité constante, Granpita remporte une victoire décisive contre Rider le 11 décembre à Uprising, dans un match capital, avant de sauver ce dernier d’une attaque d’Antho, officialisant leur alliance et la création d’un trio avec R32.</p>
+      <p>Cette alliance devient l’un des groupes les plus populaires de la fin d’année 2025.</p>
+---

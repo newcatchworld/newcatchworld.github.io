@@ -1,0 +1,40 @@
+{# Affiche les sections d'une page : chaque section = un titre facultatif + des colonnes #}
+{% for s in sections %}
+<div class="row-container container">
+  <div class="row-content{% if s.fond %} avec-fond{% endif %}"{% if s.fond %} style="background-color: {{ s.fond }}"{% endif %}>
+    {% if s.titre %}<h2 class="row-title">{{ s.titre }}</h2>{% endif %}
+    <div class="row">
+      {% for c in s.colonnes %}
+      <div class="col col-12{% if c.largeur %} col-lg-auto{% endif %}"{% if c.largeur %} style="--largeur: {{ c.largeur }}%"{% endif %}>
+        <div class="col-content{% if c.fond %} avec-fond{% endif %}"{% if c.fond %} style="background-color: {{ c.fond }}"{% endif %}>
+          {% if c.texte %}<div class="col-text">{{ c.texte | safe }}</div>{% endif %}
+          {% if c.html %}<div class="col-text col-codehtml">{{ c.html | safe }}</div>{% endif %}
+
+          {% if c.special == "actualites" %}
+            {% set liste = collections.contenu | actualites(c.nombre or 4) %}
+          {% elif c.special == "sous-pages" %}
+            {% set liste = collections.contenu | sousPages(page.url) %}
+          {% else %}
+            {% set liste = [] %}
+          {% endif %}
+          {% if liste.length %}
+          <div class="cartes cartes-{{ c.par_ligne or 3 }}">
+            {% for p in liste %}
+            <div class="carte">
+              {% if c.images %}
+              <a class="carte-image" href="{{ p.url }}">
+                {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}" loading="lazy">{% else %}<span class="carte-sans-image">{{ site.nom }}</span>{% endif %}
+              </a>
+              {% endif %}
+              <div class="carte-corps"><a href="{{ p.url }}">{{ p.data.title }}</a></div>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endfor %}
