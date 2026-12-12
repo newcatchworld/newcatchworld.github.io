@@ -1,0 +1,135 @@
+import { HtmlBasePlugin } from "@11ty/eleventy";
+
+// URL d'une page à partir de son fichier : src/pages/roster/jason-x.md -> /pages/roster/jason-x.html
+function urlFromInput(inputPath) {
+  let p = inputPath.replace(/\\/g, "/").replace(/^\.\/src\//, "").replace(/^src\//, "");
+  if (p === "index.md") return "/";
+  if (p.endsWith("/index.md")) return "/" + p.slice(0, -"index.md".length);
+  return "/" + p.replace(/\.md$/, ".html");
+}
+
+function parentOf(url) {
+  if (!url || url === "/") return null;
+  const u = url.endsWith("/") ? url.slice(0, -1) : url;
+  return u.slice(0, u.lastIndexOf("/") + 1);
+}
+
+const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+
+function parseDate(d) {
+  if (!d) return null;
+  if (d instanceof Date) return { y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), h: d.getUTCHours(), mi: d.getUTCMinutes() };
+  const m = String(d).match(/(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{1,2}):(\d{2}))?/);
+  if (!m) return null;
+  return { y: +m[1], m: +m[2], d: +m[3], h: m[4] ? +m[4] : null, mi: m[5] ? +m[5] : null };
+}
+const pad = (n) => String(n).padStart(2, "0");
+function dateKey(d) {
+  const p = parseDate(d);
+  return p ? `${p.y}-${pad(p.m)}-${pad(p.d)}T${pad(p.h ?? 0)}:${pad(p.mi ?? 0)}` : "";
+}
+
+export default function (eleventyConfig) {
+  eleventyConfig.addPlugin(HtmlBasePlugin);
+
+  // Les pages marquées "brouillon" ne sont pas publiées
+  eleventyConfig.addPreprocessor("brouillons", "md", (data) => {
+    if (data.brouillon) return false;
+  });
+
+  eleventyConfig.addPassthroughCopy("src/medias");
+  eleventyConfig.addPassthroughCopy("src/assets");
+
+  // Toutes les pages de contenu (fichiers .md)
+  eleventyConfig.addCollection("contenu", (api) =>
+    api.getFilteredByGlob("src/**/*.md").filter((p) => p.url && !p.inputPath.includes("/_"))
+  );
+
+  eleventyConfig.addGlobalData("eleventyComputed", {
+    permalink: (data) => {
+      if (data.permalink !== undefined && !String(data.page.inputPath).endsWith(".md")) return data.permalink;
+      if (String(data.page.inputPath).endsWith(".md")) {
+        const url = urlFromInput(data.page.inputPath);
+        return url.endsWith("/") ? url + "index.html" : url;
+      }
+      return data.permalink;
+    },
+    layout: (data) => {
+      if (data.layout) return data.layout;
+      if (!String(data.page.inputPath).endsWith(".md")) return undefined;
+      return String(data.page.inputPath).replace(/\\/g, "/").includes("/agenda/") ? "evenement.njk" : "page.njk";
+    },
+  });
+
+  // Sous-pages directes d'une rubrique, dans l'ordre choisi
+  eleventyConfig.addFilter("sousPages", (collection, url) =>
+    collection
+      .filter((p) => p.url !== url && parentOf(p.url) === url && !p.data.masquer_dans_liste && !p.data.brouillon)
+      .sort((a, b) => (a.data.ordre ?? 9999) - (b.data.ordre ?? 9999) || String(a.data.title).localeCompare(String(b.data.title), "fr"))
+  );
+
+  // Dernières actualités
+  eleventyConfig.addFilter("actualites", (collection, n) =>
+    collection
+      .filter((p) => p.url.startsWith("/pages/articles/") && p.url !== "/pages/articles/" && !p.data.brouillon)
+      .sort((a, b) => dateKey(b.data.date).localeCompare(dateKey(a.data.date)))
+      .slice(0, n || 1000)
+  );
+
+  // Évènements de l'agenda, du plus proche au plus lointain
+  eleventyConfig.addFilter("evenements", (collection) =>
+    collection
+      .filter((p) => p.url.startsWith("/agenda/") && p.url !== "/agenda/" && !p.data.brouillon)
+      .sort((a, b) => dateKey(a.data.date).localeCompare(dateKey(b.data.date)))
+  );
+
+  // Fil d'Ariane : Accueil / Rubrique / ... / Page
+  eleventyConfig.addFilter("filAriane", (collection, url) => {
+    const byUrl = new Map(collection.map((p) => [p.url, p]));
+    const chain = [];
+    let u = parentOf(url);
+    while (u && u !== "/") {
+      const p = byUrl.get(u);
+      if (p) chain.unshift({ url: u, title: p.data.title });
+      u = parentOf(u);
+    }
+    return chain;
+  });
+
+  eleventyConfig.addFilter("dateCourte", (d) => {
+    const p = parseDate(d);
+    return p ? `${pad(p.d)}/${pad(p.m)}/${p.y}` : "";
+  });
+  eleventyConfig.addFilter("dateLongue", (d) => {
+    const p = parseDate(d);
+    return p ? `${p.d} ${MOIS[p.m - 1]} ${p.y}` : "";
+  });
+  eleventyConfig.addFilter("heure", (d) => {
+    const p = parseDate(d);
+    return p && p.h !== null ? `${pad(p.h)}:${pad(p.mi)}` : "";
+  });
+  eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
+
+  eleventyConfig.addFilter("texteBrut", (html) =>
+    String(html || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim()
+  );
+  eleventyConfig.addFilter("contenuTexte", (data) => {
+    const sections = data.sections;
+    let t = [data.prise_de_finition, data.ville_origine, data.carriere, data.palmares, data.biographie, data.contenu, data.lieu]
+      .concat((data.historique || []).map((h) => (h.titre || "") + " " + (h.texte || ""))).filter(Boolean).join(" ");
+    for (const s of sections || []) {
+      if (s.titre) t += " " + s.titre;
+      for (const c of s.colonnes || []) t += " " + (c.texte || "") + " " + (c.html || "");
+    }
+    return t.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim().slice(0, 3000);
+  });
+  eleventyConfig.addFilter("lignes", (s) => String(s || "").split(/\r?\n/).filter(Boolean));
+
+  return {
+    dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
+    markdownTemplateEngine: false,
+    htmlTemplateEngine: "njk",
+    templateFormats: ["md", "njk"],
+    pathPrefix: process.env.PATH_PREFIX || "/",
+  };
+}

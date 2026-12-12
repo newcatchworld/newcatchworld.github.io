@@ -1,0 +1,356 @@
+# Configuration de l'interface d'administration Pages CMS (https://app.pagescms.org)
+
+settings:
+  content:
+    merge: true   # garde les réglages qu'on n'affiche pas dans les formulaires
+
+media:
+  input: src/medias/images
+  output: /medias/images
+
+content:
+  - name: actualites
+    label: Actualités
+    icon: News01
+    type: collection
+    path: src/pages/articles
+    exclude: [index.md]
+    filename: "{primary}.md"
+    create:
+      label: Nouvelle actualité
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date, title]
+      search: [title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: date
+        label: Date de publication
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
+      - name: image
+        label: Image de la vignette (page d'accueil)
+        type: image
+      - name: contenu
+        label: Texte de l'actualité (tapez « / » pour insérer un modèle)
+        type: rich-text
+        options: &texte-riche
+          format: html
+          snippets:
+            - label: "Modèle : résultats d'un show"
+              source: |
+                <p><strong>NOM DU SHOW - JJ/MM/AAAA</strong></p>
+                <p>- <strong>Nom du titre Championship :</strong> Gagnant (c) def. Perdant</p>
+                <p>- Gagnant def. Perdant</p>
+                <p>- Gagnant def. Perdant 1, Perdant 2, Perdant 3</p>
+                <p>- Équipe 1 (Catcheur A &amp; Catcheur B) def. Équipe 2 (Catcheur C &amp; Catcheur D)</p>
+                <p>&nbsp;</p>
+            - label: "Modèle : ligne de match"
+              source: |
+                <p>- Gagnant def. Perdant</p>
+            - label: "Modèle : match de championnat"
+              source: |
+                <p>- <strong>Nom du titre Championship :</strong> Gagnant (c) def. Perdant</p>
+            - label: "Modèle : match à stipulation"
+              source: |
+                <p>- <strong>Type de match :</strong> Gagnant def. Perdant</p>
+            - label: "Modèle : infos d'une fiche roster"
+              source: |
+                <p><strong>Prise de Finition :</strong> -</p>
+                <p><strong>Ville d'Origine :</strong> -</p>
+                <p><strong>Carrière :</strong> 2026-...</p>
+                <p><strong>Palmarès :</strong> -</p>
+            - label: "Modèle : bouton orange"
+              source: |
+                <p class="text-center"><a class="btn btn-ncw" href="/">Texte du bouton</a></p>
+            - label: "Modèle : bouton rouge"
+              source: |
+                <p class="text-center"><a class="btn btn-rouge" href="/">Texte du bouton</a></p>
+            - label: "Modèle : annonce d'évènement"
+              source: |
+                <p><strong>La NCW est fière d'annoncer NOM DE L'ÉVÈNEMENT, le JOUR JJ MOIS AAAA à NOM DE LA SALLE (VILLE).</strong></p>
+                <p>Présentation de l'évènement…</p>
+                <p>Billets et diffusion : informations pratiques…</p>
+                <p>Rendez-vous en direct sur Twitch !</p>
+      - &sections
+        name: sections
+        label: Contenu de la page (mise en page avancée, facultatif)
+        description: "Chaque section est une ligne de la page, avec un titre facultatif et une ou plusieurs colonnes côte à côte."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "Section {index} {titre}"
+        fields:
+          - name: titre
+            label: Titre de la section (facultatif)
+            type: string
+          - name: fond
+            label: Couleur de fond (facultatif, ex. #214187)
+            type: string
+          - name: colonnes
+            label: Colonnes
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "Colonne {index}"
+            fields:
+              - name: texte
+                label: Texte et images (tapez « / » pour insérer un modèle)
+                type: rich-text
+                options: *texte-riche
+              - name: largeur
+                label: Largeur en % (vide = largeur automatique)
+                type: number
+                options:
+                  min: 5
+                  max: 100
+              - name: special
+                label: Liste automatique (facultatif)
+                type: select
+                options:
+                  values:
+                    - { value: "", label: "Aucune" }
+                    - { value: actualites, label: "Dernières actualités" }
+                    - { value: sous-pages, label: "Pages de cette rubrique" }
+              - name: nombre
+                label: Nombre d'actualités à afficher
+                type: number
+              - name: images
+                label: Afficher les images dans la liste
+                type: boolean
+              - name: par_ligne
+                label: Cartes par ligne (1 à 4)
+                type: number
+                options:
+                  min: 1
+                  max: 4
+              - name: fond
+                label: Couleur de fond de la colonne (facultatif)
+                type: string
+              - name: html
+                label: Code HTML (avancé, pour vidéos et blocs spéciaux)
+                type: code
+                options:
+                  format: html
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+      - name: description
+        label: Description pour Google (facultatif)
+        type: text
+
+  - name: agenda
+    label: Évènements (agenda)
+    icon: Calendar03
+    type: collection
+    path: src/agenda
+    exclude: [index.njk]
+    filename: "{primary}.md"
+    create:
+      label: Nouvel évènement
+    view:
+      fields: [title, date, lieu]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Nom de l'évènement
+        type: string
+        required: true
+      - name: date
+        label: Date et heure
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
+      - name: image
+        label: Affiche / logo
+        type: image
+      - name: lieu
+        label: Lieu (une ligne, ex. Rhénus Sport - Strasbourg)
+        type: string
+      - name: adresse
+        label: Adresse (1re ligne = nom de la salle)
+        type: text
+      - name: contenu
+        label: Présentation de l'évènement (facultatif)
+        type: rich-text
+        options: *texte-riche
+      - *sections
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+
+  - name: roster
+    label: Roster
+    icon: UserGroup
+    type: collection
+    path: src/pages/roster
+    filename: "{primary}.md"
+    create:
+      label: Nouveau catcheur / nouvelle catcheuse
+    view:
+      fields: [title]
+      primary: title
+      search: [title]
+      default:
+        sort: title
+        order: asc
+    fields:
+      - name: title
+        label: Nom
+        type: string
+        required: true
+      - name: photo
+        label: Photo
+        type: image
+      - name: prise_de_finition
+        label: Prise de finition
+        type: string
+        default: "-"
+      - name: ville_origine
+        label: Ville d'origine
+        type: string
+        default: "-"
+      - name: carriere
+        label: Carrière
+        type: string
+        default: "2026-..."
+      - name: palmares
+        label: Palmarès
+        type: text
+        default: "-"
+      - name: biographie
+        label: Biographie
+        type: rich-text
+        options: *texte-riche
+      - name: historique
+        label: Parcours à la NCW (une partie par période)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{titre}"
+        fields:
+          - name: titre
+            label: Titre de la période (ex. Débuts avec The Acolytes (2026))
+            type: string
+          - name: texte
+            label: Texte
+            type: rich-text
+            options: *texte-riche
+      - *sections
+      - name: ordre
+        label: Position dans la liste (10, 20, 30…)
+        type: number
+      - name: masquer_dans_liste
+        label: Ne pas afficher dans la liste
+        type: boolean
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+
+  - name: pages
+    label: Toutes les pages (résultats, shows…)
+    icon: Folder01
+    type: collection
+    path: src/pages
+    filename: "{primary}.md"
+    create:
+      label: Nouvelle page
+    view:
+      layout: tree
+      node: index.md
+      primary: title
+      search: [title]
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - *sections
+      - name: ordre
+        label: Position dans la liste de la rubrique (10, 20, 30…)
+        type: number
+      - name: masquer_dans_liste
+        label: Ne pas afficher dans la liste de la rubrique
+        type: boolean
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+      - name: titre_onglet
+        label: Titre dans l'onglet du navigateur (facultatif)
+        type: string
+      - name: description
+        label: Description pour Google (facultatif)
+        type: text
+
+  - name: accueil
+    label: Page d'accueil
+    icon: Home01
+    type: file
+    path: src/index.md
+    fields:
+      - name: title
+        label: Titre
+        type: string
+      - name: titre_onglet
+        label: Titre dans l'onglet du navigateur
+        type: string
+      - name: description
+        label: Description pour Google
+        type: text
+      - *sections
+
+  - name: reglages
+    label: Réglages du site (menu, réseaux)
+    icon: Settings02
+    type: file
+    path: src/_data/site.json
+    fields:
+      - name: nom
+        label: Nom du site
+        type: string
+      - name: sous_titre
+        label: Sous-titre
+        type: string
+      - name: logo
+        label: Logo
+        type: image
+      - name: menu
+        label: Menu
+        type: object
+        list: true
+        fields:
+          - name: texte
+            label: Texte
+            type: string
+          - name: lien
+            label: Lien (ex. /agenda/ ou https://…)
+            type: string
+          - name: rubrique
+            label: Début d'adresse qui allume ce lien en orange (facultatif)
+            type: string
+      - name: twitch
+        label: Lien Twitch
+        type: string
+      - name: youtube
+        label: Lien YouTube
+        type: string
+      - name: instagram
+        label: Lien Instagram
+        type: string

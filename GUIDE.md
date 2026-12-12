@@ -1,0 +1,123 @@
+# Site NCW : mise en ligne gratuite et administration
+
+Ce dossier contient tout le site NCW recopié depuis e-monsite (276 pages, images, actualités, agenda, roster), avec :
+
+- **GitHub** pour stocker le site (gratuit) ;
+- **GitHub Pages** pour l'héberger (gratuit) ;
+- **Pages CMS** pour l'interface d'administration en ligne (gratuit).
+
+Coût total : **0 €**. Si vous voulez votre propre adresse (par ex. `ncw.fr`), seul le nom de domaine se paie, environ 10 €/an.
+
+---
+
+## 1. Créer un compte GitHub
+
+1. Allez sur https://github.com et créez un compte gratuit.
+2. Notez votre nom d'utilisateur, par exemple `titorup`.
+
+## 2. Mettre le site sur GitHub
+
+1. Sur GitHub, cliquez sur **New repository**.
+2. Nom du dépôt : `ncw` (ou ce que vous voulez). Cochez **Public**, puis cliquez sur **Create repository**.
+3. Sur la page du dépôt vide, cliquez sur **uploading an existing file**.
+4. Glissez **tout le contenu de ce dossier**, en incluant les dossiers `.github` et le fichier `.pages.yml`. Ne mettez **pas** les dossiers `node_modules` et `_site` : ils sont recréés automatiquement.
+   > Astuce : les fichiers qui commencent par un point sont masqués sous Windows. Dans l'Explorateur, cochez **Affichage → Afficher → Éléments masqués**. Si l'envoi par glisser-déposer pose problème, installez **GitHub Desktop** (https://desktop.github.com), qui envoie tout le dossier en un clic.
+5. Cliquez sur **Commit changes**.
+
+## 3. Activer l'hébergement (GitHub Pages)
+
+1. Dans le dépôt, ouvrez **Settings → Pages**.
+2. Sous **Build and deployment → Source**, choisissez **GitHub Actions**.
+3. Ouvrez l'onglet **Actions** : la publication « Publier le site » démarre. Après environ une minute, elle passe au vert.
+4. Votre site est en ligne à l'adresse `https://VOTRE-NOM.github.io/ncw/`.
+
+À chaque modification, le site se met à jour tout seul en une à deux minutes.
+
+## 4. L'interface d'administration (Pages CMS)
+
+1. Allez sur https://app.pagescms.org et cliquez sur **Sign in with GitHub**.
+2. Autorisez l'application et installez-la sur votre dépôt `ncw` quand on vous le demande.
+3. Ouvrez le dépôt `ncw`. Le menu de gauche propose :
+   - **Actualités** : ajouter ou modifier une news. La plus récente apparaît automatiquement sur l'accueil.
+   - **Évènements (agenda)** : les évènements passés disparaissent automatiquement de la page Évènements.
+   - **Roster** : les fiches des catcheurs et catcheuses.
+   - **Toutes les pages** : résultats, shows, championnats… rangés par rubrique, comme sur e-monsite.
+   - **Page d'accueil** et **Réglages du site** (menu, liens Twitch / YouTube / Instagram).
+4. Après chaque modification, cliquez sur **Save**. Le site en ligne se met à jour une à deux minutes plus tard.
+
+### Comment est organisée une page
+
+Chaque page est une suite de **sections**, comme les « lignes » d'e-monsite :
+
+- une section peut avoir un **titre** (par ex. `JUILLET 2026`) et une **couleur de fond** ;
+- chaque section contient une ou plusieurs **colonnes** côte à côte ;
+- dans une colonne, vous écrivez dans **Texte et images**, comme dans un traitement de texte (gras, liens, images…).
+
+Pour ajouter les résultats d'un nouveau show : ouvrez la page de résultats de l'année, puis ajoutez du texte dans la section du mois en cours, ou créez une nouvelle section `DÉCEMBRE 2026`.
+
+Les options spéciales d'une colonne :
+
+- **Liste automatique** : « Dernières actualités » affiche les cartes de news, comme sur l'accueil. « Pages de cette rubrique » liste automatiquement les sous-pages.
+- **Code HTML (avancé)** : utilisé pour une vingtaine de blocs spéciaux repris de l'ancien site (vidéos YouTube, tableaux mis en forme, etc.). Vous pouvez le laisser tel quel.
+
+Pour changer l'ordre des pages dans une rubrique, modifiez **Position dans la liste** (10, 20, 30…).
+
+### Les modèles déjà remplis
+
+**Nouvelle fiche roster** (menu **Roster → Nouveau catcheur / nouvelle catcheuse**) : remplissez simplement les cases.
+- Photo, Prise de finition, Ville d'origine, Carrière et Palmarès (une ligne par titre) : elles sont déjà préremplies avec « - » et « 2026-... ».
+- Biographie.
+- Parcours à la NCW : ajoutez une partie par période, par ex. « Débuts avec The Acolytes (2026) ».
+
+La fiche s'affiche comme les fiches actuelles : photo à gauche, informations à droite, puis biographie et parcours. Pensez ensuite à ajouter sa photo sur la page **Rosters**, qui est faite à la main.
+
+**Nouvelle actualité** : titre, date, image de vignette, puis **Texte de l'actualité**. Elle apparaît automatiquement en tête de l'accueil.
+
+**Nouvel évènement** : nom, date et heure, affiche, lieu, adresse et, si vous voulez, une présentation.
+
+**Modèles de texte** : dans n'importe quelle zone de texte, tapez **/** puis choisissez un modèle :
+
+| Modèle | Ce qu'il insère |
+|---|---|
+| Résultats d'un show | `NOM DU SHOW - JJ/MM/AAAA` en gras, puis des lignes de matchs à compléter |
+| Ligne de match | `- Gagnant def. Perdant` |
+| Match de championnat | `- Nom du titre Championship : Gagnant (c) def. Perdant` |
+| Match à stipulation | `- Type de match : Gagnant def. Perdant` |
+| Infos d'une fiche roster | Prise de finition, Ville d'origine, Carrière, Palmarès |
+| Bouton orange / bouton rouge | Un bouton centré, comme « Résultats » ou « PLUS DE NEWS » |
+| Annonce d'évènement | Un texte d'annonce type à compléter |
+
+Pour ajouter un **nouveau mois de résultats** : ouvrez la page de résultats de l'année, ajoutez une section, mettez le mois en titre (`JANVIER 2027`), ajoutez une colonne, puis tapez **/** et choisissez « Résultats d'un show ».
+
+---
+
+## 5. (Facultatif) Votre propre nom de domaine
+
+1. Achetez un domaine, par exemple chez Cloudflare, OVH ou Porkbun.
+2. Dans GitHub, ouvrez **Settings → Pages → Custom domain**, saisissez votre domaine (par ex. `www.ncw.fr`), puis cliquez sur **Save**.
+3. Chez le vendeur du domaine, ajoutez l'enregistrement DNS indiqué par GitHub :
+   - pour `www` : un enregistrement **CNAME** `www` qui pointe vers `VOTRE-NOM.github.io` ;
+   - la page d'aide de GitHub donne aussi les adresses à utiliser pour le domaine sans `www`.
+4. Cochez **Enforce HTTPS** quand l'option apparaît.
+
+Le site s'adapte tout seul à la nouvelle adresse.
+
+---
+
+## Pour les curieux : voir le site sur son ordinateur
+
+Il faut installer Node.js (https://nodejs.org), puis lancer dans ce dossier :
+
+```
+npm install
+npm start
+```
+
+Ouvrez ensuite http://localhost:8080.
+
+## À savoir
+
+- Les 12 images suivantes étaient **déjà cassées sur l'ancien site** (introuvables chez e-monsite). Remplacez-les si vous les avez encore : `chatgpt-image-4-janv.-2026-16-41-52.png`, `logo-sans-fond.png`, `revolution.png`, `carre-pour-le-site.png`, `carre-pour-le-site-1.png`, `wallpaper-logo.png`, `wallpaper-1.png`, `wallpaper-site.png`, `wallpaper-site-1.png`, `wallpaper-site-2.png`, `wallpaper-site-3.png`, `wallpaper-site-4.png`.
+- Une trentaine de liens internes pointaient vers d'anciennes adresses qui n'existaient plus. Ils ont été corrigés vers les bonnes pages.
+- La plupart des images restent hébergées sur DeviantArt, comme avant. Les images qui étaient stockées chez e-monsite ont été récupérées dans `src/medias`.
+- Gardez l'ancien site e-monsite ouvert quelques jours, le temps de vérifier que tout vous convient.
