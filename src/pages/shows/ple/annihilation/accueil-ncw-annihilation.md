@@ -3,7 +3,7 @@ title: Accueil | NCW Annihilation
 sections:
   - colonnes:
       - blocs:
-          - alignement: gauche
+          - alignement: centre
             liste:
               - image: >-
                   /medias/images/Annihilation au Caire _ Destins de
