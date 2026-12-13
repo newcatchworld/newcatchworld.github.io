@@ -1,0 +1,59 @@
+{# Affiche une liste de blocs : texte, image(s), tableau, liste automatique, code #}
+{% macro afficher(blocs, collections, page, site) %}
+{% for b in blocs %}
+  {% if b._block == "texte" and b.texte %}
+    <div class="col-text">{{ b.texte | safe }}</div>
+
+  {% elif b._block == "images" and b.liste %}
+    <p class="bloc-images {% if b.alignement == 'gauche' %}text-left{% elif b.alignement == 'droite' %}text-right{% else %}text-center{% endif %}">
+      {% for i in b.liste %}{% if i.image %}
+        {% if i.lien %}<a href="{{ i.lien }}"{% if i.lien.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{% endif %}<img src="{{ i.image }}" alt="{{ i.description or '' }}"{% if i.largeur %} width="{{ i.largeur }}"{% endif %} loading="lazy">{% if i.lien %}</a>{% endif %}
+      {% endif %}{% endfor %}
+    </p>
+
+  {% elif b._block == "tableau" and b.lignes %}
+    {% if b.titre %}<h3 class="tableau-titre">{{ b.titre }}</h3>{% endif %}
+    <div class="tableau-conteneur">
+      <table class="table-resultats">
+        {% set nbcol = b.lignes | nbColonnes %}
+        {% for l in b.lignes %}
+          {% set balise = "th" if (b.entete and loop.first) else "td" %}
+          {% set cellules = l | cellules %}
+          <tr>
+            {% for c in cellules %}
+              {% set etendue = (nbcol - cellules.length + 1) if loop.last else 1 %}
+              <{{ balise }}{% if etendue > 1 %} colspan="{{ etendue }}"{% endif %}>{{ c | cellule | safe }}</{{ balise }}>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </table>
+    </div>
+
+  {% elif b._block == "liste" %}
+    {% if b.type == "actualites" %}
+      {% set liste = collections.contenu | actualites(b.nombre or 4) %}
+    {% elif b.type == "sous-pages" %}
+      {% set liste = collections.contenu | sousPages(page.url) %}
+    {% else %}
+      {% set liste = [] %}
+    {% endif %}
+    {% if liste.length %}
+    <div class="cartes cartes-{{ b.par_ligne or 3 }}">
+      {% for p in liste %}
+      <div class="carte">
+        {% if b.images %}
+        <a class="carte-image" href="{{ p.url }}">
+          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}" loading="lazy">{% else %}<span class="carte-sans-image">{{ site.nom }}</span>{% endif %}
+        </a>
+        {% endif %}
+        <div class="carte-corps"><a href="{{ p.url }}">{{ p.data.title }}</a></div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+  {% elif b._block == "code" and b.html %}
+    <div class="col-text col-codehtml">{{ b.html | safe }}</div>
+  {% endif %}
+{% endfor %}
+{% endmacro %}

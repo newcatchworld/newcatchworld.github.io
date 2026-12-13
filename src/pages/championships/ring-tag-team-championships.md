@@ -3,100 +3,30 @@ title: NCW World Tag Team Championship
 ordre: 40
 sections:
 - colonnes:
-  - texte: |-
-      <p class="text-center"><img alt="Elgato studio 2026 06 29 12 42 52" class="img-center" height="300" src="/medias/images/elgato-studio-2026-06-29-12-42-52-.png" width="825"/></p>
-      <p class="text-center"><strong>Anciens Noms :</strong> Ring Tag Team Championship (2024-2026)</p>
+  - blocs:
+    - _block: images
+      alignement: centre
+      liste:
+      - image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
+        largeur: 825
+        description: Elgato studio 2026 06 29 12 42 52
+    - _block: texte
+      texte: <p class="text-center"><strong>Anciens Noms :</strong> Ring Tag Team Championship (2024-2026)</p>
 - titre: Historique des règnes
   colonnes:
-  - texte: |-
-      <table class="table-resultats">
-      <tbody>
-      <tr>
-      <td class="text-center"><strong>#</strong></td>
-      <td class="text-center"><strong>Champions</strong></td>
-      <td class="text-center"><strong>Règne</strong></td>
-      <td class="text-center"><strong>Date de début</strong></td>
-      <td class="text-center"><strong>Évènement</strong></td>
-      <td class="text-center"><strong>Durée (en jours)</strong></td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>9</strong></td>
-      <td class="text-center">The Anarchists (Azazyel &amp; Bonono)</td>
-      <td class="text-center">4</td>
-      <td class="text-center">28 Novembre 2026</td>
-      <td class="text-center">Supreme Confrontation</td>
-      <td class="text-center">Actuel</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>8</strong></td>
-      <td class="text-center">Les Loubards (Granpita &amp; Rider)</td>
-      <td class="text-center">1</td>
-      <td class="text-center">27 Août 2026</td>
-      <td class="text-center">Uprising : Rising Fall</td>
-      <td class="text-center">93</td>
-      </tr>
-      <tr>
-      <td class="text-center" colspan="6"><strong>Vacants</strong></td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>7</strong></td>
-      <td class="text-center">The Anarchists (Azazyel &amp; Bonono)</td>
-      <td class="text-center">3</td>
-      <td class="text-center">20 Septembre 2025</td>
-      <td class="text-center">CatchFest</td>
-      <td class="text-center">183</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>6</strong></td>
-      <td class="text-center">La Résistance<br/>
-            ( John Rimbaud &amp; Pector El Polo)</td>
-      <td class="text-center">2</td>
-      <td class="text-center">20 Septembre 2025</td>
-      <td class="text-center">CatchFest</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>5</strong></td>
-      <td class="text-center">La Résistance<br/>
-            ( John Rimbaud &amp; Pector El Polo)</td>
-      <td class="text-center">1</td>
-      <td class="text-center">6 Mars 2025</td>
-      <td class="text-center">Catch Attack</td>
-      <td class="text-center">56</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>4</strong></td>
-      <td class="text-center">Nitro Fury<br/>
-            (Maetys &amp; R32)</td>
-      <td class="text-center">1</td>
-      <td class="text-center">1 Février 2025</td>
-      <td class="text-center">Royal Rumble (2025)</td>
-      <td class="text-center">33</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>3</strong></td>
-      <td class="text-center">The Anarchists (Azazyel &amp; Bonono)</td>
-      <td class="text-center">2</td>
-      <td class="text-center">5 Décembre 2024</td>
-      <td class="text-center">Catch Attack</td>
-      <td class="text-center">58</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>2</strong></td>
-      <td class="text-center">Les Disciples des Ténèbres (Sundae &amp; The Titorup)</td>
-      <td class="text-center">1</td>
-      <td class="text-center">2 Novembre 2024</td>
-      <td class="text-center">Glory Storm (2024)</td>
-      <td class="text-center">33</td>
-      </tr>
-      <tr>
-      <td class="text-center"><strong>1</strong></td>
-      <td class="text-center">The Anarchists (Azazyel &amp; Bonono)</td>
-      <td class="text-center">1</td>
-      <td class="text-center">5 Octobre 2024</td>
-      <td class="text-center">Ultimate Ascension (2024)</td>
-      <td class="text-center">28</td>
-      </tr>
-      </tbody>
-      </table>
+  - blocs:
+    - _block: tableau
+      entete: true
+      lignes:
+      - '# | Champions | Règne | Date de début | Évènement | Durée (en jours)'
+      - '**9** | The Anarchists (Azazyel & Bonono) | 4 | 28 Novembre 2026 | Supreme Confrontation | Actuel'
+      - '**8** | Les Loubards (Granpita & Rider) | 1 | 27 Août 2026 | Uprising : Rising Fall | 93'
+      - '**Vacants**'
+      - '**7** | The Anarchists (Azazyel & Bonono) | 3 | 20 Septembre 2025 | CatchFest | 183'
+      - '**6** | La Résistance ( John Rimbaud & Pector El Polo) | 2 | 20 Septembre 2025 | CatchFest | 1'
+      - '**5** | La Résistance ( John Rimbaud & Pector El Polo) | 1 | 6 Mars 2025 | Catch Attack | 56'
+      - '**4** | Nitro Fury (Maetys & R32) | 1 | 1 Février 2025 | Royal Rumble (2025) | 33'
+      - '**3** | The Anarchists (Azazyel & Bonono) | 2 | 5 Décembre 2024 | Catch Attack | 58'
+      - '**2** | Les Disciples des Ténèbres (Sundae & The Titorup) | 1 | 2 Novembre 2024 | Glory Storm (2024) | 33'
+      - '**1** | The Anarchists (Azazyel & Bonono) | 1 | 5 Octobre 2024 | Ultimate Ascension (2024) | 28'
 ---

@@ -5,383 +5,66 @@ ordre: 30
 sections:
 - titre: Entrées et éliminations du Royal Rumble match masculin
   colonnes:
-  - texte: |-
-      <table class="table-resultats">
-      <tbody>
-      <tr>
-      <td class="text-center"><strong>Numéro</strong></td>
-      <td class="text-center"><strong>Entrant</strong></td>
-      <td class="text-center"><strong>Ordre<br/>
-            d'élimination</strong></td>
-      <td class="text-center"><strong>Éliminé par</strong></td>
-      <td class="text-center"><strong>Élimination(s)</strong></td>
-      </tr>
-      <tr>
-      <td class="text-center">1</td>
-      <td class="text-center">Marlin</td>
-      <td class="text-center">3</td>
-      <td class="text-center">Kermitt</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">2</td>
-      <td class="text-center">Pector El Polo</td>
-      <td class="text-center">5</td>
-      <td class="text-center">Darkwike</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">3</td>
-      <td class="text-center">Lotux</td>
-      <td class="text-center">4</td>
-      <td class="text-center">Zucconi</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">4</td>
-      <td class="text-center">Zack</td>
-      <td class="text-center">1</td>
-      <td class="text-center">Pector El Polo</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">5</td>
-      <td class="text-center">Darkwike</td>
-      <td class="text-center">12</td>
-      <td class="text-center">Baldwin &amp; Djow</td>
-      <td class="text-center">3</td>
-      </tr>
-      <tr>
-      <td class="text-center">6</td>
-      <td class="text-center">Mr. Cobr4k</td>
-      <td class="text-center">2</td>
-      <td class="text-center">Marlin</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">7</td>
-      <td class="text-center">Kermitt</td>
-      <td class="text-center">6</td>
-      <td class="text-center">Sundae</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">8</td>
-      <td class="text-center">Sundae</td>
-      <td class="text-center">15</td>
-      <td class="text-center">Excess Ritalin</td>
-      <td class="text-center">3</td>
-      </tr>
-      <tr>
-      <td class="text-center">9</td>
-      <td class="text-center">"Hollywood" Tito</td>
-      <td class="text-center">9</td>
-      <td class="text-center">Darkwike</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">10</td>
-      <td class="text-center">Zucconi</td>
-      <td class="text-center">8</td>
-      <td class="text-center">"Hollywood" Tito</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">11</td>
-      <td class="text-center">Pierce Perch</td>
-      <td class="text-center">10</td>
-      <td class="text-center">Sundae</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">12</td>
-      <td class="text-center">Sora Knight</td>
-      <td class="text-center">7</td>
-      <td class="text-center">Darkwike</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">13</td>
-      <td class="text-center">0lys</td>
-      <td class="text-center">11</td>
-      <td class="text-center">Sundae</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">14</td>
-      <td class="text-center">Simon Gray</td>
-      <td class="text-center">14</td>
-      <td class="text-center">Phenom</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">15</td>
-      <td class="text-center">Baldwin</td>
-      <td class="text-center">21</td>
-      <td class="text-center">Black Wolf</td>
-      <td class="text-center">2</td>
-      </tr>
-      <tr>
-      <td class="text-center">16</td>
-      <td class="text-center">Blackstar</td>
-      <td class="text-center">13</td>
-      <td class="text-center">Phenom</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">17</td>
-      <td class="text-center">Djow</td>
-      <td class="text-center">16</td>
-      <td class="text-center">Baldwin</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">18</td>
-      <td class="text-center">Excess Ritalin</td>
-      <td class="text-center">25</td>
-      <td class="text-center">Rider</td>
-      <td class="text-center">4</td>
-      </tr>
-      <tr>
-      <td class="text-center">19</td>
-      <td class="text-center">Phenom</td>
-      <td class="text-center">17</td>
-      <td class="text-center">Excess Ritalin</td>
-      <td class="text-center">2</td>
-      </tr>
-      <tr>
-      <td class="text-center">20</td>
-      <td class="text-center">Black Wolf</td>
-      <td class="text-center">22</td>
-      <td class="text-center">Dexter &amp; Excess Ritalin</td>
-      <td class="text-center">4</td>
-      </tr>
-      <tr>
-      <td class="text-center">21</td>
-      <td class="text-center">Duc Geosta</td>
-      <td class="text-center">20</td>
-      <td class="text-center">Black Wolf</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">22</td>
-      <td class="text-center">Boug Major</td>
-      <td class="text-center">18</td>
-      <td class="text-center">Black Wolf</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">23</td>
-      <td class="text-center">Jason Walker</td>
-      <td class="text-center">19</td>
-      <td class="text-center">Darth</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">24</td>
-      <td class="text-center">Darth</td>
-      <td class="text-center">24</td>
-      <td class="text-center">Excess Ritalin</td>
-      <td class="text-center">2</td>
-      </tr>
-      <tr>
-      <td class="text-center">25</td>
-      <td class="text-center">Nightfall</td>
-      <td class="text-center">-</td>
-      <td class="text-center"><strong>VAINQUEUR</strong></td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">26</td>
-      <td class="text-center">Aric Mercer</td>
-      <td class="text-center">21</td>
-      <td class="text-center">Black Wolf</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">27</td>
-      <td class="text-center">Dexter</td>
-      <td class="text-center">23</td>
-      <td class="text-center">Darth</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">28</td>
-      <td class="text-center">Rider</td>
-      <td class="text-center">26</td>
-      <td class="text-center">Nitroz</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">29</td>
-      <td class="text-center">Maetys</td>
-      <td class="text-center">28</td>
-      <td class="text-center">Nitroz</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">30</td>
-      <td class="text-center">Nitroz</td>
-      <td class="text-center">29</td>
-      <td class="text-center">Nightfall</td>
-      <td class="text-center">2</td>
-      </tr>
-      </tbody>
-      </table>
+  - blocs:
+    - _block: tableau
+      entete: true
+      lignes:
+      - Numéro | Entrant | Ordre d'élimination | Éliminé par | Élimination(s)
+      - 1 | Marlin | 3 | Kermitt | 1
+      - 2 | Pector El Polo | 5 | Darkwike | 1
+      - 3 | Lotux | 4 | Zucconi | 0
+      - 4 | Zack | 1 | Pector El Polo | 0
+      - 5 | Darkwike | 12 | Baldwin & Djow | 3
+      - 6 | Mr. Cobr4k | 2 | Marlin | 0
+      - 7 | Kermitt | 6 | Sundae | 0
+      - 8 | Sundae | 15 | Excess Ritalin | 3
+      - 9 | "Hollywood" Tito | 9 | Darkwike | 1
+      - 10 | Zucconi | 8 | "Hollywood" Tito | 1
+      - 11 | Pierce Perch | 10 | Sundae | 0
+      - 12 | Sora Knight | 7 | Darkwike | 0
+      - 13 | 0lys | 11 | Sundae | 0
+      - 14 | Simon Gray | 14 | Phenom | 0
+      - 15 | Baldwin | 21 | Black Wolf | 2
+      - 16 | Blackstar | 13 | Phenom | 0
+      - 17 | Djow | 16 | Baldwin | 1
+      - 18 | Excess Ritalin | 25 | Rider | 4
+      - 19 | Phenom | 17 | Excess Ritalin | 2
+      - 20 | Black Wolf | 22 | Dexter & Excess Ritalin | 4
+      - 21 | Duc Geosta | 20 | Black Wolf | 0
+      - 22 | Boug Major | 18 | Black Wolf | 0
+      - 23 | Jason Walker | 19 | Darth | 0
+      - 24 | Darth | 24 | Excess Ritalin | 2
+      - 25 | Nightfall | - | **VAINQUEUR** | 1
+      - 26 | Aric Mercer | 21 | Black Wolf | 0
+      - 27 | Dexter | 23 | Darth | 1
+      - 28 | Rider | 26 | Nitroz | 1
+      - 29 | Maetys | 28 | Nitroz | 0
+      - 30 | Nitroz | 29 | Nightfall | 2
 - titre: Entrées et éliminations du Royal Rumble match féminin
   colonnes:
-  - texte: |-
-      <table class="table-resultats">
-      <tbody>
-      <tr>
-      <td class="text-center"><strong>Numéro</strong></td>
-      <td class="text-center"><strong>Entrant</strong></td>
-      <td class="text-center"><strong>Ordre<br/>
-            d'élimination</strong></td>
-      <td class="text-center"><strong>Éliminé par</strong></td>
-      <td class="text-center"><strong>Élimination(s)</strong></td>
-      </tr>
-      <tr>
-      <td class="text-center">1</td>
-      <td class="text-center">Morgane Lovecraft</td>
-      <td class="text-center">8</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">4</td>
-      </tr>
-      <tr>
-      <td class="text-center">2</td>
-      <td class="text-center">Nicole</td>
-      <td class="text-center">3</td>
-      <td class="text-center">Morgane Lovecraft</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">3</td>
-      <td class="text-center">Emilie</td>
-      <td class="text-center">2</td>
-      <td class="text-center">Makura</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">4</td>
-      <td class="text-center">Lilian Kennedy</td>
-      <td class="text-center">1</td>
-      <td class="text-center">Morgane Lovecraft</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">5</td>
-      <td class="text-center">Tatiana</td>
-      <td class="text-center">7</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">6</td>
-      <td class="text-center">Madison Payne</td>
-      <td class="text-center">5</td>
-      <td class="text-center">Clara</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">7</td>
-      <td class="text-center">Makura</td>
-      <td class="text-center">9</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">8</td>
-      <td class="text-center">Aphrodite</td>
-      <td class="text-center">16</td>
-      <td class="text-center">Yavanah</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">9</td>
-      <td class="text-center">Kerry Watts</td>
-      <td class="text-center">4</td>
-      <td class="text-center">Morgane Lovecraft</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">10</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">18</td>
-      <td class="text-center">Yavanah</td>
-      <td class="text-center">7</td>
-      </tr>
-      <tr>
-      <td class="text-center">11</td>
-      <td class="text-center">Clara</td>
-      <td class="text-center">6</td>
-      <td class="text-center">Morgane Lovecraft</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">12</td>
-      <td class="text-center">Naksyh</td>
-      <td class="text-center">10</td>
-      <td class="text-center">Nina Drama &amp; Ruby</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">13</td>
-      <td class="text-center">Nina Drama</td>
-      <td class="text-center">19</td>
-      <td class="text-center">Yavanah</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">14</td>
-      <td class="text-center">Ruby</td>
-      <td class="text-center">14</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">1</td>
-      </tr>
-      <tr>
-      <td class="text-center">15</td>
-      <td class="text-center">Hope</td>
-      <td class="text-center">11</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">16</td>
-      <td class="text-center">Kelly Valentine</td>
-      <td class="text-center">13</td>
-      <td class="text-center">Aphrodite</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">17</td>
-      <td class="text-center">Deci</td>
-      <td class="text-center">12</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">18</td>
-      <td class="text-center">Micheline</td>
-      <td class="text-center">17</td>
-      <td class="text-center">Yavanah</td>
-      <td class="text-center">0</td>
-      </tr>
-      <tr>
-      <td class="text-center">19</td>
-      <td class="text-center">Yavanah</td>
-      <td class="text-center">-</td>
-      <td class="text-center"><strong>VAINQUEUSE</strong></td>
-      <td class="text-center">4</td>
-      </tr>
-      <tr>
-      <td class="text-center">20</td>
-      <td class="text-center">Amber Weaver</td>
-      <td class="text-center">15</td>
-      <td class="text-center">Hiaraa</td>
-      <td class="text-center">0</td>
-      </tr>
-      </tbody>
-      </table>
-      <p> </p>
+  - blocs:
+    - _block: tableau
+      entete: true
+      lignes:
+      - Numéro | Entrant | Ordre d'élimination | Éliminé par | Élimination(s)
+      - 1 | Morgane Lovecraft | 8 | Hiaraa | 4
+      - 2 | Nicole | 3 | Morgane Lovecraft | 0
+      - 3 | Emilie | 2 | Makura | 0
+      - 4 | Lilian Kennedy | 1 | Morgane Lovecraft | 0
+      - 5 | Tatiana | 7 | Hiaraa | 0
+      - 6 | Madison Payne | 5 | Clara | 0
+      - 7 | Makura | 9 | Hiaraa | 1
+      - 8 | Aphrodite | 16 | Yavanah | 1
+      - 9 | Kerry Watts | 4 | Morgane Lovecraft | 0
+      - 10 | Hiaraa | 18 | Yavanah | 7
+      - 11 | Clara | 6 | Morgane Lovecraft | 1
+      - 12 | Naksyh | 10 | Nina Drama & Ruby | 0
+      - 13 | Nina Drama | 19 | Yavanah | 1
+      - 14 | Ruby | 14 | Hiaraa | 1
+      - 15 | Hope | 11 | Hiaraa | 0
+      - 16 | Kelly Valentine | 13 | Aphrodite | 0
+      - 17 | Deci | 12 | Hiaraa | 0
+      - 18 | Micheline | 17 | Yavanah | 0
+      - 19 | Yavanah | - | **VAINQUEUSE** | 4
+      - 20 | Amber Weaver | 15 | Hiaraa | 0
 ---

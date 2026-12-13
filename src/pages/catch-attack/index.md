@@ -2,5 +2,7 @@
 title: Catch Attack
 sections:
 - colonnes:
-  - special: sous-pages
+  - blocs:
+    - _block: liste
+      type: sous-pages
 ---

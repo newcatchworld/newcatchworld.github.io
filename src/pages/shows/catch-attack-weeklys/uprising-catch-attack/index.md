@@ -2,5 +2,7 @@
 title: Uprising | NCW
 sections:
 - colonnes:
-  - special: sous-pages
+  - blocs:
+    - _block: liste
+      type: sous-pages
 ---

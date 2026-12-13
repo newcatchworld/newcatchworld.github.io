@@ -116,12 +116,27 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("contenuTexte", (data) => {
     const sections = data.sections;
     let t = [data.prise_de_finition, data.ville_origine, data.carriere, data.palmares, data.biographie, data.contenu, data.lieu]
+      .concat((data.blocs || []).map((b) => (b.texte || "") + " " + (b.html || "") + " " + (b.lignes || []).join(" ")))
       .concat((data.historique || []).map((h) => (h.titre || "") + " " + (h.texte || ""))).filter(Boolean).join(" ");
     for (const s of sections || []) {
       if (s.titre) t += " " + s.titre;
-      for (const c of s.colonnes || []) t += " " + (c.texte || "") + " " + (c.html || "");
+      for (const c of s.colonnes || []) {
+        t += " " + (c.texte || "") + " " + (c.html || "");
+        for (const b of c.blocs || []) t += " " + (b.texte || "") + " " + (b.html || "") + " " + (b.lignes || []).join(" ");
+      }
     }
     return t.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim().slice(0, 3000);
+  });
+  // Tableaux : une ligne = des cases séparées par |
+  const decouper = (l) => String(l ?? "").split("|").map((x) => x.trim());
+  eleventyConfig.addFilter("cellules", decouper);
+  eleventyConfig.addFilter("nbColonnes", (lignes) => Math.max(1, ...(lignes || []).map((l) => decouper(l).length)));
+  // Mise en forme simple dans une case : **gras** et [texte](lien)
+  eleventyConfig.addFilter("cellule", (t) => {
+    const esc = String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    return esc
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
   });
   eleventyConfig.addFilter("lignes", (s) => String(s || "").split(/\r?\n/).filter(Boolean));
 

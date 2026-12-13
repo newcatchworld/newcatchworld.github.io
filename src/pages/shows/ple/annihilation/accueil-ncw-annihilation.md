@@ -1,11 +1,12 @@
 ---
 title: Accueil | NCW Annihilation
 sections:
-  - colonnes:
-      - texte: >-
-          <img src="/medias/images/Annihilation au Caire _ Destins de
-          Champions.png"><p></p>
-        images: false
+- colonnes:
+  - blocs:
+    - _block: images
+      alignement: gauche
+      liste:
+      - image: /medias/images/Annihilation au Caire _ Destins de Champions.png
 ordre: 20
 masquer_dans_liste: false
 brouillon: false

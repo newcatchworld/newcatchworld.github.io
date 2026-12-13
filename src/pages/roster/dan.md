@@ -3,49 +3,65 @@ title: Dan
 sections:
 - colonnes:
   - largeur: 50
-    texte: |-
-      <p class="text-center"><img alt="Dan (2)" height="545" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-8bab4511-7a70-443e-9ecf-bb7fa66b6c62.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_02_by_thetitorup_dmv8jo3-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy04YmFiNDUxMS03YTcwLTQ0M2UtOWVjZi1iYjdmYTY2YjZjNjIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.HWyKMPHpLkjJKaWwvLfKh4oIDI8qBV-XXDMlLa_op68" width="500"/></p>
+    blocs:
+    - _block: images
+      alignement: centre
+      liste:
+      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-8bab4511-7a70-443e-9ecf-bb7fa66b6c62.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_02_by_thetitorup_dmv8jo3-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy04YmFiNDUxMS03YTcwLTQ0M2UtOWVjZi1iYjdmYTY2YjZjNjIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.HWyKMPHpLkjJKaWwvLfKh4oIDI8qBV-XXDMlLa_op68
+        largeur: 500
+        description: Dan (2)
   - largeur: 50
-    texte: |-
-      <p class="text-center"><img alt="National Championship" height="169" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-9f0e20c4-0bb4-4136-ae50-d24da0b390c1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC05ZjBlMjBjNC0wYmI0LTQxMzYtYWU1MC1kMjRkYTBiMzkwYzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KuSrkxnfmqVNQG0_f1xzcMOSMyK6eCTVce56Verb4N0" width="300"/>  <a href="/pages/championships/national-championship.html">National Champion</a></p>
-      <p><strong>Prises de Finition :</strong> Pedigree</p>
-      <p><strong>Pays Natal :</strong> Belgique</p>
-      <p><strong>Carrière : </strong>2024-...</p>
-      <p><strong>Palmarès :</strong></p>
-      <p>- National Champion : 2 Fois</p>
-      <p>- Ring Champion : 1 Fois</p>
+    blocs:
+    - _block: texte
+      texte: |-
+        <p class="text-center"><img alt="National Championship" height="169" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-9f0e20c4-0bb4-4136-ae50-d24da0b390c1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC05ZjBlMjBjNC0wYmI0LTQxMzYtYWU1MC1kMjRkYTBiMzkwYzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KuSrkxnfmqVNQG0_f1xzcMOSMyK6eCTVce56Verb4N0" width="300"/>  <a href="/pages/championships/national-championship.html">National Champion</a></p>
+        <p><strong>Prises de Finition :</strong> Pedigree</p>
+        <p><strong>Pays Natal :</strong> Belgique</p>
+        <p><strong>Carrière : </strong>2024-...</p>
+        <p><strong>Palmarès :</strong></p>
+        <p>- National Champion : 2 Fois</p>
+        <p>- Ring Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
-  - texte: |-
-      <p>Actuel champion Ring World et National, Dan est un athlète complet. Leader des Devil’s Warriors, il combine puissance brute et stratégie pour dominer ses adversaires. Sa double ceinture témoigne de sa suprématie.</p>
+  - blocs:
+    - _block: texte
+      texte: <p>Actuel champion Ring World et National, Dan est un athlète complet. Leader des Devil’s Warriors, il combine puissance brute et stratégie pour dominer ses adversaires. Sa double ceinture témoigne de sa suprématie.</p>
 - titre: Débuts en solo (2024)
   colonnes:
-  - texte: |-
-      <p>Dan commence sa carrière en solo en se construisant une réputation de dur à cuire, avant de rejoindre The Devil’s Warriors (avec Antho et Naksyh), devenant l’une des forces dominantes de la division masculine. Rapidement, il se fait remarquer par son style puissant et ses victoires marquantes.</p>
+  - blocs:
+    - _block: texte
+      texte: <p>Dan commence sa carrière en solo en se construisant une réputation de dur à cuire, avant de rejoindre The Devil’s Warriors (avec Antho et Naksyh), devenant l’une des forces dominantes de la division masculine. Rapidement, il se fait remarquer par son style puissant et ses victoires marquantes.</p>
 - titre: Ring World & National Champion (2024-2025)
   colonnes:
-  - texte: |-
-      <p>Dan remporte le National Championship (date exacte à préciser selon ton canon), marquant le début d’un règne dominant.<br/>
-      Durant son run, il défend son titre contre plusieurs adversaires importants, prouvant qu’il est l’un des piliers de la fédération.</p>
-      <p>Il réussit à battre John Rimbaud pour remporter le Ring World Championship, devenant le visage de la fédération.<br/>
-      Son règne est marqué par sa domination et son attitude confiante.</p>
-      <p>Cependant, à Catchmania, Phenom prend sa revanche et bat Dan, mettant fin à son règne. Cette défaite est un coup dur pour Dan, qui repart à zéro et se concentre sur sa revanche et la reconquête du titre suprême.</p>
-      <p>À Catchmania 2025, Dan conserve son titre dans un match très attendu contre Bonono, confirmant sa suprématie dans la mid-card.</p>
+  - blocs:
+    - _block: texte
+      texte: |-
+        <p>Dan remporte le National Championship (date exacte à préciser selon ton canon), marquant le début d’un règne dominant.<br/>
+        Durant son run, il défend son titre contre plusieurs adversaires importants, prouvant qu’il est l’un des piliers de la fédération.</p>
+        <p>Il réussit à battre John Rimbaud pour remporter le Ring World Championship, devenant le visage de la fédération.<br/>
+        Son règne est marqué par sa domination et son attitude confiante.</p>
+        <p>Cependant, à Catchmania, Phenom prend sa revanche et bat Dan, mettant fin à son règne. Cette défaite est un coup dur pour Dan, qui repart à zéro et se concentre sur sa revanche et la reconquête du titre suprême.</p>
+        <p>À Catchmania 2025, Dan conserve son titre dans un match très attendu contre Bonono, confirmant sa suprématie dans la mid-card.</p>
 - titre: Rivalité avec les Loubards et Heel Turn (2025)
   colonnes:
-  - texte: |-
-      <p>Dan s’impose immédiatement comme l’un des piliers de Catch Attack dès Catchfest 2025, où il bat Dreynnito dans un match simple, lançant une ascension quasi ininterrompue vers les sommets.</p>
-      <p>Au fil des semaines, Dan enchaîne les victoires marquantes contre Darth, Rider et Dexter lors des épisodes d’Uprising d’octobre. Il consolide par de nombreuses défenses de titre, notamment contre Darth à Glory Storm 2025 et lors de Uprising Armageddon.</p>
-      <p>À partir de novembre, Dan adopte une attitude de plus en plus brutale et opportuniste, s’alliant à Antho, ce qui provoque un heel turn assumé. Le duo multiplie les agressions contre Granpita et R32, installant une rivalité majeure de fin d’année.</p>
-      <p>Lors de Clash of Champions, Dan bat Ilja Dragunov, renforçant son statut international.<br/>
-      Il conserve ensuite son titre à plusieurs reprises, notamment face à Darth à Revolution (13 décembre 2025), accompagné par Antho et Naksyh dans une posture d’autorité totale.</p>
+  - blocs:
+    - _block: texte
+      texte: |-
+        <p>Dan s’impose immédiatement comme l’un des piliers de Catch Attack dès Catchfest 2025, où il bat Dreynnito dans un match simple, lançant une ascension quasi ininterrompue vers les sommets.</p>
+        <p>Au fil des semaines, Dan enchaîne les victoires marquantes contre Darth, Rider et Dexter lors des épisodes d’Uprising d’octobre. Il consolide par de nombreuses défenses de titre, notamment contre Darth à Glory Storm 2025 et lors de Uprising Armageddon.</p>
+        <p>À partir de novembre, Dan adopte une attitude de plus en plus brutale et opportuniste, s’alliant à Antho, ce qui provoque un heel turn assumé. Le duo multiplie les agressions contre Granpita et R32, installant une rivalité majeure de fin d’année.</p>
+        <p>Lors de Clash of Champions, Dan bat Ilja Dragunov, renforçant son statut international.<br/>
+        Il conserve ensuite son titre à plusieurs reprises, notamment face à Darth à Revolution (13 décembre 2025), accompagné par Antho et Naksyh dans une posture d’autorité totale.</p>
 - titre: Fin des Devil's Warriors (2026)
   colonnes:
-  - texte: |-
-      <p>Antho trahit Dan en début d'année 2026 et effectue un heel turn. Les deux superstars s'affrontent lors de Battle Royale 2026 pour le Ring World Championship. Dan conserve son titre ; la rivalité s'arrête après ce match. Plus tard arrive la séparation des brands, Dan est envoyé à Uprising et Antho à AfterShock, cela confirme la séparation des Devil's Warriors.</p>
+  - blocs:
+    - _block: texte
+      texte: <p>Antho trahit Dan en début d'année 2026 et effectue un heel turn. Les deux superstars s'affrontent lors de Battle Royale 2026 pour le Ring World Championship. Dan conserve son titre ; la rivalité s'arrête après ce match. Plus tard arrive la séparation des brands, Dan est envoyé à Uprising et Antho à AfterShock, cela confirme la séparation des Devil's Warriors.</p>
 - titre: Rivalité avec Darth (2026-...)
   colonnes:
-  - texte: |-
-      <p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>
-      <p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d'après-match, interrompue par Dan avant même qu'elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu'ils auront plus souvent l'occasion de s'affronter sur le ring.</p>
+  - blocs:
+    - _block: texte
+      texte: |-
+        <p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>
+        <p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d'après-match, interrompue par Dan avant même qu'elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu'ils auront plus souvent l'occasion de s'affronter sur le ring.</p>
 ---

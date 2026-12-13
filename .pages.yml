@@ -40,47 +40,137 @@ content:
       - name: image
         label: Image de la vignette (page d'accueil)
         type: image
-      - name: contenu
-        label: Texte de l'actualité (tapez « / » pour insérer un modèle)
-        type: rich-text
-        options: &texte-riche
-          format: html
-          snippets:
-            - label: "Modèle : résultats d'un show"
-              source: |
-                <p><strong>NOM DU SHOW - JJ/MM/AAAA</strong></p>
-                <p>- <strong>Nom du titre Championship :</strong> Gagnant (c) def. Perdant</p>
-                <p>- Gagnant def. Perdant</p>
-                <p>- Gagnant def. Perdant 1, Perdant 2, Perdant 3</p>
-                <p>- Équipe 1 (Catcheur A &amp; Catcheur B) def. Équipe 2 (Catcheur C &amp; Catcheur D)</p>
-                <p>&nbsp;</p>
-            - label: "Modèle : ligne de match"
-              source: |
-                <p>- Gagnant def. Perdant</p>
-            - label: "Modèle : match de championnat"
-              source: |
-                <p>- <strong>Nom du titre Championship :</strong> Gagnant (c) def. Perdant</p>
-            - label: "Modèle : match à stipulation"
-              source: |
-                <p>- <strong>Type de match :</strong> Gagnant def. Perdant</p>
-            - label: "Modèle : infos d'une fiche roster"
-              source: |
-                <p><strong>Prise de Finition :</strong> -</p>
-                <p><strong>Ville d'Origine :</strong> -</p>
-                <p><strong>Carrière :</strong> 2026-...</p>
-                <p><strong>Palmarès :</strong> -</p>
-            - label: "Modèle : bouton orange"
-              source: |
-                <p class="text-center"><a class="btn btn-ncw" href="/">Texte du bouton</a></p>
-            - label: "Modèle : bouton rouge"
-              source: |
-                <p class="text-center"><a class="btn btn-rouge" href="/">Texte du bouton</a></p>
-            - label: "Modèle : annonce d'évènement"
-              source: |
-                <p><strong>La NCW est fière d'annoncer NOM DE L'ÉVÈNEMENT, le JOUR JJ MOIS AAAA à NOM DE LA SALLE (VILLE).</strong></p>
-                <p>Présentation de l'évènement…</p>
-                <p>Billets et diffusion : informations pratiques…</p>
-                <p>Rendez-vous en direct sur Twitch !</p>
+      - &blocs
+        name: blocs
+        label: "Contenu : ajoutez des blocs (texte, image, tableau…)"
+        type: block
+        list: true
+        blocks:
+          - name: texte
+            label: Texte
+            fields:
+              - name: texte
+                label: Texte (tapez « / » pour insérer un modèle)
+                type: rich-text
+                options: &texte-riche
+                  format: html
+                  snippets:
+                    - label: "Modèle : résultats d'un show"
+                      source: |
+                        <p><strong>NOM DU SHOW - JJ/MM/AAAA</strong></p>
+                        <p>- <strong>Nom du titre Championship :</strong> Gagnant (c) def. Perdant</p>
+                        <p>- Gagnant def. Perdant</p>
+                        <p>- Gagnant def. Perdant 1, Perdant 2, Perdant 3</p>
+                        <p>- Équipe 1 (Catcheur A &amp; Catcheur B) def. Équipe 2 (Catcheur C &amp; Catcheur D)</p>
+                        <p>&nbsp;</p>
+                    - label: "Modèle : ligne de match"
+                      source: |
+                        <p>- Gagnant def. Perdant</p>
+                    - label: "Modèle : match de championnat"
+                      source: |
+                        <p>- <strong>Nom du titre Championship :</strong> Gagnant (c) def. Perdant</p>
+                    - label: "Modèle : match à stipulation"
+                      source: |
+                        <p>- <strong>Type de match :</strong> Gagnant def. Perdant</p>
+                    - label: "Modèle : infos d'une fiche roster"
+                      source: |
+                        <p><strong>Prise de Finition :</strong> -</p>
+                        <p><strong>Ville d'Origine :</strong> -</p>
+                        <p><strong>Carrière :</strong> 2026-...</p>
+                        <p><strong>Palmarès :</strong> -</p>
+                    - label: "Modèle : bouton orange"
+                      source: |
+                        <p class="text-center"><a class="btn btn-ncw" href="/">Texte du bouton</a></p>
+                    - label: "Modèle : bouton rouge"
+                      source: |
+                        <p class="text-center"><a class="btn btn-rouge" href="/">Texte du bouton</a></p>
+                    - label: "Modèle : annonce d'évènement"
+                      source: |
+                        <p><strong>La NCW est fière d'annoncer NOM DE L'ÉVÈNEMENT, le JOUR JJ MOIS AAAA à NOM DE LA SALLE (VILLE).</strong></p>
+                        <p>Présentation de l'évènement…</p>
+                        <p>Billets et diffusion : informations pratiques…</p>
+                        <p>Rendez-vous en direct sur Twitch !</p>
+          - name: images
+            label: Image(s)
+            fields:
+              - name: alignement
+                label: Alignement
+                type: select
+                default: centre
+                options:
+                  values:
+                    - { value: centre, label: Centré }
+                    - { value: gauche, label: À gauche }
+                    - { value: droite, label: À droite }
+              - name: liste
+                label: Images (plusieurs = côte à côte)
+                type: object
+                list:
+                  collapsible:
+                    collapsed: false
+                    summary: "Image {index}"
+                fields:
+                  - name: image
+                    label: Image
+                    type: image
+                  - name: largeur
+                    label: Largeur en pixels (ex. 300 ; vide = taille d'origine)
+                    type: number
+                    options:
+                      min: 20
+                      max: 2000
+                  - name: lien
+                    label: Lien au clic (facultatif, ex. /pages/roster/jason-x.html)
+                    type: string
+                  - name: description
+                    label: Description de l'image (facultatif)
+                    type: string
+          - name: tableau
+            label: Tableau
+            fields:
+              - name: titre
+                label: Titre au-dessus du tableau (facultatif)
+                type: string
+              - name: entete
+                label: La 1re ligne est l'en-tête (en gras)
+                type: boolean
+                default: true
+              - name: lignes
+                label: "Lignes : séparez les cases par | (ex. 1 | Jason X def. Lockdown | Match simple)"
+                description: "Mettez **entre deux étoiles** pour du gras, et [texte](/lien) pour un lien."
+                type: string
+                list: true
+          - name: liste
+            label: Liste automatique (actualités, pages)
+            fields:
+              - name: type
+                label: Que lister ?
+                type: select
+                default: sous-pages
+                options:
+                  values:
+                    - { value: actualites, label: Dernières actualités }
+                    - { value: sous-pages, label: Pages de cette rubrique }
+              - name: nombre
+                label: Nombre d'actualités à afficher
+                type: number
+              - name: images
+                label: Afficher les images
+                type: boolean
+              - name: par_ligne
+                label: Cartes par ligne (1 à 4)
+                type: number
+                options:
+                  min: 1
+                  max: 4
+          - name: code
+            label: Code HTML (avancé, vidéos…)
+            fields:
+              - name: html
+                label: Code HTML
+                type: code
+                options:
+                  format: html
       - &sections
         name: sections
         label: Contenu de la page (mise en page avancée, facultatif)
@@ -105,44 +195,16 @@ content:
                 collapsed: true
                 summary: "Colonne {index}"
             fields:
-              - name: texte
-                label: Texte et images (tapez « / » pour insérer un modèle)
-                type: rich-text
-                options: *texte-riche
+              - *blocs
               - name: largeur
-                label: Largeur en % (vide = largeur automatique)
+                label: Largeur de la colonne en % (vide = automatique)
                 type: number
                 options:
                   min: 5
                   max: 100
-              - name: special
-                label: Liste automatique (facultatif)
-                type: select
-                options:
-                  values:
-                    - { value: "", label: "Aucune" }
-                    - { value: actualites, label: "Dernières actualités" }
-                    - { value: sous-pages, label: "Pages de cette rubrique" }
-              - name: nombre
-                label: Nombre d'actualités à afficher
-                type: number
-              - name: images
-                label: Afficher les images dans la liste
-                type: boolean
-              - name: par_ligne
-                label: Cartes par ligne (1 à 4)
-                type: number
-                options:
-                  min: 1
-                  max: 4
               - name: fond
                 label: Couleur de fond de la colonne (facultatif)
                 type: string
-              - name: html
-                label: Code HTML (avancé, pour vidéos et blocs spéciaux)
-                type: code
-                options:
-                  format: html
       - name: brouillon
         label: Brouillon (ne pas publier)
         type: boolean
@@ -186,10 +248,7 @@ content:
       - name: adresse
         label: Adresse (1re ligne = nom de la salle)
         type: text
-      - name: contenu
-        label: Présentation de l'évènement (facultatif)
-        type: rich-text
-        options: *texte-riche
+      - *blocs
       - *sections
       - name: brouillon
         label: Brouillon (ne pas publier)

@@ -51,14 +51,19 @@ Chaque page est une suite de **sections**, comme les « lignes » d'e-monsite :
 
 - une section peut avoir un **titre** (par ex. `JUILLET 2026`) et une **couleur de fond** ;
 - chaque section contient une ou plusieurs **colonnes** côte à côte ;
-- dans une colonne, vous écrivez dans **Texte et images**, comme dans un traitement de texte (gras, liens, images…).
+- chaque colonne contient des **blocs**, les uns sous les autres. Cliquez sur **+** pour ajouter un bloc et choisissez son type.
 
-Pour ajouter les résultats d'un nouveau show : ouvrez la page de résultats de l'année, puis ajoutez du texte dans la section du mois en cours, ou créez une nouvelle section `DÉCEMBRE 2026`.
+| Bloc | À quoi il sert |
+|---|---|
+| **Texte** | Du texte, comme dans un traitement de texte (gras, liens…). Tapez **/** pour insérer un modèle. |
+| **Image(s)** | Une ou plusieurs images côte à côte. Pour chaque image : le fichier, la **largeur en pixels** (ex. `300`), un lien au clic si vous voulez. L'alignement (centré, à gauche, à droite) se choisit pour tout le bloc. |
+| **Tableau** | Une ligne de tableau = une ligne de texte, avec les cases séparées par `\|`. Ex. : `4 \| Jason X def. Lockdown \| Match simple`. Cliquez sur **+** pour ajouter une ligne ; faites glisser une ligne pour la déplacer. `**texte**` met en gras. |
+| **Liste automatique** | Les dernières actualités (comme sur l'accueil) ou la liste des pages de la rubrique. |
+| **Code HTML** | Réservé aux vidéos YouTube et blocs spéciaux repris de l'ancien site. Vous pouvez le laisser tel quel. |
 
-Les options spéciales d'une colonne :
+**Ajouter une ligne à un tableau de résultats** : ouvrez le bloc Tableau, cliquez sur **+** sous la dernière ligne et tapez par exemple `8 | Antho def. Djow | Ladder Match`. Si une ligne a moins de cases que les autres, sa dernière case s'étend jusqu'au bout du tableau (pratique pour une ligne « TOTAL » ou un titre).
 
-- **Liste automatique** : « Dernières actualités » affiche les cartes de news, comme sur l'accueil. « Pages de cette rubrique » liste automatiquement les sous-pages.
-- **Code HTML (avancé)** : utilisé pour une vingtaine de blocs spéciaux repris de l'ancien site (vidéos YouTube, tableaux mis en forme, etc.). Vous pouvez le laisser tel quel.
+**Changer la taille d'une image** : ouvrez le bloc Image(s) et modifiez **Largeur en pixels**. Pour remplacer l'image, cliquez sur l'image puis **Upload**.
 
 Pour changer l'ordre des pages dans une rubrique, modifiez **Position dans la liste** (10, 20, 30…).
 
@@ -71,7 +76,7 @@ Pour changer l'ordre des pages dans une rubrique, modifiez **Position dans la li
 
 La fiche s'affiche comme les fiches actuelles : photo à gauche, informations à droite, puis biographie et parcours. Pensez ensuite à ajouter sa photo sur la page **Rosters**, qui est faite à la main.
 
-**Nouvelle actualité** : titre, date, image de vignette, puis **Texte de l'actualité**. Elle apparaît automatiquement en tête de l'accueil.
+**Nouvelle actualité** : titre, date, image de vignette, puis le **Contenu** : ajoutez un bloc Texte (et des blocs Image(s) ou Tableau si besoin). Elle apparaît automatiquement en tête de l'accueil.
 
 **Nouvel évènement** : nom, date et heure, affiche, lieu, adresse et, si vous voulez, une présentation.
 
@@ -87,7 +92,7 @@ La fiche s'affiche comme les fiches actuelles : photo à gauche, informations à
 | Bouton orange / bouton rouge | Un bouton centré, comme « Résultats » ou « PLUS DE NEWS » |
 | Annonce d'évènement | Un texte d'annonce type à compléter |
 
-Pour ajouter un **nouveau mois de résultats** : ouvrez la page de résultats de l'année, ajoutez une section, mettez le mois en titre (`JANVIER 2027`), ajoutez une colonne, puis tapez **/** et choisissez « Résultats d'un show ».
+Pour ajouter un **nouveau mois de résultats** : ouvrez la page de résultats de l'année, ajoutez une section, mettez le mois en titre (`JANVIER 2027`), ajoutez une colonne, puis un bloc **Texte**, tapez **/** et choisissez « Résultats d'un show ».
 
 ---
 

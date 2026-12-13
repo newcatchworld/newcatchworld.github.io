@@ -2,5 +2,7 @@
 title: Shock Wave
 sections:
 - colonnes:
-  - special: sous-pages
+  - blocs:
+    - _block: liste
+      type: sous-pages
 ---

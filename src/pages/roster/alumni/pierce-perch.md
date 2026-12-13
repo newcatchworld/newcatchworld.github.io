@@ -4,12 +4,19 @@ masquer_dans_liste: true
 sections:
 - colonnes:
   - largeur: 50
-    texte: |-
-      <p class="text-center"><img alt="Catch Attack - Pierce Perch render" height="545" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlbd3ik-a9dc6bdd-ab6c-4f78-b45b-f3d7997ecd96.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxiZDNpay1hOWRjNmJkZC1hYjZjLTRmNzgtYjQ1Yi1mM2Q3OTk3ZWNkOTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0YJaltOm8zl-6kl81EUWSFT8WHZJA1PUAwNhMyzKkKs" width="500"/></p>
+    blocs:
+    - _block: images
+      alignement: centre
+      liste:
+      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlbd3ik-a9dc6bdd-ab6c-4f78-b45b-f3d7997ecd96.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxiZDNpay1hOWRjNmJkZC1hYjZjLTRmNzgtYjQ1Yi1mM2Q3OTk3ZWNkOTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0YJaltOm8zl-6kl81EUWSFT8WHZJA1PUAwNhMyzKkKs
+        largeur: 500
+        description: Catch Attack - Pierce Perch render
   - largeur: 50
-    texte: |-
-      <p><strong>Prise de Finition :</strong> Butterfly Lift Twisting Cutter / Vertebreaker</p>
-      <p><strong>Ville Natale :</strong> Winnipeg, Canada</p>
-      <p><strong>Carrière :</strong> 2026</p>
-      <p><strong>Palmarès :</strong> -</p>
+    blocs:
+    - _block: texte
+      texte: |-
+        <p><strong>Prise de Finition :</strong> Butterfly Lift Twisting Cutter / Vertebreaker</p>
+        <p><strong>Ville Natale :</strong> Winnipeg, Canada</p>
+        <p><strong>Carrière :</strong> 2026</p>
+        <p><strong>Palmarès :</strong> -</p>
 ---

@@ -3,5 +3,7 @@ title: Résultats | NCW AfterShock
 ordre: 10
 sections:
 - colonnes:
-  - special: sous-pages
+  - blocs:
+    - _block: liste
+      type: sous-pages
 ---

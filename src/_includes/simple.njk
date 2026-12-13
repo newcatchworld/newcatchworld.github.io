@@ -1,3 +1,4 @@
+{% import "blocs.njk" as blocsMacro with context %}
 {# Champs simples remplis depuis l'administration : fiche roster, texte d'actualité, présentation d'évènement #}
 {% if photo or prise_de_finition or ville_origine or carriere or palmares %}
 <div class="row-container container">
@@ -36,6 +37,13 @@
   </div>
 </div>
 {% endfor %}
+{% if blocs and blocs.length %}
+<div class="row-container container">
+  <div class="row-content">
+    {{ blocsMacro.afficher(blocs, collections, page, site) }}
+  </div>
+</div>
+{% endif %}
 {% if contenu %}
 <div class="row-container container">
   <div class="row-content">

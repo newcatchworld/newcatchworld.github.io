@@ -187,3 +187,11 @@ address { color: #ddd; margin-top: 1rem; }
   align-items: center; justify-content: center; cursor: pointer; z-index: 20;
 }
 #scroll-to-top.visible { display: flex; }
+
+/* Blocs d'images et tableaux */
+.bloc-images img { max-width: 100%; height: auto; vertical-align: middle; margin: 2px; }
+.tableau-conteneur { overflow-x: auto; margin-bottom: 1rem; }
+.table-resultats th { font-weight: 700; text-align: center; }
+.tableau-titre { font-size: 1.3rem; text-align: center; }
+.table-resultats td:first-child { text-align: center; }
+.table-resultats td, .table-resultats th { border-color: #fff; vertical-align: middle; }
