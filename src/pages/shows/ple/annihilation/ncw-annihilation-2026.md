@@ -21,7 +21,7 @@ sections:
               - " | Granpita vs. Darth (c) | Ladder Match pour le NCW World Championship"
               - " | The Nation (Aric Diamond & Shoot Hudson) vs. The Anarchists (Azazyel & Bonono) (c) | Tag Team Match pour les NCW World Tag Team Championship"
               - " | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour les Inaugural NCW Women's World Tag Team Championship"
-              - " | Yavanah vs. Lilian Kennedy | Falls Count Anywhere Tag Team Match pour les Inaugural NCW Women's World Tag Team Championship"
+              - " | Yavanah vs. Lilian Kennedy | Match simple pour le NCW Women's World Championship"
             _block: tableau
         espace: false
 ordre: 10
