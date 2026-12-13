@@ -7,9 +7,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-47e6fdc8-dada-4496-bf9e-1a5618ace4ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS00N2U2ZmRjOC1kYWRhLTQ0OTYtYmY5ZS0xYTU2MThhY2U0YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.XVGNun7tR7XLvZvrNa_zu3TVgtyH7DPVDKyvRzPfaxo
-        largeur: 500
+      - largeur: 500
         description: Sundae
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-47e6fdc8-dada-4496-bf9e-1a5618ace4ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS00N2U2ZmRjOC1kYWRhLTQ0OTYtYmY5ZS0xYTU2MThhY2U0YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.XVGNun7tR7XLvZvrNa_zu3TVgtyH7DPVDKyvRzPfaxo
   - largeur: 50
     blocs:
     - _block: texte

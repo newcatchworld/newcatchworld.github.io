@@ -7,9 +7,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlnynjk-b441d851-ffa1-4412-94c7-5e021c48ed1d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxueW5qay1iNDQxZDg1MS1mZmExLTQ0MTItOTRjNy01ZTAyMWM0OGVkMWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.7D0bRimTtXY7OSZsu55OHpU9IDqbydK2dXQTBVt479k
-        largeur: 300
+      - largeur: 300
         description: Revolution Logo 2026
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlnynjk-b441d851-ffa1-4412-94c7-5e021c48ed1d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxueW5qay1iNDQxZDg1MS1mZmExLTQ0MTItOTRjNy01ZTAyMWM0OGVkMWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.7D0bRimTtXY7OSZsu55OHpU9IDqbydK2dXQTBVt479k
     - _block: texte
       texte: <p class="text-center"><strong>Date :</strong> 25 Janvier 2026 | <strong>Lieu et Ville :</strong> Forest National, Bruxelles | <strong>Theme Song :</strong> "<em>Revolution</em>" de Pennywise</p>
 - titre: Tableau des résultats

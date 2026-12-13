@@ -6,9 +6,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmzzd4v-8418af62-e10c-49d8-a06e-d60abf12169e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16emQ0di04NDE4YWY2Mi1lMTBjLTQ5ZDgtYTA2ZS1kNjBhYmYxMjE2OWUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3gTtkdVGoiVVMsnlTaIfxbhU4SKVK-SjadHGJ2KGkQI
-        largeur: 300
+      - largeur: 300
         description: NCW Revolution Logo
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmzzd4v-8418af62-e10c-49d8-a06e-d60abf12169e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16emQ0di04NDE4YWY2Mi1lMTBjLTQ5ZDgtYTA2ZS1kNjBhYmYxMjE2OWUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3gTtkdVGoiVVMsnlTaIfxbhU4SKVK-SjadHGJ2KGkQI
     - _block: texte
       texte: <p class="text-center"><strong>Date :</strong> 18 Juillet 2026 | <strong>Lieu et Ville :</strong> Palais des Sports Jacques Chirac, Montauban | <strong>Theme Song :</strong> "<em>Revolution</em>" de Pennywise</p>
 - titre: Tableau des résultats

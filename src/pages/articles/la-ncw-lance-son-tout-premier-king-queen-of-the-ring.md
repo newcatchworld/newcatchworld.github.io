@@ -1,7 +1,6 @@
 ---
 title: LA NCW LANCE SON TOUT PREMIER KING & QUEEN OF THE RING
 date: 2026-08-21T20:03
-image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmoiao5-13dd5a47-a408-4a06-abfe-a121a2b334ec.png/v1/fill/w_1280,h_721,q_80,strp/ncw_king_and_queen_of_the_ring_2026_by_thetitorup_dmoiao5-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIxIiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbW9pYW81LTEzZGQ1YTQ3LWE0MDgtNGEwNi1hYmZlLWExMjFhMmIzMzRlYy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.6u4yCus8zetmgCnFE_k4FWy6ld5oT8XO0TfTzmG0xqs
 ordre: 70
 sections:
 - colonnes:
@@ -9,12 +8,12 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmoiao5-13dd5a47-a408-4a06-abfe-a121a2b334ec.png/v1/fill/w_1280,h_721,q_80,strp/ncw_king_and_queen_of_the_ring_2026_by_thetitorup_dmoiao5-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIxIiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbW9pYW81LTEzZGQ1YTQ3LWE0MDgtNGEwNi1hYmZlLWExMjFhMmIzMzRlYy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.6u4yCus8zetmgCnFE_k4FWy6ld5oT8XO0TfTzmG0xqs
-        description: NCW King and Queen of the Ring 2026
+      - description: NCW King and Queen of the Ring 2026
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmoiao5-13dd5a47-a408-4a06-abfe-a121a2b334ec.png/v1/fill/w_1280,h_721,q_80,strp/ncw_king_and_queen_of_the_ring_2026_by_thetitorup_dmoiao5-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIxIiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbW9pYW81LTEzZGQ1YTQ3LWE0MDgtNGEwNi1hYmZlLWExMjFhMmIzMzRlYy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.6u4yCus8zetmgCnFE_k4FWy6ld5oT8XO0TfTzmG0xqs
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmoiao5-0a66dc04-8a1b-4714-a637-b980a98ba45d.png/v1/fill/w_1280,h_721,q_80,strp/ChatGPT%20Image%2021%20ao%C3%BBt%202026,%2018_36_21.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIxIiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbW9pYW81LTBhNjZkYzA0LThhMWItNDcxNC1hNjM3LWI5ODBhOThiYTQ1ZC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FH6a1CHUMXefBJTl_aD2stSXVvfH7JQCCWUTtvTJmF8
+      - adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmoiao5-0a66dc04-8a1b-4714-a637-b980a98ba45d.png/v1/fill/w_1280,h_721,q_80,strp/ChatGPT%20Image%2021%20ao%C3%BBt%202026,%2018_36_21.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIxIiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbW9pYW81LTBhNjZkYzA0LThhMWItNDcxNC1hNjM3LWI5ODBhOThiYTQ1ZC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FH6a1CHUMXefBJTl_aD2stSXVvfH7JQCCWUTtvTJmF8
     - _block: texte
       texte: |-
         <p>Une nouvelle compétition majeure s’apprête à faire son entrée à la NCW. À partir du 31 août 2026, les Superstars d’AfterShock et d’Uprising s’affronteront dans les tout premiers tournois King of the Ring et Queen of the Ring de l’histoire de la compagnie.</p>
@@ -55,4 +54,5 @@ sections:
         <p>Deux noms entreront dans les livres d’histoire.</p>
         <p>Deux Superstars obtiendront leur billet pour Battle Royale 2027.</p>
         <p>La route vers le trône commence le 31 août. Qui portera la couronne ?</p>
+image_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmoiao5-13dd5a47-a408-4a06-abfe-a121a2b334ec.png/v1/fill/w_1280,h_721,q_80,strp/ncw_king_and_queen_of_the_ring_2026_by_thetitorup_dmoiao5-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIxIiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbW9pYW81LTEzZGQ1YTQ3LWE0MDgtNGEwNi1hYmZlLWExMjFhMmIzMzRlYy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.6u4yCus8zetmgCnFE_k4FWy6ld5oT8XO0TfTzmG0xqs
 ---

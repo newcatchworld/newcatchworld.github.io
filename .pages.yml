@@ -5,8 +5,8 @@ settings:
     merge: true   # garde les réglages qu'on n'affiche pas dans les formulaires
 
 media:
-  input: src/medias/images
-  output: /medias/images
+  input: src/medias
+  output: /medias
 
 content:
   - name: actualites
@@ -40,6 +40,11 @@ content:
       - name: image
         label: Image de la vignette (page d'accueil)
         type: image
+        options:
+          path: images
+      - name: image_adresse
+        label: OU adresse d'une image en ligne pour la vignette
+        type: string
       - &blocs
         name: blocs
         label: "Contenu : ajoutez des blocs (texte, image, tableau…)"
@@ -111,8 +116,13 @@ content:
                     summary: "Image {index}"
                 fields:
                   - name: image
-                    label: Image
+                    label: Image (envoyée depuis votre ordinateur)
                     type: image
+                    options:
+                      path: images
+                  - name: adresse
+                    label: OU adresse d'une image en ligne (clic droit sur l'image DeviantArt → Copier l'adresse de l'image)
+                    type: string
                   - name: largeur
                     label: Largeur en pixels (ex. 300 ; vide = taille d'origine)
                     type: number
@@ -205,6 +215,9 @@ content:
               - name: fond
                 label: Couleur de fond de la colonne (facultatif)
                 type: string
+              - name: espace
+                label: Colonne vide (sert juste d'espace)
+                type: boolean
       - name: brouillon
         label: Brouillon (ne pas publier)
         type: boolean
@@ -242,6 +255,11 @@ content:
       - name: image
         label: Affiche / logo
         type: image
+        options:
+          path: images
+      - name: image_adresse
+        label: OU adresse d'une image en ligne
+        type: string
       - name: lieu
         label: Lieu (une ligne, ex. Rhénus Sport - Strasbourg)
         type: string
@@ -275,8 +293,13 @@ content:
         type: string
         required: true
       - name: photo
-        label: Photo
+        label: Photo (envoyée depuis votre ordinateur)
         type: image
+        options:
+          path: images
+      - name: photo_adresse
+        label: OU adresse d'une image en ligne (DeviantArt…)
+        type: string
       - name: prise_de_finition
         label: Prise de finition
         type: string

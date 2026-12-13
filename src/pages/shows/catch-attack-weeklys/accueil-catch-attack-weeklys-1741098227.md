@@ -6,9 +6,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/djaopew-04927baa-3374-442f-9312-4b52cffa86b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGphb3Bldy0wNDkyN2JhYS0zMzc0LTQ0MmYtOTMxMi00YjUyY2ZmYTg2YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.UOlbCSUQKKCs-YeGhRBtsdNlIqygl3X_1cTd8-NPWVA
-        largeur: 300
+      - largeur: 300
         description: Extreme Attack Logo 2025
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/djaopew-04927baa-3374-442f-9312-4b52cffa86b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGphb3Bldy0wNDkyN2JhYS0zMzc0LTQ0MmYtOTMxMi00YjUyY2ZmYTg2YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.UOlbCSUQKKCs-YeGhRBtsdNlIqygl3X_1cTd8-NPWVA
     - _block: texte
       texte: <h3 class="text-center"><a href="/pages/shows/catch-attack-weeklys/accueil-catch-attack-weeklys-1741098227.html">RÉSULTATS DES ÉPISODES DE EXTREME ATTACK</a></h3>
 - colonnes:

@@ -65,6 +65,8 @@ Chaque page est une suite de **sections**, comme les « lignes » d'e-monsite :
 
 **Changer la taille d'une image** : ouvrez le bloc Image(s) et modifiez **Largeur en pixels**. Pour remplacer l'image, cliquez sur l'image puis **Upload**.
 
+**Image en ligne (DeviantArt…)** : au lieu d'envoyer un fichier, vous pouvez coller son adresse dans le champ **OU adresse d'une image en ligne** (sur DeviantArt : clic droit sur l'image → *Copier l'adresse de l'image*). Laissez alors le champ Image vide. Attention : ces adresses DeviantArt peuvent cesser de fonctionner un jour ; une image envoyée depuis votre ordinateur, elle, reste toujours.
+
 Pour changer l'ordre des pages dans une rubrique, modifiez **Position dans la liste** (10, 20, 30…).
 
 ### Les modèles déjà remplis

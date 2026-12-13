@@ -8,9 +8,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvr8x-8010319a-34ad-4a11-9a8a-2509c9f5c3c8.png/v1/fill/w_856,h_933/catch_attack___tito_by_thetitorup_dkfvr8x-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdnI4eC04MDEwMzE5YS0zNGFkLTRhMTEtOWE4YS0yNTA5YzlmNWMzYzgucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.W6wWvnxy6N-JOdpkmXdMwkrbewgOoKzxPjL6II3Akoo
-        largeur: 500
+      - largeur: 500
         description: Tito
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvr8x-8010319a-34ad-4a11-9a8a-2509c9f5c3c8.png/v1/fill/w_856,h_933/catch_attack___tito_by_thetitorup_dkfvr8x-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdnI4eC04MDEwMzE5YS0zNGFkLTRhMTEtOWE4YS0yNTA5YzlmNWMzYzgucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.W6wWvnxy6N-JOdpkmXdMwkrbewgOoKzxPjL6II3Akoo
   - largeur: 50
     blocs:
     - _block: texte

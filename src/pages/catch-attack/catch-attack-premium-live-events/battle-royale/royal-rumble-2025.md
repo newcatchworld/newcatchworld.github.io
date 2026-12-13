@@ -6,9 +6,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmztakf-377a6b62-4458-46c7-8a3f-0d8fd7ecc748.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16dGFrZi0zNzdhNmI2Mi00NDU4LTQ2YzctOGEzZi0wZDhmZDdlY2M3NDgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xZJz0X6h1qppEYjByUwSWBYpfGU8mNZ3Z_csyG4hpAo
-        largeur: 500
+      - largeur: 500
         description: Catch Attack Royal Rumble 2025 Logo
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmztakf-377a6b62-4458-46c7-8a3f-0d8fd7ecc748.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16dGFrZi0zNzdhNmI2Mi00NDU4LTQ2YzctOGEzZi0wZDhmZDdlY2M3NDgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xZJz0X6h1qppEYjByUwSWBYpfGU8mNZ3Z_csyG4hpAo
     - _block: texte
       texte: <p class="text-center"><strong>Date :</strong> 1 Février 2025 | <strong>Lieu et Ville :</strong> Arkéa Arena, Bordeaux</p>
 - titre: MATCHS

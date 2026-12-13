@@ -6,9 +6,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmo7duy-16281966-cf9b-431b-a49d-0f757692a23b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1vN2R1eS0xNjI4MTk2Ni1jZjliLTQzMWItYTQ5ZC0wZjc1NzY5MmEyM2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._OMcpdATvNu9JUuMYiecJ-Nbl_WQMm8WTXjGz4-1DW0
-        largeur: 300
+      - largeur: 300
         description: NCW Revolution September 2026 logo
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmo7duy-16281966-cf9b-431b-a49d-0f757692a23b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1vN2R1eS0xNjI4MTk2Ni1jZjliLTQzMWItYTQ5ZC0wZjc1NzY5MmEyM2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._OMcpdATvNu9JUuMYiecJ-Nbl_WQMm8WTXjGz4-1DW0
     - _block: texte
       texte: <p class="text-center"><strong>Date :</strong> 6 Septembre 2026 | <strong>Lieu et Ville :</strong> Zénith d’Auvergne, Clermont-Ferrand | <strong>Theme Song :</strong> "<em>Revolution</em>" de Pennywise</p>
 - titre: Tableau des résultats

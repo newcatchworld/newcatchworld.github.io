@@ -6,8 +6,8 @@
 
   {% elif b._block == "images" and b.liste %}
     <p class="bloc-images {% if b.alignement == 'gauche' %}text-left{% elif b.alignement == 'droite' %}text-right{% else %}text-center{% endif %}">
-      {% for i in b.liste %}{% if i.image %}
-        {% if i.lien %}<a href="{{ i.lien }}"{% if i.lien.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{% endif %}<img src="{{ i.image }}" alt="{{ i.description or '' }}"{% if i.largeur %} width="{{ i.largeur }}"{% endif %} loading="lazy">{% if i.lien %}</a>{% endif %}
+      {% for i in b.liste %}{% set src = i.image or i.adresse %}{% if src %}
+        {% if i.lien %}<a href="{{ i.lien }}"{% if i.lien.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{% endif %}<img src="{{ src }}" alt="{{ i.description or '' }}"{% if i.largeur %} width="{{ i.largeur }}"{% endif %} loading="lazy">{% if i.lien %}</a>{% endif %}
       {% endif %}{% endfor %}
     </p>
 

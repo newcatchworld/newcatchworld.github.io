@@ -46,6 +46,9 @@ export default function (eleventyConfig) {
   );
 
   eleventyConfig.addGlobalData("eleventyComputed", {
+    // image envoyée OU adresse d'une image en ligne
+    image: (data) => data.image || data.image_adresse,
+    photo: (data) => data.photo || data.photo_adresse,
     permalink: (data) => {
       if (data.permalink !== undefined && !String(data.page.inputPath).endsWith(".md")) return data.permalink;
       if (String(data.page.inputPath).endsWith(".md")) {

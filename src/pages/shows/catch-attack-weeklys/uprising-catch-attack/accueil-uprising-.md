@@ -8,9 +8,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkl4dhn-083aa6a4-2285-4435-81bb-099c9047167b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtsNGRobi0wODNhYTZhNC0yMjg1LTQ0MzUtODFiYi0wOTljOTA0NzE2N2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.u6pl2M_8UBq2osDeUcPLMSgWWvEfg1O3Il6472O2a1U
-        largeur: 300
+      - largeur: 300
         description: Catch Attack - Uprising
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkl4dhn-083aa6a4-2285-4435-81bb-099c9047167b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtsNGRobi0wODNhYTZhNC0yMjg1LTQ0MzUtODFiYi0wOTljOTA0NzE2N2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.u6pl2M_8UBq2osDeUcPLMSgWWvEfg1O3Il6472O2a1U
     - _block: texte
       texte: <h2 class="text-center"><a href="/pages/shows/catch-attack-weeklys/uprising-catch-attack/resultats-uprising/">RÉSULTATS DE UPRISING</a></h2>
 - titre: '2026'
@@ -204,5 +204,5 @@ sections:
           })();
         </script>
 - colonnes:
-  - blocs: []
+  - espace: true
 ---

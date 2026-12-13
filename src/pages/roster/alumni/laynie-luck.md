@@ -4,7 +4,7 @@ masquer_dans_liste: true
 sections:
 - colonnes:
   - largeur: 50
-    blocs: []
+    espace: true
   - largeur: 50
     blocs:
     - _block: texte

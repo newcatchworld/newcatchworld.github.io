@@ -39,13 +39,13 @@ sections:
       lignes:
       - Clara & Kermitt | Naksyh & Azayel | Naksyh & Azazyel | Hiaraa & Marlin
       - Naksyh & Azazyel
-      - ''
+      - ' '
       - Yavanah & Dexter | Mimi & Bonono
       - Mimi & Bonono
-      - ''
+      - ' '
       - Emilie & Dan | Emilie & Dan | Hiaraa & Marlin
       - Makura & Phenom
-      - ''
+      - ' '
       - Hiaraa & Marlin | Hiaraa & Marlin
       - Micheline & Mr. Cobr4k
 ---

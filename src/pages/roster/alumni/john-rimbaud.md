@@ -8,9 +8,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvouo-e6fd1350-da66-40d3-926d-a4c9e672b3cb.png/v1/fill/w_856,h_933/catch_attack___john_rimbaud_by_thetitorup_dkfvouo-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdm91by1lNmZkMTM1MC1kYTY2LTQwZDMtOTI2ZC1hNGM5ZTY3MmIzY2IucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.fdUY_Dz28qpfE2V6U251IFuDzk6UUqKNX9Y5lFl1X9U
-        largeur: 500
+      - largeur: 500
         description: John Rimbaud
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvouo-e6fd1350-da66-40d3-926d-a4c9e672b3cb.png/v1/fill/w_856,h_933/catch_attack___john_rimbaud_by_thetitorup_dkfvouo-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdm91by1lNmZkMTM1MC1kYTY2LTQwZDMtOTI2ZC1hNGM5ZTY3MmIzY2IucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.fdUY_Dz28qpfE2V6U251IFuDzk6UUqKNX9Y5lFl1X9U
   - largeur: 50
     blocs:
     - _block: texte

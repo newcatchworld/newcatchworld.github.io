@@ -8,9 +8,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkucgi0-18e53afc-ee82-4d8b-abe5-336937d6b1dc.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGt1Y2dpMC0xOGU1M2FmYy1lZTgyLTRkOGItYWJlNS0zMzY5MzdkNmIxZGMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.di0FLSrrevtNf2--cQ24fT553k6BNhqCdOYk5wZ-vSU
-        largeur: 300
+      - largeur: 300
         description: Catch Attack - After Shock Logo
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkucgi0-18e53afc-ee82-4d8b-abe5-336937d6b1dc.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGt1Y2dpMC0xOGU1M2FmYy1lZTgyLTRkOGItYWJlNS0zMzY5MzdkNmIxZGMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.di0FLSrrevtNf2--cQ24fT553k6BNhqCdOYk5wZ-vSU
     - _block: texte
       texte: <h2 class="text-center"><a href="/pages/shows/catch-attack-weeklys/aftershock-catch-attack/resultats-aftershock/">RÉSULTATS DE AFTERSHOCK</a></h2>
 - titre: '2026'
@@ -202,5 +202,5 @@ sections:
           })();
         </script></div>
 - colonnes:
-  - blocs: []
+  - espace: true
 ---

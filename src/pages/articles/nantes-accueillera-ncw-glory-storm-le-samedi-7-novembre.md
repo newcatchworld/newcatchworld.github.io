@@ -1,7 +1,6 @@
 ---
 title: Nantes accueillera NCW Glory Storm le samedi 7 novembre
 date: 2026-09-01T16:30
-image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmqzs6c-06911d5f-e9ef-4dae-b425-8fd9a6c2dd7e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1xenM2Yy0wNjkxMWQ1Zi1lOWVmLTRkYWUtYjQyNS04ZmQ5YTZjMmRkN2UucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xcp1oQqMFKgo5N8k5gppvFBBW8Miyuhr4SSczZb0nEw
 ordre: 110
 sections:
 - colonnes:
@@ -9,8 +8,8 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmqzs6c-06911d5f-e9ef-4dae-b425-8fd9a6c2dd7e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1xenM2Yy0wNjkxMWQ1Zi1lOWVmLTRkYWUtYjQyNS04ZmQ5YTZjMmRkN2UucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xcp1oQqMFKgo5N8k5gppvFBBW8Miyuhr4SSczZb0nEw
-        description: NCW Glory Storm 2026 annonce
+      - description: NCW Glory Storm 2026 annonce
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmqzs6c-06911d5f-e9ef-4dae-b425-8fd9a6c2dd7e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1xenM2Yy0wNjkxMWQ1Zi1lOWVmLTRkYWUtYjQyNS04ZmQ5YTZjMmRkN2UucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xcp1oQqMFKgo5N8k5gppvFBBW8Miyuhr4SSczZb0nEw
     - _block: texte
       texte: |-
         <p>L’un des événements historiques de Catch Attack s’apprête à tirer sa révérence.</p>
@@ -21,4 +20,5 @@ sections:
         <p>Samedi 7 novembre 2026<br/>
         Stade de la Beaujoire — Nantes, France </p>
         <p>Après deux années d'existence, Glory Storm connaîtra ainsi sa conclusion dans un stade, devant ce qui pourrait constituer l'une des plus importantes foules de son histoire.</p>
+image_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmqzs6c-06911d5f-e9ef-4dae-b425-8fd9a6c2dd7e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1xenM2Yy0wNjkxMWQ1Zi1lOWVmLTRkYWUtYjQyNS04ZmQ5YTZjMmRkN2UucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xcp1oQqMFKgo5N8k5gppvFBBW8Miyuhr4SSczZb0nEw
 ---

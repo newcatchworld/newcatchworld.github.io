@@ -7,8 +7,8 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b241e98a-8e74-4d4a-a48c-395eab58eec5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMjQxZTk4YS04ZTc0LTRkNGEtYTQ4Yy0zOTVlYWI1OGVlYzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._q_XwzZIjO2kYemsJ3DvwKZlaYVNqppDeFvdOZSXuHs
-        largeur: 500
+      - largeur: 500
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b241e98a-8e74-4d4a-a48c-395eab58eec5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMjQxZTk4YS04ZTc0LTRkNGEtYTQ4Yy0zOTVlYWI1OGVlYzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._q_XwzZIjO2kYemsJ3DvwKZlaYVNqppDeFvdOZSXuHs
   - largeur: 50
     blocs:
     - _block: texte
@@ -44,5 +44,5 @@ sections:
       texte: '<p>Yavanah a réalisé une montée spectaculaire en 2026 malgré la perte du titre National face à Deci lors de Uprising du 15 Janvier 2026, terminant un règne de 117 Jours. Son plus grand accomplissement : Gagnante du Women''s Battle Royale 2026 Cette victoire lui garantit une place parmi l''élite. Elle cible ensuite Becca Kaplan et le championnat féminin mondial. Lors de leur confrontation, elle refuse de se laisser humilier et répond à la provocation de Becca par une gifle.</p>'
 - titre: Retour et rivalité avec Amber Weaver (2026-...)
   colonnes:
-  - blocs: []
+  - espace: true
 ---

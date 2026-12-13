@@ -1,7 +1,6 @@
 ---
 title: 'LA NCW À LA CONQUÊTE DE L’AFRIQUE : UNE SEMAINE HISTORIQUE EN ÉGYPTE'
 date: 2026-08-28T14:03
-image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmpzmh6-a2765e5c-ea14-4001-99fc-0d35d742bab8.png/v1/fill/w_1280,h_1280/ncw_tour_in_egypt_2026_by_thetitorup_dmpzmh6-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1wem1oNi1hMjc2NWU1Yy1lYTE0LTQwMDEtOTlmYy0wZDM1ZDc0MmJhYjgucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.wVD66WQMT8jyzQhkP7C85qod3Uiac0IOKTeU633IFh4
 ordre: 100
 sections:
 - colonnes:
@@ -9,9 +8,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmpzmh6-a2765e5c-ea14-4001-99fc-0d35d742bab8.png/v1/fill/w_1280,h_1280/ncw_tour_in_egypt_2026_by_thetitorup_dmpzmh6-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1wem1oNi1hMjc2NWU1Yy1lYTE0LTQwMDEtOTlmYy0wZDM1ZDc0MmJhYjgucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.wVD66WQMT8jyzQhkP7C85qod3Uiac0IOKTeU633IFh4
-        largeur: 600
+      - largeur: 600
         description: NCW tour in Egypt 2026
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmpzmh6-a2765e5c-ea14-4001-99fc-0d35d742bab8.png/v1/fill/w_1280,h_1280/ncw_tour_in_egypt_2026_by_thetitorup_dmpzmh6-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1wem1oNi1hMjc2NWU1Yy1lYTE0LTQwMDEtOTlmYy0wZDM1ZDc0MmJhYjgucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.wVD66WQMT8jyzQhkP7C85qod3Uiac0IOKTeU633IFh4
 - colonnes:
   - blocs:
     - _block: texte
@@ -57,4 +56,5 @@ sections:
         <h3>NCW EGYPT WEEK</h3>
         <p>7 — 12 DÉCEMBRE 2026</p>
         <p>Une semaine historique. Une première en Afrique. Et pour la conclure… ANNIHILATION.</p>
+image_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmpzmh6-a2765e5c-ea14-4001-99fc-0d35d742bab8.png/v1/fill/w_1280,h_1280/ncw_tour_in_egypt_2026_by_thetitorup_dmpzmh6-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG1wem1oNi1hMjc2NWU1Yy1lYTE0LTQwMDEtOTlmYy0wZDM1ZDc0MmJhYjgucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.wVD66WQMT8jyzQhkP7C85qod3Uiac0IOKTeU633IFh4
 ---

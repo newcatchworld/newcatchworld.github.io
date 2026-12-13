@@ -7,9 +7,9 @@ sections:
     - _block: images
       alignement: centre
       liste:
-      - image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmzrn6o-759977be-ee1b-485d-a0b2-8abef33d7945.png/v1/fill/w_856,h_933,q_70,strp/makura_2026_2027_portrait_by_thetitorup_dmzrn6o-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16cm42by03NTk5NzdiZS1lZTFiLTQ4NWQtYTBiMi04YWJlZjMzZDc5NDUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ._0LzVhthDuJ2GKy7nzYg30TvPTeRiBbxyLtCqpLzi90
-        largeur: 500
+      - largeur: 500
         description: Makukat
+        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmzrn6o-759977be-ee1b-485d-a0b2-8abef33d7945.png/v1/fill/w_856,h_933,q_70,strp/makura_2026_2027_portrait_by_thetitorup_dmzrn6o-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16cm42by03NTk5NzdiZS1lZTFiLTQ4NWQtYTBiMi04YWJlZjMzZDc5NDUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ._0LzVhthDuJ2GKy7nzYg30TvPTeRiBbxyLtCqpLzi90
   - largeur: 50
     blocs:
     - _block: texte
