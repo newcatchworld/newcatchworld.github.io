@@ -22,6 +22,7 @@ sections:
               - " | The Nation (Aric Diamond & Shoot Hudson) vs. The Anarchists (Azazyel & Bonono) (c) | Tag Team Match pour les NCW World Tag Team Championship"
               - " | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour les Inaugural NCW Women's World Tag Team Championship"
               - " | Yavanah vs. Lilian Kennedy | Match simple pour le NCW Women's World Championship"
+              - " | Les Petits Gigolos (Duc Geosta & Sundae) vs. The Ministry (Damian Graves & Luscious) (c) | Tag Team Match pour les NCW Diamond Tag Team Championship"
             _block: tableau
         espace: false
 ordre: 10
