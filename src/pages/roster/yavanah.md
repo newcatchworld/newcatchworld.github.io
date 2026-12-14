@@ -15,7 +15,11 @@ carriere: 2024-2026, 2026-...
 twitch: https://www.twitch.tv/yavanah__
 youtube: https://www.youtube.com/@yyavanah
 instagram: https://www.instagram.com/yavanah__/
-biographie: "<p>D'origine française mais vivant au Canada depuis sa jeunesse, Yavanah est une amoureuse des jeux Souls et de Zelda. Maman de deux adorables chats, Link et Marceline, elle est aussi connue pour sa peur intense des serpents. Une guerrière élégante avec une touche de mystère. A enfin obtenu son partenariat Twitch en Janvier 2025.\_</p>\n<p>- Remporte le National Women's Title en battant Lafraiseda à Revolution.</p>\n<p>- Participe activement aux rivalités majeures et prend la tête de l’équipe féminine à Supreme Confrontation.</p>"
+biographie: >-
+  <p>Yavanah est une amoureuse des jeux Souls et de Zelda. Maman de deux
+  adorables chats, Link et Marceline, elle est aussi connue pour sa peur intense
+  des serpents et des fonds marins. Une guerrière élégante avec une touche de
+  mystère. A enfin obtenu son partenariat Twitch en Janvier 2025.&nbsp;</p>
 historique: []
 sections:
   - titre: Heel Turn et Rivalité avec Just Emy (2025)
