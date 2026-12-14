@@ -5,12 +5,6 @@ ordre: 40
 sections:
   - colonnes:
       - blocs:
-          - alignement: centre
-            liste:
-              - image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
-                largeur: 825
-                description: Elgato studio 2026 06 29 12 42 52
-            _block: images
           - texte: >-
               <p class="text-center"><strong>Anciens Noms :</strong> Ring Tag
               Team Championship (2024-2026)</p>
