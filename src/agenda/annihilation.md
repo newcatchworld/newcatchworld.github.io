@@ -1,6 +1,6 @@
 ---
 title: NCW Annihilation
-date: 2026-12-19T21:00
+date: 2026-12-19T20:00
 image_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnic6q3-2c3f4ad6-fc21-46e3-a8e5-fe6907312035.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYzZxMy0yYzNmNGFkNi1mYzIxLTQ2ZTMtYThlNS1mZTY5MDczMTIwMzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3jtcK3HaKUaIW1DYGMOhhPqPY8JI4DGaH2aJ8VH6lzo
 lieu: Cairo Stadium Indoor Halls Complex — Hall 1 - Le Caire
 adresse: |-
