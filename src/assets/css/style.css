@@ -342,3 +342,5 @@ address { color: #ddd; margin-top: 1rem; }
 .match-stip { color: #aaa; font-size: .95rem; margin-top: 4px; }
 @media (max-width: 991px) { .matchs-grille { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 600px) { .matchs-grille { grid-template-columns: repeat(2, 1fr); gap: 18px 12px; } .match-nom { font-size: 1rem; } }
+.match-carte .match-image { display: block; width: 100%; height: auto; aspect-ratio: auto; border: 0; background: none; object-fit: initial; }
+.matchs-grille { gap: 22px; align-items: start; }

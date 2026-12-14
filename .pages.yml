@@ -278,7 +278,7 @@ content:
         label: Adresse (1re ligne = nom de la salle)
         type: text
       - name: matchs
-        label: Matchs prévus (affichés en bas de la page, 4 par ligne)
+        label: Matchs prévus (images affichées en bas de la page, 4 par ligne)
         type: object
         list:
           collapsible:
@@ -294,13 +294,13 @@ content:
             label: OU adresse d'une image en ligne
             type: string
           - name: titre_ceinture
-            label: Titre en jeu (facultatif, ex. NCW World Championship)
+            label: Titre en jeu (facultatif, non affiché, pour vous repérer)
             type: string
           - name: titre
-            label: Match (ex. Granpita vs. Darth (c))
+            label: Match (non affiché, sert de description de l'image)
             type: string
           - name: stipulation
-            label: Stipulation (facultatif, ex. Ladder Match)
+            label: Stipulation (facultatif, non affichée)
             type: string
       - *blocs
       - *sections
