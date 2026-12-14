@@ -1,13 +1,18 @@
 ---
 title: Mumpo
 genre: homme
-prise_de_finition: '-'
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibhf9-6d4d0fa3-679b-4706-9645-3d13e1cb1959.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmhmOS02ZDRkMGZhMy02NzliLTQ3MDYtOTY0NS0zZDEzZTFjYjE5NTkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.t4suKXSyr2Le7s1dOP-Ss7I0YPuqtUCyfkctitN3b8M
+prise_de_finition: "-"
 ville_origine: Omaha, Nebraska
-carriere: 2026-...
-palmares: '-'
 infos:
-- titre: Taille
-  valeur: 1,90 cm
-- titre: Poids
-  valeur: 117 kg
+  - titre: Taille
+    valeur: 1,90 cm
+  - titre: Poids
+    valeur: 117 kg
+palmares: "-"
+carriere: 2026-...
+historique: []
+sections: []
+masquer_dans_liste: false
+brouillon: false
 ---
