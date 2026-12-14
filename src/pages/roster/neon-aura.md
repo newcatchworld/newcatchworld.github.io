@@ -1,13 +1,18 @@
 ---
 title: Neon Aura
 genre: femme
-prise_de_finition: '-'
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibhf9-19bc98b3-8126-41fd-b095-96188bd58dd1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmhmOS0xOWJjOThiMy04MTI2LTQxZmQtYjA5NS05NjE4OGJkNThkZDEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.QAVZvjKwlJLggbwRE_oFVn6ms3w6b0pdz1hJ6FR_54g
+prise_de_finition: "-"
 ville_origine: Providence, Rhode Island
-carriere: 2026-...
-palmares: '-'
 infos:
-- titre: Taille
-  valeur: 1,70 cm
-- titre: Poids
-  valeur: 49 kg
+  - titre: Taille
+    valeur: 1,70 cm
+  - titre: Poids
+    valeur: 49 kg
+palmares: "-"
+carriere: 2026-...
+historique: []
+sections: []
+masquer_dans_liste: false
+brouillon: false
 ---
