@@ -6,7 +6,8 @@
     {
       "texte": "Shows",
       "lien": "/pages/shows-1/shows.html",
-      "rubrique": "/pages/shows"
+      "rubrique": "/pages/shows",
+      "sous_menu": []
     },
     {
       "texte": "Roster",
@@ -20,14 +21,16 @@
       ]
     },
     {
-      "texte": "Évènements",
+      "texte": "Prochains événements",
       "lien": "/agenda/",
-      "rubrique": "/agenda/"
+      "rubrique": "/agenda/",
+      "sous_menu": []
     },
     {
       "texte": "MyNCW",
       "lien": "https://www.patreon.com/cw/myncw",
-      "rubrique": ""
+      "rubrique": "",
+      "sous_menu": []
     }
   ],
   "twitch": "https://www.twitch.tv/the_titorup",
