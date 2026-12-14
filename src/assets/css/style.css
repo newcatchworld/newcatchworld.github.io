@@ -302,6 +302,29 @@ address { color: #ddd; margin-top: 1rem; }
   .roster-onglets { gap: 16px; }
   .roster-onglets button { font-size: 1.05rem; }
 }
-#roster-liste { grid-template-columns: repeat(4, 1fr); }
-@media (max-width: 991px) { #roster-liste { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 600px) { #roster-liste { grid-template-columns: repeat(2, 1fr); } }
+#roster-liste, .roster-champions { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 991px) { #roster-liste, .roster-champions { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { #roster-liste, .roster-champions { grid-template-columns: repeat(2, 1fr); } }
+
+/* Historique des Championnats */
+.titres-grille { list-style: none; padding: 0; margin: 0 0 50px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 22px; }
+.titre-carte { display: block; color: #fff; text-decoration: none; }
+.titre-image { display: block; aspect-ratio: 1 / 1; overflow: hidden; background: radial-gradient(circle at 50% 40%, #2a2a2a 0%, #0d0d0d 60%, #000 100%); }
+.titre-image img { width: 100%; height: 100%; object-fit: contain; transition: transform .25s; }
+.titre-carte:hover .titre-image img { transform: scale(1.04); }
+.titre-nom { display: block; font-family: var(--police-titres); font-weight: 800; font-size: 1.3rem; line-height: 1.15; margin-top: 14px; }
+.titre-carte:hover .titre-nom { color: var(--orange); }
+@media (max-width: 991px) { .titres-grille { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .titres-grille { grid-template-columns: repeat(2, 1fr); gap: 18px 12px; } .titre-nom { font-size: 1rem; } }
+
+/* Menu déroulant */
+.a-sous-menu { position: relative; }
+.sous-menu { list-style: none; margin: 0; padding: 6px 0; position: absolute; top: 100%; left: 0; min-width: 260px; background: #000; border-top: 3px solid var(--orange); box-shadow: 0 10px 25px rgba(0,0,0,.6);
+  opacity: 0; visibility: hidden; transform: translateY(-8px); clip-path: inset(0 0 100% 0); transition: opacity .2s, transform .25s, clip-path .3s ease, visibility .3s; z-index: 20; }
+.a-sous-menu:hover .sous-menu, .a-sous-menu:focus-within .sous-menu { opacity: 1; visibility: visible; transform: none; clip-path: inset(0 0 0 0); }
+.nav-menu .sous-menu a { font-size: 15px; padding: 10px 16px; white-space: nowrap; }
+.nav-menu .sous-menu a:hover { background: #111; }
+@media (max-width: 991px) {
+  .sous-menu { position: static; opacity: 1; visibility: visible; transform: none; clip-path: none; box-shadow: none; border: 0; padding: 0 0 0 14px; min-width: 0; }
+  .nav-menu .sous-menu a { font-size: 14px; padding: 6px 8px; }
+}

@@ -1,0 +1,22 @@
+---
+layout: base.njk
+---
+{# Grille des championnats : image + nom, cliquables vers la page du titre #}
+{% set titres = collections.contenu | championnats %}
+<div class="view">
+  <div class="container">
+    <h1 class="roster-titre">{{ title }}</h1>
+    <ul class="titres-grille">
+      {% for t in titres %}
+      {% set img = t.data.vignette or (t.data | premiereImage) %}
+      <li>
+        <a class="titre-carte" href="{{ t.url }}">
+          <span class="titre-image">{% if img %}<img src="{{ img }}" alt="{{ t.data.title }}" loading="lazy">{% endif %}</span>
+          <span class="titre-nom">{{ t.data.title }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    {{ content | safe }}
+  </div>
+</div>

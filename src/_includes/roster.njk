@@ -13,7 +13,7 @@ layout: base.njk
     {% set champs = stars | champions %}
     {% if champs.length %}
     <h2 class="roster-section">Champions</h2>
-    <ul class="roster-grille">
+    <ul class="roster-grille roster-champions">
       {% for s in champs %}
       <li class="roster-carte champion">
         <a href="{{ s.url }}">

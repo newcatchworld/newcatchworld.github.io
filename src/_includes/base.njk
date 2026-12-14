@@ -31,7 +31,13 @@
       <div class="nav-zone">
         <ul class="nav-menu">
           {% for item in site.menu %}
-          <li><a href="{{ item.lien }}" class="{% if item.rubrique and page.url.startsWith(item.rubrique) %}actif{% endif %}"{% if item.lien.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{{ item.texte }}</a></li>
+          <li{% if item.sous_menu and item.sous_menu.length %} class="a-sous-menu"{% endif %}><a href="{{ item.lien }}" class="{% if item.rubrique and page.url.startsWith(item.rubrique) %}actif{% endif %}"{% if item.lien.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{{ item.texte }}</a>
+            {% if item.sous_menu and item.sous_menu.length %}
+            <ul class="sous-menu">
+              {% for s in item.sous_menu %}<li><a href="{{ s.lien }}" class="{% if page.url == s.lien %}actif{% endif %}">{{ s.texte }}</a></li>{% endfor %}
+            </ul>
+            {% endif %}
+          </li>
           {% endfor %}
         </ul>
         <button class="nav-icone" type="button" aria-label="Rechercher" onclick="document.body.classList.toggle('recherche-ouverte'); document.getElementById('champ-recherche').focus()">{{ icones.recherche | safe }}</button>

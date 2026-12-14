@@ -49,6 +49,7 @@ export default function (eleventyConfig) {
     // image envoyée OU adresse d'une image en ligne
     image: (data) => data.image || data.image_adresse,
     photo: (data) => data.photo || data.photo_adresse,
+    vignette: (data) => data.vignette || data.vignette_adresse,
     permalink: (data) => {
       if (data.permalink !== undefined && !String(data.page.inputPath).endsWith(".md")) return data.permalink;
       if (String(data.page.inputPath).endsWith(".md")) {
@@ -132,6 +133,21 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("initiale", (t) => {
     const c = String(t || "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").charAt(0).toUpperCase();
     return /[A-Z]/.test(c) ? c : "#";
+  });
+  // Pages de championnat (dossier championships), dans l'ordre choisi
+  eleventyConfig.addFilter("championnats", (collection) =>
+    collection
+      .filter((p) => p.url.startsWith("/pages/championships/") && p.url !== "/pages/championships/" && !p.data.masquer_dans_liste)
+      .sort((a, b) => (a.data.ordre ?? 999) - (b.data.ordre ?? 999))
+  );
+  // Première image trouvée dans les blocs d'une page
+  eleventyConfig.addFilter("premiereImage", (data) => {
+    for (const s of data.sections || [])
+      for (const col of s.colonnes || [])
+        for (const b of col.blocs || [])
+          if (b._block === "images")
+            for (const i of b.liste || []) if (i.image || i.adresse) return i.image || i.adresse;
+    return "";
   });
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
 

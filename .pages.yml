@@ -421,6 +421,45 @@ content:
         label: Brouillon (ne pas publier)
         type: boolean
 
+  - name: championnats
+    label: Championnats
+    icon: Award01
+    type: collection
+    path: src/pages/championships
+    exclude: [index.md]
+    filename: "{primary}.md"
+    create:
+      label: Nouveau championnat
+    view:
+      fields: [title]
+      primary: title
+      default:
+        sort: ordre
+        order: asc
+    fields:
+      - name: title
+        label: Nom du championnat
+        type: string
+        required: true
+      - name: vignette
+        label: Image pour la page « Historique des Championnats » (vide = la ceinture en haut de la page du titre)
+        type: image
+        options:
+          path: images
+      - name: vignette_adresse
+        label: OU adresse d'une image en ligne
+        type: string
+      - name: ordre
+        label: Position dans la grille (10, 20, 30…)
+        type: number
+      - *sections
+      - name: masquer_dans_liste
+        label: Ne pas afficher dans l'Historique des Championnats
+        type: boolean
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+
   - name: pages
     label: Toutes les pages (résultats, shows…)
     icon: Folder01
@@ -502,6 +541,17 @@ content:
           - name: rubrique
             label: Début d'adresse qui allume ce lien en orange (facultatif)
             type: string
+          - name: sous_menu
+            label: Sous-menu (s'ouvre au passage de la souris, facultatif)
+            type: object
+            list: true
+            fields:
+              - name: texte
+                label: Texte
+                type: string
+              - name: lien
+                label: Lien
+                type: string
       - name: twitch
         label: Lien Twitch
         type: string
