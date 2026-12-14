@@ -4,7 +4,7 @@
   "logo": "/medias/site/logos/ncw-2027-logo-avec-fond.png",
   "menu": [
     { "texte": "Shows", "lien": "/pages/shows-1/shows.html", "rubrique": "/pages/shows" },
-    { "texte": "Rosters", "lien": "/pages/roster/", "rubrique": "/pages/roster/" },
+    { "texte": "Roster", "lien": "/pages/roster/", "rubrique": "/pages/roster/" },
     { "texte": "Évènements", "lien": "/agenda/", "rubrique": "/agenda/" },
     { "texte": "MyNCW", "lien": "https://www.patreon.com/cw/myncw", "rubrique": "" }
   ],
