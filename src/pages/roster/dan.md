@@ -12,6 +12,7 @@ palmares: |-
   National Champion : 2 Fois
   NCW World Champion : 1 Fois
 carriere: 2024-...
+instagram: https://www.instagram.com/dan56.50/
 ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-9f0e20c4-0bb4-4136-ae50-d24da0b390c1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC05ZjBlMjBjNC0wYmI0LTQxMzYtYWU1MC1kMjRkYTBiMzkwYzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KuSrkxnfmqVNQG0_f1xzcMOSMyK6eCTVce56Verb4N0
 ceinture_lien: /pages/championships/national-championship.html
 ceinture_nom: National Championship
