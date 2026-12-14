@@ -1,25 +1,13 @@
 ---
 title: Duc Geosta
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-c065ab53-871d-4901-b787-7d3cb9ee586a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1jMDY1YWI1My04NzFkLTQ5MDEtYjc4Ny03ZDNjYjllZTU4NmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lqs8qiiiv1CxxVlEdpEotdHo3AHOv1HKJm9G8IAc1xk
+prise_de_finition: Play of the Day / Jumping Complete Shot
+carriere: 2025-...
+palmares: |-
+  Diamond Champion : 1 Fois
+  Diamond Tag Team Champion : 1 Fois
+  Twitch Champion : 1 Fois
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Catch Attack - Duc Geosta
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-c065ab53-871d-4901-b787-7d3cb9ee586a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1jMDY1YWI1My04NzFkLTQ5MDEtYjc4Ny03ZDNjYjllZTU4NmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lqs8qiiiv1CxxVlEdpEotdHo3AHOv1HKJm9G8IAc1xk
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prises de Finition :</strong> Play of the Day / Jumping Complete Shot</p>
-        <p><strong>Carrière :</strong> 2025-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Diamond Champion : 1 Fois</p>
-        <p>- Diamond Tag Team Champion : 1 Fois</p>
-        <p>- Twitch Champion : 1 Fois</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

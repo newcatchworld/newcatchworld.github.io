@@ -1,23 +1,11 @@
 ---
 title: Amber Weaver
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-70ae6318-c668-4180-9581-4b78c7df7b4d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My03MGFlNjMxOC1jNjY4LTQxODAtOTU4MS00Yjc4YzdkZjdiNGQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ButA8jWknlH9VxEZSCygv_RnCXuTyJWZ_1ksIpA14Ws
+prise_de_finition: Annihilator / Powerbomb
+ville_origine: Davenport, Iowa, États-Unis
+carriere: 2026-...
+palmares: 'NCW Women''s Champion : 1 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-70ae6318-c668-4180-9581-4b78c7df7b4d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My03MGFlNjMxOC1jNjY4LTQxODAtOTU4MS00Yjc4YzdkZjdiNGQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ButA8jWknlH9VxEZSCygv_RnCXuTyJWZ_1ksIpA14Ws
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Annihilator / Powerbomb</p>
-        <p><strong>Ville Natale :</strong> Davenport, Iowa, États-Unis</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- NCW Women's Champion : 1 Fois</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

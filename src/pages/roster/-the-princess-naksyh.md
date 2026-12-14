@@ -1,25 +1,14 @@
 ---
 title: Naksyh
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-22b6f04b-a43d-40af-aab2-670944fa66b8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0yMmI2ZjA0Yi1hNDNkLTQwYWYtYWFiMi02NzA5NDRmYTY2YjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.5i0pabK6PQiOst2KWSiNdXBvyiAZptdsdlSL4sEdhEc
+prise_de_finition: Shining Wizard
+carriere: 2024-...
+palmares: 'Ring Women''s Champion : 2 Fois'
+twitch: https://www.twitch.tv/princessnaxyh
+infos:
+- titre: Pays Natal
+  valeur: Belgique
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Naksyh
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-22b6f04b-a43d-40af-aab2-670944fa66b8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0yMmI2ZjA0Yi1hNDNkLTQwYWYtYWFiMi02NzA5NDRmYTY2YjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.5i0pabK6PQiOst2KWSiNdXBvyiAZptdsdlSL4sEdhEc
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Shining Wizard</p>
-        <p><strong>Pays Natal :</strong> Belgique</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring Women's Champion : 2 Fois</p>
-        <p><strong> Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/princessnaxyh">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

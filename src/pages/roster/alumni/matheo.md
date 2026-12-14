@@ -1,24 +1,12 @@
 ---
 title: Matheo
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlki9sy-9a73992b-c568-447a-9187-125415de1b6a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxraTlzeS05YTczOTkyYi1jNTY4LTQ0N2EtOTE4Ny0xMjU0MTVkZTFiNmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.R_YIvNpSNPvXHAwk_jcZ6Z7n5-76rt1HWEUwVQKTBL4
+prise_de_finition: BME, Trick Shot
+ville_origine: France
+carriere: '2026'
+palmares: '-'
 masquer_dans_liste: true
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Catch Attack - Matheo
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlki9sy-9a73992b-c568-447a-9187-125415de1b6a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxraTlzeS05YTczOTkyYi1jNTY4LTQ0N2EtOTE4Ny0xMjU0MTVkZTFiNmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.R_YIvNpSNPvXHAwk_jcZ6Z7n5-76rt1HWEUwVQKTBL4
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> BME, Trick Shot</p>
-        <p><strong>Originaire de :</strong> France</p>
-        <p><strong>Carrière :</strong> 2026</p>
-        <p><strong>Palmarès :</strong> -</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

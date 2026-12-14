@@ -1,27 +1,15 @@
 ---
 title: Hiaraa
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-af4ac9ad-7771-4d30-b17e-33cb1b2a0336.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1hZjRhYzlhZC03NzcxLTRkMzAtYjE3ZS0zM2NiMWIyYTAzMzYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OI50o9gkIY-WHFi64xQBQiV2b-jAWGxLxAxXgPRSZno
+prise_de_finition: Over The Moon 'Sault / Koji Clutch
+surnom: The Skyblade
+carriere: 2024-...
+palmares: |-
+  Diamond Women's Champion : 2 Fois
+  Mixed Match Challenge Winner : 2026
+  Ring Women's Champion : 4 Fois
+twitch: https://www.twitch.tv/hiaraa_
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Hiaraa
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-af4ac9ad-7771-4d30-b17e-33cb1b2a0336.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1hZjRhYzlhZC03NzcxLTRkMzAtYjE3ZS0zM2NiMWIyYTAzMzYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OI50o9gkIY-WHFi64xQBQiV2b-jAWGxLxAxXgPRSZno
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prises de Finition :</strong> Over The Moon 'Sault / Koji Clutch</p>
-        <p><strong>Surnom :</strong> The Skyblade</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Diamond Women's Champion : 2 Fois</p>
-        <p>- Mixed Match Challenge Winner : 2026</p>
-        <p>- Ring Women's Champion : 4 Fois</p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/hiaraa_">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

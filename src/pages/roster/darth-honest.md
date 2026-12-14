@@ -1,25 +1,15 @@
 ---
 title: Darth
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-7de6a686-51ed-4704-b27c-8760d5457aa3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy03ZGU2YTY4Ni01MWVkLTQ3MDQtYjI3Yy04NzYwZDU0NTdhYTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qn-dluj24cmguvC0Ta-taMccY_sp3MVznHmbgm26GDo
+ceinture_image: /medias/images/ncw-championship.png
+ceinture_lien: /pages/championships/ring-world-championship.html
+ceinture_nom: Ring Championship
+prise_de_finition: Samoan Driver / Diving Moonsault
+carriere: 2025-...
+palmares: |-
+  NCW World Champion : 1 Fois
+  Vainqueur de la mallette d'opportunitée 2026
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Catch Attack - Darth Honest
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-7de6a686-51ed-4704-b27c-8760d5457aa3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy03ZGU2YTY4Ni01MWVkLTQ3MDQtYjI3Yy04NzYwZDU0NTdhYTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qn-dluj24cmguvC0Ta-taMccY_sp3MVznHmbgm26GDo
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="Ring Championship" height="135" src="/medias/images/ncw-championship.png" width="300"/>  <a href="/pages/championships/ring-world-championship.html">NCW Champion</a></p>
-        <p><strong>Prises de Finition :</strong> Samoan Driver / Diving Moonsault</p>
-        <p><strong>Carrière :</strong> 2025-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- NCW World Champion : 1 Fois</p>
-        <p>- Vainqueur de la mallette d'opportunitée 2026</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

@@ -1,25 +1,14 @@
 ---
 title: 0lys
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-30de74cc-c216-41a1-a2ca-9de4707530a1.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_01_by_thetitorup_dmv8j63-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My0zMGRlNzRjYy1jMjE2LTQxYTEtYTJjYS05ZGU0NzA3NTMwYTEucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.VfnFYCJGP_SwFZ_5V9YfM65ElReDQ9ZQ1Ui1of7BUxk
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xke3-11a4e451-89d7-4e0f-aca8-90c7789545ca.png/v1/fill/w_1280,h_519/catch_attack___diamond_championship_by_thetitorup_dl6xke3-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTE5IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a2UzLTExYTRlNDUxLTg5ZDctNGUwZi1hY2E4LTkwYzc3ODk1NDVjYS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.9WcurGmgU8kQzrJ63B3cGW5lbSbAgJRdre6P8WqJTkA
+ceinture_lien: /pages/championships/diamond-championship.html
+ceinture_nom: Ring Championship
+prise_de_finition: Sharpshooter / Arm Trapped Crossface
+surnom: The Royal Enigma
+carriere: 2024-...
+palmares: 'Diamond Champion : 1 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: 0lys
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-30de74cc-c216-41a1-a2ca-9de4707530a1.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_01_by_thetitorup_dmv8j63-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My0zMGRlNzRjYy1jMjE2LTQxYTEtYTJjYS05ZGU0NzA3NTMwYTEucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.VfnFYCJGP_SwFZ_5V9YfM65ElReDQ9ZQ1Ui1of7BUxk
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="Ring Championship" height="122" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xke3-11a4e451-89d7-4e0f-aca8-90c7789545ca.png/v1/fill/w_1280,h_519/catch_attack___diamond_championship_by_thetitorup_dl6xke3-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTE5IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a2UzLTExYTRlNDUxLTg5ZDctNGUwZi1hY2E4LTkwYzc3ODk1NDVjYS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.9WcurGmgU8kQzrJ63B3cGW5lbSbAgJRdre6P8WqJTkA" width="300"/> <a href="/pages/championships/diamond-championship.html">Diamond Champion</a></p>
-        <p><strong>Prise de Finition :</strong> Sharpshooter / Arm Trapped Crossface</p>
-        <p><strong>Surnom :</strong> The Royal Enigma</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Diamond Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

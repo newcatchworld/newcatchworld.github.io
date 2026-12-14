@@ -1,24 +1,11 @@
 ---
 title: Lafraiseda
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-b4297436-370f-4c2d-8518-ed22df89b07b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS1iNDI5NzQzNi0zNzBmLTRjMmQtODUxOC1lZDIyZGY4OWIwN2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0N9NYdwz_syF-yY5_6U8H51NYCp918C5lF8VHBUWldk
+prise_de_finition: Rose Plant
+carriere: 2024-...
+palmares: 'Twitch Women''s Champion : 3 Fois'
+twitch: https://www.twitch.tv/lafraiseda
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Lafraiseda
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-b4297436-370f-4c2d-8518-ed22df89b07b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS1iNDI5NzQzNi0zNzBmLTRjMmQtODUxOC1lZDIyZGY4OWIwN2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0N9NYdwz_syF-yY5_6U8H51NYCp918C5lF8VHBUWldk
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Rose Plant</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Twitch Women's Champion : 3 Fois</p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/lafraiseda">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

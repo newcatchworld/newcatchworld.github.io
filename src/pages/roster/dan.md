@@ -1,26 +1,18 @@
 ---
 title: Dan
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-8bab4511-7a70-443e-9ecf-bb7fa66b6c62.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_02_by_thetitorup_dmv8jo3-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy04YmFiNDUxMS03YTcwLTQ0M2UtOWVjZi1iYjdmYTY2YjZjNjIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.HWyKMPHpLkjJKaWwvLfKh4oIDI8qBV-XXDMlLa_op68
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-9f0e20c4-0bb4-4136-ae50-d24da0b390c1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC05ZjBlMjBjNC0wYmI0LTQxMzYtYWU1MC1kMjRkYTBiMzkwYzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KuSrkxnfmqVNQG0_f1xzcMOSMyK6eCTVce56Verb4N0
+ceinture_lien: /pages/championships/national-championship.html
+ceinture_nom: National Championship
+prise_de_finition: Pedigree
+carriere: 2024-...
+palmares: |-
+  National Champion : 2 Fois
+  Ring Champion : 1 Fois
+infos:
+- titre: Pays Natal
+  valeur: Belgique
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Dan (2)
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-8bab4511-7a70-443e-9ecf-bb7fa66b6c62.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_02_by_thetitorup_dmv8jo3-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy04YmFiNDUxMS03YTcwLTQ0M2UtOWVjZi1iYjdmYTY2YjZjNjIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.HWyKMPHpLkjJKaWwvLfKh4oIDI8qBV-XXDMlLa_op68
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="National Championship" height="169" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-9f0e20c4-0bb4-4136-ae50-d24da0b390c1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC05ZjBlMjBjNC0wYmI0LTQxMzYtYWU1MC1kMjRkYTBiMzkwYzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KuSrkxnfmqVNQG0_f1xzcMOSMyK6eCTVce56Verb4N0" width="300"/>  <a href="/pages/championships/national-championship.html">National Champion</a></p>
-        <p><strong>Prises de Finition :</strong> Pedigree</p>
-        <p><strong>Pays Natal :</strong> Belgique</p>
-        <p><strong>Carrière : </strong>2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- National Champion : 2 Fois</p>
-        <p>- Ring Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

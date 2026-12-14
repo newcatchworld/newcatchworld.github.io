@@ -1,14 +1,7 @@
 ---
 title: Roster | Uprising
+photo: /medias/images/logo-2028.png
 sections:
-- colonnes:
-  - blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - image: /medias/images/logo-2028.png
-        largeur: 400
-        description: Logo 2028
 - titre: CHAMPIONS
   colonnes:
   - blocs:

@@ -76,7 +76,7 @@ Pour changer l'ordre des pages dans une rubrique, modifiez **Position dans la li
 - Biographie.
 - Parcours à la NCW : ajoutez une partie par période, par ex. « Débuts avec The Acolytes (2026) ».
 
-La fiche s'affiche comme les fiches actuelles : photo à gauche, informations à droite, puis biographie et parcours. Pensez ensuite à ajouter sa photo sur la page **Rosters**, qui est faite à la main.
+La fiche s'affiche avec le nom en grand en haut, une carte à gauche (photo, nom, icônes des réseaux, ceinture si la superstar est championne) et l'onglet **Bio** à droite : le **petit texte de présentation** (facultatif), puis Surnom, Prise de finition, Ville d'origine, les **autres infos** (taille, poids…), Palmarès et Carrière, et enfin la biographie et le parcours. Pensez ensuite à ajouter sa photo sur la page **Rosters**, qui est faite à la main.
 
 **Nouvelle actualité** : titre, date, image de vignette, puis le **Contenu** : ajoutez un bloc Texte (et des blocs Image(s) ou Tableau si besoin). Elle apparaît automatiquement en tête de l'accueil.
 

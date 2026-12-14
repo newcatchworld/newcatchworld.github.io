@@ -1,27 +1,17 @@
 ---
 title: Yavanah
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b241e98a-8e74-4d4a-a48c-395eab58eec5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMjQxZTk4YS04ZTc0LTRkNGEtYTQ4Yy0zOTVlYWI1OGVlYzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._q_XwzZIjO2kYemsJ3DvwKZlaYVNqppDeFvdOZSXuHs
+prise_de_finition: Figure 8 Leglock / Natural Selection
+ville_origine: Montréal, Canada
+carriere: 2024-2026, 2026-...
+palmares: |-
+  Mixed Match Challenge 2025 Winner
+  National Women's Champion : 2 Fois
+  Ring Women's Champion : 2 Fois
+  Women's Royal Rumble Winner : 2025, 2026
+twitch: https://www.twitch.tv/yavanah__
+youtube: https://www.youtube.com/@yyavanah
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b241e98a-8e74-4d4a-a48c-395eab58eec5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMjQxZTk4YS04ZTc0LTRkNGEtYTQ4Yy0zOTVlYWI1OGVlYzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._q_XwzZIjO2kYemsJ3DvwKZlaYVNqppDeFvdOZSXuHs
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prises de Finition :</strong> Figure 8 Leglock / Natural Selection</p>
-        <p><strong>Ville d'Origine :</strong> Montréal, Canada</p>
-        <p><strong>Carrière :</strong> 2024-2026, 2026-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Mixed Match Challenge 2025 Winner</p>
-        <p>- National Women's Champion : 2 Fois</p>
-        <p>- Ring Women's Champion : 2 Fois</p>
-        <p>- Women's Royal Rumble Winner : 2025, 2026</p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/yavanah__">TWITCH</a>  <a class="btn btn-sm fond-cc0000 couleur-ffffff" href="https://www.youtube.com/@yyavanah">YOUTUBE</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

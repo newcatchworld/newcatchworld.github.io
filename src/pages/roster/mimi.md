@@ -1,24 +1,11 @@
 ---
 title: Mimi
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-130e02b3-aadd-45b2-ada3-b425f5285538.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0xMzBlMDJiMy1hYWRkLTQ1YjItYWRhMy1iNDI1ZjUyODU1MzgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.a37eyftjPYYV0ALRn-_3e3XC-t4v-4vHtYe37E_Mnbw
+prise_de_finition: Spin Headlock Elbow Drop / Eye of the Hurricane
+carriere: 2024-...
+palmares: 'Twitch Women''s Champion : 1 Fois'
+twitch: https://www.twitch.tv/mimi_pwnz
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Mimi
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-130e02b3-aadd-45b2-ada3-b425f5285538.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0xMzBlMDJiMy1hYWRkLTQ1YjItYWRhMy1iNDI1ZjUyODU1MzgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.a37eyftjPYYV0ALRn-_3e3XC-t4v-4vHtYe37E_Mnbw
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Spin Headlock Elbow Drop / Eye of the Hurricane</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Twitch Women's Champion : 1 Fois</p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/mimi_pwnz">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

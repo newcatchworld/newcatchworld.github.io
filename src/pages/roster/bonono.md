@@ -1,24 +1,13 @@
 ---
 title: Bonono
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvna2-9bdeec0e-a53b-4ee8-9bee-74aaf2a13b9b.png/v1/fill/w_856,h_933/catch_attack___bonono_by_thetitorup_dkfvna2-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdm5hMi05YmRlZWMwZS1hNTNiLTRlZTgtOWJlZS03NGFhZjJhMTNiOWIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.YjMbW884EhsjUn5DFwOYgPSCGBPBYwq3cz0mu7mWPiM
+ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
+ceinture_lien: /pages/championships/ring-tag-team-championships.html
+ceinture_nom: Elgato studio 2026 06 29 12 42 52
+prise_de_finition: Sweet Shin Music / Butterfly DDT
+carriere: 2024-...
+palmares: 'Ring Tag Team Champion : 4 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Bonono
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvna2-9bdeec0e-a53b-4ee8-9bee-74aaf2a13b9b.png/v1/fill/w_856,h_933/catch_attack___bonono_by_thetitorup_dkfvna2-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdm5hMi05YmRlZWMwZS1hNTNiLTRlZTgtOWJlZS03NGFhZjJhMTNiOWIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.YjMbW884EhsjUn5DFwOYgPSCGBPBYwq3cz0mu7mWPiM
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="Elgato studio 2026 06 29 12 42 52" height="109" src="/medias/images/elgato-studio-2026-06-29-12-42-52-.png" width="300"/> <a href="/pages/championships/ring-tag-team-championships.html">NCW Tag Team Champion</a></p>
-        <p><strong>Prises de Finition :</strong> Sweet Shin Music / Butterfly DDT</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring Tag Team Champion : 4 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

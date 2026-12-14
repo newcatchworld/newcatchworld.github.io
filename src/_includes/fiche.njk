@@ -1,0 +1,50 @@
+{# Fiche superstar : bandeau, carte photo à gauche, onglet Bio à droite #}
+{% set reseaux = [
+  ["twitch", "Twitch", '<path fill="currentColor" d="M4.3 3 3 6.4v13.3h4.6V22h2.6l2.4-2.3h3.6l4.8-4.7V3zm15.1 11.2-2.8 2.7h-4.4l-2.4 2.3v-2.3H6.1V4.7h13.3zM16.6 8.2v4.7h-1.7V8.2zm-4.7 0v4.7h-1.7V8.2z"/>'],
+  ["youtube", "YouTube", '<path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8M10 15V9l5.2 3z"/>'],
+  ["instagram", "Instagram", '<path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10m0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4M17.2 5.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4M21.9 7.1c-.1-1.6-.4-3-1.6-4.2S17.6 1.3 16 1.2C14.3 1.1 9.7 1.1 8 1.2c-1.6.1-3 .4-4.2 1.6S2.2 5.5 2.1 7.1C2 8.8 2 13.2 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.7.1 6.3.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.7.1-6.2 0-7.9M19.8 17a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4A3.3 3.3 0 0 1 4.8 17c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 3.8c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7"/>'],
+  ["x", "X", '<path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/>'],
+  ["tiktok", "TikTok", '<path fill="currentColor" d="M16.6 2h-3.3v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .9.1V9.2a6.2 6.2 0 1 0 5.2 6.1V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.6 4.6 0 0 1-4.4-4.7"/>']
+] %}
+{% set infosFiche = [] %}
+{% if surnom %}{% set infosFiche = (infosFiche.push(["Surnom", surnom]), infosFiche) %}{% endif %}
+{% if prise_de_finition %}{% set infosFiche = (infosFiche.push(["Prise de finition", prise_de_finition]), infosFiche) %}{% endif %}
+{% if ville_origine %}{% set infosFiche = (infosFiche.push(["Ville d'origine", ville_origine]), infosFiche) %}{% endif %}
+{% for i in infos %}{% if i.titre or i.valeur %}{% set infosFiche = (infosFiche.push([i.titre, i.valeur]), infosFiche) %}{% endif %}{% endfor %}
+
+<div class="fiche-bandeau"{% if photo %} style="--fond: url('{{ photo }}')"{% endif %}>
+  <div class="container"><h1 class="fiche-nom-grand">{{ title }}</h1></div>
+</div>
+
+<div class="container fiche">
+  <aside class="fiche-carte">
+    <div class="fiche-photo">{% if photo %}<img src="{{ photo }}" alt="{{ title }}">{% endif %}</div>
+    <div class="fiche-carte-bas">
+      <p class="fiche-nom">{{ title }}</p>
+      <ul class="fiche-reseaux">
+        {% if twitch %}<li><a href="{{ twitch }}" aria-label="Twitch"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[0][2] | safe }}</svg></a></li>{% endif %}
+        {% if youtube %}<li><a href="{{ youtube }}" aria-label="YouTube"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[1][2] | safe }}</svg></a></li>{% endif %}
+        {% if instagram %}<li><a href="{{ instagram }}" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[2][2] | safe }}</svg></a></li>{% endif %}
+        {% if x %}<li><a href="{{ x }}" aria-label="X"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[3][2] | safe }}</svg></a></li>{% endif %}
+        {% if tiktok %}<li><a href="{{ tiktok }}" aria-label="TikTok"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[4][2] | safe }}</svg></a></li>{% endif %}
+      </ul>
+      {% if ceinture_image %}
+      <p class="fiche-ceinture">{% if ceinture_lien %}<a href="{{ ceinture_lien }}">{% endif %}<img src="{{ ceinture_image }}" alt="{{ ceinture_nom or 'Ceinture' }}">{% if ceinture_lien %}</a>{% endif %}</p>
+      {% endif %}
+    </div>
+  </aside>
+
+  <div class="fiche-contenu">
+    <ul class="fiche-onglets"><li class="actif">Bio</li></ul>
+    <div class="fiche-presentation">{% if presentation %}{{ presentation | safe }}{% endif %}</div>
+    <div class="fiche-infos">
+      {% for i in infosFiche %}<p><strong>{{ i[0] | upper }}{% if i[0] %}:{% endif %}</strong> {{ i[1] }}</p>{% endfor %}
+      {% if palmares %}<p><strong>PALMARÈS:</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}
+      {% if carriere %}<p><strong>CARRIÈRE:</strong> {{ carriere }}</p>{% endif %}
+    </div>
+    <div class="fiche-suite">
+      {% include "simple-suite.njk" %}
+      {% include "sections.njk" %}
+    </div>
+  </div>
+</div>

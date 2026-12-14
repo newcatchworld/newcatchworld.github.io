@@ -311,6 +311,14 @@ content:
       - name: photo_adresse
         label: OU adresse d'une image en ligne (DeviantArt…)
         type: string
+      - name: presentation
+        label: Petit texte de présentation (affiché en grand sous « Bio », facultatif)
+        type: rich-text
+        options:
+          format: html
+      - name: surnom
+        label: Surnom
+        type: string
       - name: prise_de_finition
         label: Prise de finition
         type: string
@@ -319,14 +327,52 @@ content:
         label: Ville d'origine
         type: string
         default: "-"
+      - name: infos
+        label: Autres infos (taille, poids, manager…)
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{titre}"
+        fields:
+          - name: titre
+            label: Intitulé (ex. Taille)
+            type: string
+          - name: valeur
+            label: Valeur (ex. 1,82 m)
+            type: string
+      - name: palmares
+        label: Palmarès (un titre par ligne)
+        type: text
+        default: "-"
       - name: carriere
         label: Carrière
         type: string
         default: "2026-..."
-      - name: palmares
-        label: Palmarès
-        type: text
-        default: "-"
+      - name: twitch
+        label: Lien Twitch (facultatif)
+        type: string
+      - name: youtube
+        label: Lien YouTube (facultatif)
+        type: string
+      - name: instagram
+        label: Lien Instagram (facultatif)
+        type: string
+      - name: x
+        label: Lien X / Twitter (facultatif)
+        type: string
+      - name: tiktok
+        label: Lien TikTok (facultatif)
+        type: string
+      - name: ceinture_image
+        label: Ceinture détenue — adresse de l'image (facultatif, affichée sous la photo)
+        type: string
+      - name: ceinture_lien
+        label: Ceinture — lien au clic (ex. /pages/championships/diamond-championship.html)
+        type: string
+      - name: ceinture_nom
+        label: Ceinture — nom du titre
+        type: string
       - name: biographie
         label: Biographie
         type: rich-text

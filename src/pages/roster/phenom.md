@@ -1,26 +1,14 @@
 ---
 title: Phenom
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-fda13630-4e26-43bc-a639-4f839e3f8fa3.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_05_by_thetitorup_dmv8ko5-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS1mZGExMzYzMC00ZTI2LTQzYmMtYTYzOS00ZjgzOWUzZjhmYTMucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.jCec7BlxTeDMsn36vPMUkQQppdvr3PZ6J0IQ7ayKGjw
+prise_de_finition: Phenomenal Forearm / Styles Clash
+surnom: The Phenomenal Machine
+carriere: 2024-...
+palmares: |-
+  Diamond Champion : 2 Fois
+  Men's Royal Rumble Winner : 2025
+  Ring World Champion : 2 Fois
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Phenom
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-fda13630-4e26-43bc-a639-4f839e3f8fa3.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_05_by_thetitorup_dmv8ko5-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS1mZGExMzYzMC00ZTI2LTQzYmMtYTYzOS00ZjgzOWUzZjhmYTMucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.jCec7BlxTeDMsn36vPMUkQQppdvr3PZ6J0IQ7ayKGjw
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Phenomenal Forearm / Styles Clash</p>
-        <p><strong>Surnom :</strong> The Phenomenal Machine</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Diamond Champion : 2 Fois</p>
-        <p>- Men's Royal Rumble Winner : 2025</p>
-        <p>- Ring World Champion : 2 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

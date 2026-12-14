@@ -2,9 +2,13 @@
 layout: base.njk
 ---
 <div class="view">
+  {% if photo or surnom or prise_de_finition or ville_origine or carriere or palmares or infos %}
+  {% include "fiche.njk" %}
+  {% else %}
   {% if page.url != "/" %}
   <div class="container"><h1 class="view-title">{{ title }}</h1></div>
   {% endif %}
   {% include "simple.njk" %}
   {% include "sections.njk" %}
+  {% endif %}
 </div>

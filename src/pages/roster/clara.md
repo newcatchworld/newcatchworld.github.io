@@ -1,28 +1,18 @@
 ---
 title: Clara
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-38a32ca3-020f-4464-9e7e-495c71167ba5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My0zOGEzMmNhMy0wMjBmLTQ0NjQtOWU3ZS00OTVjNzExNjdiYTUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.NfUSLYrzWWUeIacBeBCAC68SdWlq1Uaf322YJZLXozw
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-760f4693-0b37-4876-bcf1-783364f14b65.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC03NjBmNDY5My0wYjM3LTQ4NzYtYmNmMS03ODMzNjRmMTRiNjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.iLd2Ov2FqLAyUCGpL-dLU9Ntgcz-NxdhDxkNSI_1yaw
+ceinture_lien: /pages/championships/national-women-s-championship.html
+ceinture_nom: Women's National Championship
+prise_de_finition: SVB / Diving Corkscrew Moonsault
+surnom: The Silent Storm
+carriere: 2025-...
+palmares: |-
+  Ring Women's Champion : 1 Fois
+  Twitch Women's Champion : 2 Fois
+  Women's National Champion : 1 Fois
+twitch: https://www.twitch.tv/myclaraa
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Clara
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-38a32ca3-020f-4464-9e7e-495c71167ba5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My0zOGEzMmNhMy0wMjBmLTQ0NjQtOWU3ZS00OTVjNzExNjdiYTUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.NfUSLYrzWWUeIacBeBCAC68SdWlq1Uaf322YJZLXozw
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="Women's National Championship" height="169" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-760f4693-0b37-4876-bcf1-783364f14b65.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC03NjBmNDY5My0wYjM3LTQ4NzYtYmNmMS03ODMzNjRmMTRiNjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.iLd2Ov2FqLAyUCGpL-dLU9Ntgcz-NxdhDxkNSI_1yaw" width="300"/> <a href="/pages/championships/national-women-s-championship.html">Women's National Champion</a></p>
-        <p><strong>Prises de Finition :</strong> SVB / Diving Corkscrew Moonsault</p>
-        <p><strong>Surnom :</strong> The Silent Storm</p>
-        <p><strong>Carrière :</strong> 2025-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring Women's Champion : 1 Fois</p>
-        <p>- Twitch Women's Champion : 2 Fois</p>
-        <p>- Women's National Champion : 1 Fois</p>
-        <p><a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/myclaraa">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

@@ -221,3 +221,39 @@ address { color: #ddd; margin-top: 1rem; }
 .evt-bouton:hover { background: #e0b830; color: #000; text-decoration: none; }
 .evt-bouton-2 { background: transparent; color: #fff; border-color: #fff; }
 .evt-bouton-2:hover { background: #fff; }
+
+/* Fiche superstar */
+.fiche-bandeau { position: relative; overflow: hidden; background: #000; padding: 70px 0 14px; margin-top: -1px; }
+.fiche-bandeau::before { content: ""; position: absolute; inset: -30px; background: var(--fond) center 30% / cover no-repeat; filter: blur(22px) brightness(.45) saturate(1.2); }
+.fiche-bandeau::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0) 30%, #000 100%); }
+.fiche-nom-grand { position: relative; z-index: 1; color: #fff; font-size: clamp(2rem, 4.5vw, 3.6rem); font-weight: 800; text-transform: uppercase; letter-spacing: .01em; margin: 0; line-height: 1; }
+.fiche { display: flex; gap: 80px; align-items: flex-start; padding-top: 14px; padding-bottom: 50px; }
+.view:has(.fiche) { background: #000; }
+.fiche-carte { flex: 0 0 300px; border: 1px solid #333; background: #000; }
+.fiche-photo { aspect-ratio: 1 / 1; background: radial-gradient(circle at 50% 35%, #3b2a12 0%, #120d05 55%, #000 100%); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.fiche-photo img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
+.fiche-carte-bas { padding: 26px 20px 28px; text-align: center; }
+.fiche-nom { font-size: 1.9rem; font-weight: 800; line-height: 1.1; margin: 0 0 14px; color: #fff; }
+.fiche-reseaux { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 12px; }
+.fiche-reseaux a { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid #777; border-radius: 50%; color: #fff; }
+.fiche-reseaux a:hover { border-color: var(--orange); color: var(--orange); }
+.fiche-ceinture { margin: 20px 0 0; }
+.fiche-ceinture img { max-width: 100%; height: auto; }
+.fiche-contenu { flex: 1; min-width: 0; }
+.fiche-onglets { list-style: none; padding: 0; margin: 0 0 24px; border-bottom: 1px solid #444; display: flex; gap: 24px; }
+.fiche-onglets li { font-size: 1.35rem; font-weight: 700; color: #fff; padding: 0 0 8px; position: relative; }
+.fiche-onglets li.actif::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: #c9a227; border-radius: 2px; }
+.fiche-presentation { text-align: center; color: #ccc; font-size: 1.3rem; font-weight: 600; line-height: 1.6; }
+.fiche-presentation:empty { display: none; }
+.fiche-presentation p { margin: 0 0 1rem; }
+.fiche-infos { text-align: center; color: #ccc; font-size: 1.05rem; margin: 28px 0 10px; }
+.fiche-infos p { margin: 0 0 4px; }
+.fiche-infos strong { color: #ccc; }
+.fiche-suite { margin-top: 30px; }
+.fiche-suite .container, .fiche-suite .row-container { max-width: 100%; width: 100%; padding-left: 0; padding-right: 0; }
+@media (max-width: 991px) {
+  .fiche { flex-direction: column; gap: 30px; }
+  .fiche-carte { flex: none; width: 100%; max-width: 380px; margin: 0 auto; }
+}
+.fiche-nom, .fiche-onglets li, .fiche-presentation, .fiche-infos, .fiche-nom-grand { font-family: var(--police-titres); }
+.fiche-infos strong { font-weight: 700; color: #ddd; }

@@ -1,26 +1,16 @@
 ---
 title: Pector
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-809ad473-ab1b-4776-96af-d7f649fadbed.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi04MDlhZDQ3My1hYjFiLTQ3NzYtOTZhZi1kN2Y2NDlmYWRiZWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ZlICM96BVuJl2iVEdtU-2XXfUQp2vxRP0c9IoC8Z6YU
+prise_de_finition: Scoop Powerslam / Deadlift Powerslam
+ville_origine: Montréal, Canada
+carriere: 2024-...
+palmares: |-
+  NCW World Champion : 1 Fois
+  Ring Tag Team Champion : 2 Fois
+infos:
+- titre: Autres Noms
+  valeur: Pector El Polo
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Pector El Polo
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-809ad473-ab1b-4776-96af-d7f649fadbed.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi04MDlhZDQ3My1hYjFiLTQ3NzYtOTZhZi1kN2Y2NDlmYWRiZWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ZlICM96BVuJl2iVEdtU-2XXfUQp2vxRP0c9IoC8Z6YU
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Autres Noms :</strong> Pector El Polo</p>
-        <p><strong>Prise de Finition :</strong> Scoop Powerslam / Deadlift Powerslam</p>
-        <p><strong>Ville Natale :</strong> Montréal, Canada</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- NCW World Champion : 1 Fois</p>
-        <p>- Ring Tag Team Champion : 2 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

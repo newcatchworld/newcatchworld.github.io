@@ -1,22 +1,11 @@
 ---
 title: Belle Ramsland
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-6609bada-9fb2-4bb4-8c58-bf903fac765a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC02NjA5YmFkYS05ZmIyLTRiYjQtOGM1OC1iZjkwM2ZhYzc2NWEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.X89OU9qfRDiT1s89JBBvNdASaLJTDxhidhJQ1oSjalE
+prise_de_finition: Pedigree / Avalanche Pedigree
+carriere: 2026-...
+ville_origine: Valhalla
+palmares: '-'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-6609bada-9fb2-4bb4-8c58-bf903fac765a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC02NjA5YmFkYS05ZmIyLTRiYjQtOGM1OC1iZjkwM2ZhYzc2NWEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.X89OU9qfRDiT1s89JBBvNdASaLJTDxhidhJQ1oSjalE
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Pedigree / Avalanche Pedigree</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Ville d'origine :</strong> Valhalla</p>
-        <p><strong>Palmarès :</strong> -</p>
 - titre: Biographie
   colonnes:
   - blocs:

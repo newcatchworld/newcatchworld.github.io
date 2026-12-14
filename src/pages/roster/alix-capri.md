@@ -1,17 +1,10 @@
 ---
 title: Alix Capri
+prise_de_finition: Hip-Notic / Pumphandle Slam
+carriere: 2026-...
+ville_origine: Topeka, Kansas
+palmares: '-'
 sections:
-- colonnes:
-  - largeur: 50
-    espace: true
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Hip-Notic / Pumphandle Slam</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Ville d'origine :</strong> Topeka, Kansas</p>
-        <p><strong>Palmarès :</strong> -</p>
 - titre: Biographie
   colonnes:
   - blocs:

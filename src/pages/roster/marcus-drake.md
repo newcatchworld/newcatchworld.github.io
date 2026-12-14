@@ -1,22 +1,11 @@
 ---
 title: Marcus Drake
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-d4e01c41-8ba9-4d18-ac12-fe4358dc7f42.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_04_by_thetitorup_dmv8ke6-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi1kNGUwMWM0MS04YmE5LTRkMTgtYWMxMi1mZTQzNThkYzdmNDIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.o07ODV8xAbnEWuoVHc9NJlBR42J3aNfjIswd8kxnTYk
+prise_de_finition: Fall From Grace / Pop-Up Powerbomb
+ville_origine: Harlem, New-York, États-Unis
+carriere: 2026-...
+palmares: '-'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-d4e01c41-8ba9-4d18-ac12-fe4358dc7f42.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_04_by_thetitorup_dmv8ke6-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi1kNGUwMWM0MS04YmE5LTRkMTgtYWMxMi1mZTQzNThkYzdmNDIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.o07ODV8xAbnEWuoVHc9NJlBR42J3aNfjIswd8kxnTYk
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Fall From Grace / Pop-Up Powerbomb</p>
-        <p><strong>Ville Natale :</strong> Harlem, New-York, États-Unis</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Palmarès :</strong> -</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

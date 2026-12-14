@@ -1,27 +1,18 @@
 ---
 title: Makura
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmzrn6o-759977be-ee1b-485d-a0b2-8abef33d7945.png/v1/fill/w_856,h_933,q_70,strp/makura_2026_2027_portrait_by_thetitorup_dmzrn6o-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16cm42by03NTk5NzdiZS1lZTFiLTQ4NWQtYTBiMi04YWJlZjMzZDc5NDUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ._0LzVhthDuJ2GKy7nzYg30TvPTeRiBbxyLtCqpLzi90
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-0242acc2-373a-43b9-9fa9-6dc898d86a38.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC0wMjQyYWNjMi0zNzNhLTQzYjktOWZhOS02ZGM4OThkODZhMzgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.jMwB0fvcqp_3qr8298Cwv7pq1vS7a3COZ1kOq_pFQFA
+ceinture_lien: /pages/championships/women-s-intercontinental-championship.html
+ceinture_nom: Women's Intercontinental Championship
+prise_de_finition: Butterfly DDT / Double Underhook DDT
+surnom: The Iron Woman
+carriere: 2024-...
+palmares: 'Women''s Television Champion : 2 Fois'
+twitch: https://www.twitch.tv/makura_176
+infos:
+- titre: Anciens Noms
+  valeur: Makukat
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Makukat
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmzrn6o-759977be-ee1b-485d-a0b2-8abef33d7945.png/v1/fill/w_856,h_933,q_70,strp/makura_2026_2027_portrait_by_thetitorup_dmzrn6o-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG16cm42by03NTk5NzdiZS1lZTFiLTQ4NWQtYTBiMi04YWJlZjMzZDc5NDUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ._0LzVhthDuJ2GKy7nzYg30TvPTeRiBbxyLtCqpLzi90
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="Women's Intercontinental Championship" height="169" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-0242acc2-373a-43b9-9fa9-6dc898d86a38.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC0wMjQyYWNjMi0zNzNhLTQzYjktOWZhOS02ZGM4OThkODZhMzgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.jMwB0fvcqp_3qr8298Cwv7pq1vS7a3COZ1kOq_pFQFA" width="300"/> <a href="/pages/championships/women-s-intercontinental-championship.html">Women's Television Champion</a></p>
-        <p><strong>Prise de Finition :</strong> Butterfly DDT / Double Underhook DDT</p>
-        <p><strong>Anciens Noms :</strong> Makukat</p>
-        <p><strong>Surnom :</strong> The Iron Woman</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Women's Television Champion : 2 Fois</p>
-        <p> <strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/makura_176">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

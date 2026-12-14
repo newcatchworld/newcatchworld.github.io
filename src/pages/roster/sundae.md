@@ -1,25 +1,13 @@
 ---
 title: Sundae
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-47e6fdc8-dada-4496-bf9e-1a5618ace4ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS00N2U2ZmRjOC1kYWRhLTQ0OTYtYmY5ZS0xYTU2MThhY2U0YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.XVGNun7tR7XLvZvrNa_zu3TVgtyH7DPVDKyvRzPfaxo
+prise_de_finition: Spear / RKO
+surnom: The Saint of the Underwear
+carriere: 2024-...
+palmares: |-
+  Diamond Champion : 1 Fois
+  Ring Tag Team Champion : 1 Fois
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Sundae
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-47e6fdc8-dada-4496-bf9e-1a5618ace4ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS00N2U2ZmRjOC1kYWRhLTQ0OTYtYmY5ZS0xYTU2MThhY2U0YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.XVGNun7tR7XLvZvrNa_zu3TVgtyH7DPVDKyvRzPfaxo
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prises de Finition :</strong> Spear / RKO</p>
-        <p><strong>Surnom :</strong> The Saint of the Underwear</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Diamond Champion : 1 Fois</p>
-        <p>- Ring Tag Team Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

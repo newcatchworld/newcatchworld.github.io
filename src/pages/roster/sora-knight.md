@@ -1,24 +1,11 @@
 ---
 title: Sora Knight
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmvenmz-adde0f27-c84d-4bb3-8d4a-eb61e27d411d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12ZW5tei1hZGRlMGYyNy1jODRkLTRiYjMtOGQ0YS1lYjYxZTI3ZDQxMWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.g9O8q-HEM5u2JYRMxFFdW3I8ZaI5ABvJ1vaQfCYzJ3Q
+prise_de_finition: Dragon Sleeper
+surnom: The Celestial Warrior
+carriere: 2024-...
+palmares: 'Ring World Champion : 1 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Sora Knight
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmvenmz-adde0f27-c84d-4bb3-8d4a-eb61e27d411d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12ZW5tei1hZGRlMGYyNy1jODRkLTRiYjMtOGQ0YS1lYjYxZTI3ZDQxMWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.g9O8q-HEM5u2JYRMxFFdW3I8ZaI5ABvJ1vaQfCYzJ3Q
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Dragon Sleeper</p>
-        <p><strong>Surnom :</strong> The Celestial Warrior</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring World Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

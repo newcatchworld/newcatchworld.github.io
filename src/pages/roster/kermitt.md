@@ -1,25 +1,13 @@
 ---
 title: Kermitt
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-7cd0ca0b-8d3c-446b-9239-cfd2a164c8e3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS03Y2QwY2EwYi04ZDNjLTQ0NmItOTIzOS1jZmQyYTE2NGM4ZTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qHziC2GJY3qJlcaHfj7xgV8Xl0qg4f9vymhFiGqUU7g
+prise_de_finition: Vertebreaker / Chokeslam
+surnom: The Amphibious Menace
+carriere: 2024-...
+palmares: |-
+  Diamond Tag Team Champion : 1 Fois
+  National Champion : 1 Fois
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Kermitt
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-7cd0ca0b-8d3c-446b-9239-cfd2a164c8e3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS03Y2QwY2EwYi04ZDNjLTQ0NmItOTIzOS1jZmQyYTE2NGM4ZTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qHziC2GJY3qJlcaHfj7xgV8Xl0qg4f9vymhFiGqUU7g
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Vertebreaker / Chokeslam</p>
-        <p><strong>Surnom :</strong> The Amphibious Menace</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Diamond Tag Team Champion : 1 Fois</p>
-        <p>- National Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

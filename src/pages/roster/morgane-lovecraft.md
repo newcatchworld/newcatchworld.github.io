@@ -1,23 +1,13 @@
 ---
 title: Morgane Lovecraft
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-e922f8ac-e836-40dd-ab59-002d43efaafd.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi1lOTIyZjhhYy1lODM2LTQwZGQtYWI1OS0wMDJkNDNlZmFhZmQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.UBBg9_7_gqjU8-i8sGSbcqvHJDpoQHVc8IjsHV9GhUo
+prise_de_finition: Riptide
+carriere: 2026-...
+palmares: 'Women''s National Champion : 1 Fois'
+infos:
+- titre: Pays Natal
+  valeur: Albanie
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-e922f8ac-e836-40dd-ab59-002d43efaafd.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi1lOTIyZjhhYy1lODM2LTQwZGQtYWI1OS0wMDJkNDNlZmFhZmQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.UBBg9_7_gqjU8-i8sGSbcqvHJDpoQHVc8IjsHV9GhUo
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Riptide</p>
-        <p><strong>Pays Natal :</strong> Albanie</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Women's National Champion : 1 Fois</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

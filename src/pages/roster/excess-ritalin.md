@@ -1,24 +1,14 @@
 ---
 title: Excess Ritalin
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlijetz-7c059852-7542-43ce-9a8c-8309413fb49e.png/v1/fill/w_856,h_933/excess_ritalin_render_2026_by_thetitorup_dlijetz-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxpamV0ei03YzA1OTg1Mi03NTQyLTQzY2UtOWE4Yy04MzA5NDEzZmI0OWUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.qxrIs8HPmnnSavTCNSKbgMxnCfBSfV25WXMM-O5gA3w
+prise_de_finition: Boogeybomb
+carriere: 2024-...
+palmares: '-'
+twitch: https://www.twitch.tv/excessritalin
+infos:
+- titre: Pays Natal
+  valeur: Canada
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Excess Ritalin
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dlijetz-7c059852-7542-43ce-9a8c-8309413fb49e.png/v1/fill/w_856,h_933/excess_ritalin_render_2026_by_thetitorup_dlijetz-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGxpamV0ei03YzA1OTg1Mi03NTQyLTQzY2UtOWE4Yy04MzA5NDEzZmI0OWUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.qxrIs8HPmnnSavTCNSKbgMxnCfBSfV25WXMM-O5gA3w
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Boogeybomb</p>
-        <p><strong>Pays Natal :</strong> Canada</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong> -</p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/excessritalin">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

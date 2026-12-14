@@ -1,0 +1,31 @@
+{% import "blocs.njk" as blocsMacro with context %}
+{% if biographie %}
+<div class="row-container container">
+  <div class="row-content">
+    <h2 class="row-title">Biographie</h2>
+    <div class="col-text">{{ biographie | safe }}</div>
+  </div>
+</div>
+{% endif %}
+{% for h in historique %}
+<div class="row-container container">
+  <div class="row-content">
+    {% if h.titre %}<h2 class="row-title">{{ h.titre }}</h2>{% endif %}
+    <div class="col-text">{{ h.texte | safe }}</div>
+  </div>
+</div>
+{% endfor %}
+{% if blocs and blocs.length %}
+<div class="row-container container">
+  <div class="row-content">
+    {{ blocsMacro.afficher(blocs, collections, page, site) }}
+  </div>
+</div>
+{% endif %}
+{% if contenu %}
+<div class="row-container container">
+  <div class="row-content">
+    <div class="col-text">{{ contenu | safe }}</div>
+  </div>
+</div>
+{% endif %}

@@ -1,27 +1,15 @@
 ---
 title: Granpita
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-1aac59ce-9615-4a9b-88be-8e74d59f1371.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0xYWFjNTljZS05NjE1LTRhOWItODhiZS04ZTc0ZDU5ZjEzNzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.6GvLaSIOw4sDLCsAY50EoHAhoe0g9G-1OSJFnUanrOs
+prise_de_finition: Tombstone Piledriver
+surnom: The Unbreakable Titan / Le Batman
+carriere: 2024-...
+palmares: |-
+  King of the Ring 2026
+  Television Champion : 2 Fois
+  NCW Tag Team Champion : 1 Fois
+twitch: https://www.twitch.tv/granpita
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Granpita
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-1aac59ce-9615-4a9b-88be-8e74d59f1371.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0xYWFjNTljZS05NjE1LTRhOWItODhiZS04ZTc0ZDU5ZjEzNzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.6GvLaSIOw4sDLCsAY50EoHAhoe0g9G-1OSJFnUanrOs
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Tombstone Piledriver</p>
-        <p><strong>Surnom :</strong> The Unbreakable Titan / Le Batman</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- King of the Ring 2026</p>
-        <p>- Television Champion : 2 Fois</p>
-        <p>- NCW Tag Team Champion : 1 Fois</p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/granpita">TWITCH</a></p>
 - titre: Biographie
   colonnes:
   - blocs:

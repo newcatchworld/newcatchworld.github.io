@@ -1,24 +1,11 @@
 ---
 title: Yoko Yamomoto
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-3367b63a-4b88-4417-a3f8-b69bdab0314f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS0zMzY3YjYzYS00Yjg4LTQ0MTctYTNmOC1iNjliZGFiMDMxNGYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CTW37_rB0guGH_w9gg787wGMLNV7md0w8REG5D8DpOM
+prise_de_finition: Manhandle Slam
+ville_origine: Tokyo, Japon
+carriere: 2026-...
+palmares: 'Twitch Women''s Champion : 1 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: NCW Profiles Pic
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-3367b63a-4b88-4417-a3f8-b69bdab0314f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS0zMzY3YjYzYS00Yjg4LTQ0MTctYTNmOC1iNjliZGFiMDMxNGYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CTW37_rB0guGH_w9gg787wGMLNV7md0w8REG5D8DpOM
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Manhandle Slam</p>
-        <p><strong>Originaire de :</strong> Tokyo, Japon</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Twitch Women's Champion : 1 Fois</p>
 - titre: Women's Television Champion et Rivalité avec Makura (2026-...)
   colonnes:
   - blocs:

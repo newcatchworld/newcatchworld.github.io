@@ -1,24 +1,11 @@
 ---
 title: Becca Kaplan
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-c4d87d61-1508-42fe-bf15-5194077f3662.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My1jNGQ4N2Q2MS0xNTA4LTQyZmUtYmYxNS01MTk0MDc3ZjM2NjIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tazDj7RMMai8qpbYj7KaCxC_ArpHIJLTKyjtrF03QG8
+prise_de_finition: ObLIVion / Jumping Complete Shot
+ville_origine: Ozone Park, États-Unis
+carriere: 2026-...
+palmares: 'Ring Women''s Champion : 1 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Catch Attack - New Women's 2026
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-c4d87d61-1508-42fe-bf15-5194077f3662.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My1jNGQ4N2Q2MS0xNTA4LTQyZmUtYmYxNS01MTk0MDc3ZjM2NjIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tazDj7RMMai8qpbYj7KaCxC_ArpHIJLTKyjtrF03QG8
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> ObLIVion / Jumping Complete Shot</p>
-        <p><strong>Ville Natale :</strong> Ozone Park, États-Unis</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring Women's Champion : 1 Fois</p>
 - titre: BIOGRAPHIE
   colonnes:
   - blocs:

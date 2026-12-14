@@ -1,25 +1,13 @@
 ---
 title: Deci
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-02b0f46b-2830-4a12-b75b-c0a55c262002.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0wMmIwZjQ2Yi0yODMwLTRhMTItYjc1Yi1jMGE1NWMyNjIwMDIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.PoGNrrZ4qcLxW19LE-GDVVN1-aZsQiW3UF0NgPpguFg
+prise_de_finition: Sharpshooter
+surnom: The Undisputed Empress
+carriere: 2024-...
+palmares: |-
+  Ring Women's Champion : 2 Fois
+  Women's National Champion : 1 Fois
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Deci
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-02b0f46b-2830-4a12-b75b-c0a55c262002.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0wMmIwZjQ2Yi0yODMwLTRhMTItYjc1Yi1jMGE1NWMyNjIwMDIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.PoGNrrZ4qcLxW19LE-GDVVN1-aZsQiW3UF0NgPpguFg
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prises de Finition :</strong> Sharpshooter</p>
-        <p><strong>Surnom :</strong> The Undisputed Empress</p>
-        <p><strong>Carrière :</strong> 2024-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring Women's Champion : 2 Fois</p>
-        <p>- Women's National Champion : 1 Fois</p>
 - titre: Biographie
   colonnes:
   - blocs:

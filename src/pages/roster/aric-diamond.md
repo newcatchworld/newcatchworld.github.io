@@ -1,17 +1,10 @@
 ---
 title: Aric Diamond
+prise_de_finition: Trick Shot
+carriere: 2026-...
+ville_origine: Long Beach, Californie
+palmares: '-'
 sections:
-- colonnes:
-  - largeur: 50
-    espace: true
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finition :</strong> Trick Shot</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Ville d'origine :</strong> Long Beach, Californie</p>
-        <p><strong>Palmarès :</strong> -</p>
 - titre: Biographie
   colonnes:
   - blocs:

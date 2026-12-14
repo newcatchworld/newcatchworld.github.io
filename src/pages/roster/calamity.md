@@ -1,15 +1,7 @@
 ---
 title: Calamity
-sections:
-- colonnes:
-  - largeur: 50
-    espace: true
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prise de Finitions :</strong> Hoedown / Shining Wizard</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Ville d'Origine :</strong> Houston, Texas, États-Unis</p>
-        <p><strong>Palmarès :</strong> -</p>
+prise_de_finition: Hoedown / Shining Wizard
+carriere: 2026-...
+ville_origine: Houston, Texas, États-Unis
+palmares: '-'
 ---

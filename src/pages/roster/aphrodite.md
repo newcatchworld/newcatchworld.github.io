@@ -1,24 +1,14 @@
 ---
 title: Aphrodite
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-e834bb04-e95b-4c07-ab01-e901d37587ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My1lODM0YmIwNC1lOTViLTRjMDctYWIwMS1lOTAxZDM3NTg3YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.TY2ZnwVNjHv0-060WJz0aJQZHKXhCYzTKaydwPGLYic
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xkik-ae7322a8-f64f-4560-b3b3-0314b7b80d5c.png/v1/fill/w_1280,h_608/catch_attack___diamond_women_s_championship_by_thetitorup_dl6xkik-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjA4IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a2lrLWFlNzMyMmE4LWY2NGYtNDU2MC1iM2IzLTAzMTRiN2I4MGQ1Yy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.fiUxaLZ_PAC7K4TvMRF9DvpPb7Hfka1vS4Yck4MLdLo
+ceinture_lien: /pages/championships/diamond-women-s-championship.html
+ceinture_nom: Catch Attack - Diamond Women's Championship
+prise_de_finition: Prettiest Moonsault Ever / Corkscrew Aphrodite Bomb
+ville_origine: Athènes, Grèce
+carriere: 2026-...
+palmares: 'Women''s Diamond Champion : 1 Fois'
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-e834bb04-e95b-4c07-ab01-e901d37587ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My1lODM0YmIwNC1lOTViLTRjMDctYWIwMS1lOTAxZDM3NTg3YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.TY2ZnwVNjHv0-060WJz0aJQZHKXhCYzTKaydwPGLYic
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p class="text-center"><img alt="Catch Attack - Diamond Women's Championship" height="143" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xkik-ae7322a8-f64f-4560-b3b3-0314b7b80d5c.png/v1/fill/w_1280,h_608/catch_attack___diamond_women_s_championship_by_thetitorup_dl6xkik-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjA4IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a2lrLWFlNzMyMmE4LWY2NGYtNDU2MC1iM2IzLTAzMTRiN2I4MGQ1Yy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.fiUxaLZ_PAC7K4TvMRF9DvpPb7Hfka1vS4Yck4MLdLo" width="300"/> <a href="/pages/championships/diamond-women-s-championship.html">Diamond Women's Champion</a></p>
-        <p><strong>Prises de Finitions :</strong> Prettiest Moonsault Ever / Corkscrew Aphrodite Bomb</p>
-        <p><strong>Ville Natale :</strong> Athènes, Grèce</p>
-        <p><strong>Carrière :</strong> 2026-...</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Women's Diamond Champion : 1 Fois</p>
 - titre: Débuts (2026)
   colonnes:
   - blocs:

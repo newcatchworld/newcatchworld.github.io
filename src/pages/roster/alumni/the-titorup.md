@@ -1,28 +1,19 @@
 ---
 title: Hollywood Tito
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvr8x-8010319a-34ad-4a11-9a8a-2509c9f5c3c8.png/v1/fill/w_856,h_933/catch_attack___tito_by_thetitorup_dkfvr8x-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdnI4eC04MDEwMzE5YS0zNGFkLTRhMTEtOWE4YS0yNTA5YzlmNWMzYzgucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.W6wWvnxy6N-JOdpkmXdMwkrbewgOoKzxPjL6II3Akoo
+prise_de_finition: GTS / F-5
+surnom: Hollywood
+carriere: 2024-2026
+palmares: |-
+  Ring Tag Team Champion : 1 Fois
+  Vainqueur de la mallette d'opportunité : 2024
+twitch: https://www.twitch.tv/the_titorup
+youtube: https://www.youtube.fr/thetitorup
+infos:
+- titre: Anciens Noms
+  valeur: The Titorup
 ordre: 20
 sections:
-- colonnes:
-  - largeur: 50
-    blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - largeur: 500
-        description: Tito
-        adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvr8x-8010319a-34ad-4a11-9a8a-2509c9f5c3c8.png/v1/fill/w_856,h_933/catch_attack___tito_by_thetitorup_dkfvr8x-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdnI4eC04MDEwMzE5YS0zNGFkLTRhMTEtOWE4YS0yNTA5YzlmNWMzYzgucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.W6wWvnxy6N-JOdpkmXdMwkrbewgOoKzxPjL6II3Akoo
-  - largeur: 50
-    blocs:
-    - _block: texte
-      texte: |-
-        <p><strong>Prises de Finition :</strong> GTS / F-5</p>
-        <p><strong>Anciens Noms :</strong> The Titorup</p>
-        <p><strong>Surnom :</strong> Hollywood</p>
-        <p><strong>Carrière :</strong> 2024-2026</p>
-        <p><strong>Palmarès :</strong></p>
-        <p>- Ring Tag Team Champion : 1 Fois</p>
-        <p>- Vainqueur de la mallette d'opportunité : 2024 </p>
-        <p><strong>Follow :</strong> <a class="btn btn-sm fond-674ea7 couleur-ffffff" href="https://www.twitch.tv/the_titorup">TWITCH</a>  <a class="btn btn-sm fond-cc0000 couleur-ffffff" href="https://www.youtube.fr/thetitorup">YOUTUBE</a></p>
 - titre: Biographie
   colonnes:
   - blocs:
