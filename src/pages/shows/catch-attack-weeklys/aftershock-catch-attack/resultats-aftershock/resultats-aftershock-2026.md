@@ -159,5 +159,5 @@ sections:
   colonnes:
   - blocs:
     - _block: texte
-      texte: '<p><strong>AFTERSHOCK : FROST CLASH - 7/12/2026</strong></p><ul><li>Baldwin def. Salvador Ortiz</li><li>Zack def. Godefroy</li><li>Lockdown def. Fraga Rousakis</li><li>Djow def. Tyler Cole</li><li><strong>Iron League :</strong> Kevin Trioux def. 0lys</li><li>Les Petits Gigolos def. The Ministry<strong> </strong></li></ul>'
+      texte: '<p><strong>AFTERSHOCK : FROST CLASH - 7/12/2026</strong></p><ul><li>Baldwin def. Salvador Ortiz</li><li>Zack def. Godefroy</li><li>Lockdown def. Fraga Rousakis</li><li>Djow def. Tyler Cole</li><li><strong>Iron League :</strong> Kevin Trioux def. 0lys</li><li>Les Petits Gigolos def. The Ministry<strong> </strong></li></ul><p><br/></p><p><strong>AFTERSHOCK - 14/12/2026</strong></p><ul><li><strong>Iron League :</strong> Fraga Rousakis def. Kevin Trioux</li><li>Dreynnito def. Blackstar — Blackstar est venu avec Shoot Hudson comme manager → ce samedi à Annihilation, il sera aux côtés de The Nation pour officialiser son entrée dans le groupe</li><li>Kermitt def. Luscious</li><li>Promo de Damian Graves</li><li>Djow def. Baldwin par soumission — Option 2 : piège de Tyler Cole avec la cage</li><li><strong>Diamond Championship :</strong> 0lys (c) def. Phenom</li></ul>'
 ---
