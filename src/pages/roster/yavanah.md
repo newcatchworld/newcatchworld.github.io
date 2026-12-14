@@ -8,8 +8,8 @@ ville_origine: Montréal, Canada
 infos: []
 palmares: |-
   Mixed Match Challenge 2025 Winner
-  National Women's Champion : 2 Fois
-  Ring Women's Champion : 2 Fois
+  Women's National Champion : 2 Fois
+  NCW Women's World Champion : 2 Fois
   Women's Royal Rumble Winner : 2025, 2026
 carriere: 2024-2026, 2026-...
 twitch: https://www.twitch.tv/yavanah__
