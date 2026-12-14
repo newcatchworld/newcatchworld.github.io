@@ -328,3 +328,17 @@ address { color: #ddd; margin-top: 1rem; }
   .sous-menu { position: static; opacity: 1; visibility: visible; transform: none; clip-path: none; box-shadow: none; border: 0; padding: 0 0 0 14px; min-width: 0; }
   .nav-menu .sous-menu a { font-size: 14px; padding: 6px 8px; }
 }
+
+/* Matchs prévus d'un évènement */
+.matchs-titre { margin-top: 30px; }
+.matchs-grille { list-style: none; padding: 0; margin: 0 0 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 22px; }
+.match-carte { display: flex; flex-direction: column; }
+.match-image { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: radial-gradient(circle at 50% 40%, #2a2a2a 0%, #0d0d0d 60%, #000 100%); border: 1px solid #2a2a2a; }
+.match-image img { width: 100%; height: 100%; object-fit: cover; }
+.match-enjeu { font-family: var(--police-titres); color: #c9a227; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-top: 12px; }
+.match-nom { font-family: var(--police-titres); font-weight: 800; font-size: 1.2rem; line-height: 1.2; color: #fff; margin-top: 6px; }
+.match-enjeu + .match-nom { margin-top: 4px; }
+.match-image + .match-nom { margin-top: 12px; }
+.match-stip { color: #aaa; font-size: .95rem; margin-top: 4px; }
+@media (max-width: 991px) { .matchs-grille { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .matchs-grille { grid-template-columns: repeat(2, 1fr); gap: 18px 12px; } .match-nom { font-size: 1rem; } }

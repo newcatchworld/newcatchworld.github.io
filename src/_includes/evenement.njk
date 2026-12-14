@@ -21,4 +21,20 @@ layout: base.njk
     <address>{% for l in adresse | lignes %}{% if loop.first %}<strong>{{ l }}</strong>{% else %}<br>{{ l }}{% endif %}{% endfor %}</address>
   </div>
   {% endif %}
+  {% if matchs and matchs.length %}
+  <div class="container">
+    <h2 class="roster-section matchs-titre">Matchs prévus</h2>
+    <ul class="matchs-grille">
+      {% for m in matchs %}
+      {% set img = m.image or m.image_adresse %}
+      <li class="match-carte">
+        <span class="match-image">{% if img %}<img src="{{ img }}" alt="{{ m.titre }}" loading="lazy">{% endif %}</span>
+        {% if m.titre_ceinture %}<span class="match-enjeu">{{ m.titre_ceinture }}</span>{% endif %}
+        <span class="match-nom">{{ m.titre }}</span>
+        {% if m.stipulation %}<span class="match-stip">{{ m.stipulation }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
 </div>
