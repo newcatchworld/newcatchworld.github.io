@@ -5,12 +5,6 @@ ordre: 50
 sections:
   - colonnes:
       - blocs:
-          - alignement: centre
-            liste:
-              - image: /medias/images/elgato-studio-2026-06-29-12-43-47-.png
-                largeur: 873
-                description: Elgato studio 2026 06 29 12 43 47
-            _block: images
           - texte: "<p class=\"text-center\"><strong>Ancien nom :</strong>\_Twitch Championship (2024-2026), Intercontinental Championship (2024)</p>"
             _block: texte
         espace: false
