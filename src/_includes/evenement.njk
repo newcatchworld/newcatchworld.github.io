@@ -29,7 +29,7 @@ layout: base.njk
       {% for m in avecImage %}
       {% set img = m.image or m.image_adresse %}
       <li class="match-carte">
-        {% if img %}<img class="match-image" src="{{ img }}" alt="{{ m.titre }}" loading="lazy">{% endif %}
+        {% if img %}<img class="match-affiche" src="{{ img }}" alt="{{ m.titre }}" loading="lazy">{% endif %}
       </li>
       {% endfor %}
     </ul>

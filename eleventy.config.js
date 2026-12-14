@@ -149,6 +149,8 @@ export default function (eleventyConfig) {
             for (const i of b.liste || []) if (i.image || i.adresse) return i.image || i.adresse;
     return "";
   });
+  // Numéro de version du CSS : force les navigateurs à recharger le style après chaque publication
+  eleventyConfig.addGlobalData("versionCss", () => Date.now().toString(36));
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
 
   eleventyConfig.addFilter("texteBrut", (html) =>
