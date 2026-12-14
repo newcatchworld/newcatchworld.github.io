@@ -1,8 +1,14 @@
 ---
 title: Calamity
 genre: femme
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-87fd989a-e67b-43dc-b476-f22f0b17ab1f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS04N2ZkOTg5YS1lNjdiLTQzZGMtYjQ3Ni1mMjJmMGIxN2FiMWYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.b-kigoxbCZ3hrlcqHDLlg_YiqkqRzSGoYJjP57hyOP0
 prise_de_finition: Hoedown / Shining Wizard
-carriere: 2026-...
 ville_origine: Houston, Texas, États-Unis
-palmares: '-'
+infos: []
+palmares: "-"
+carriere: 2026-...
+historique: []
+sections: []
+masquer_dans_liste: false
+brouillon: false
 ---
