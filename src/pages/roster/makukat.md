@@ -18,7 +18,7 @@ ceinture_lien: /pages/championships/women-s-intercontinental-championship.html
 ceinture_nom: Women's Intercontinental Championship
 ordre_champion: 100
 biographie: >-
-  <p>Makukat est une combattante féroce, connue pour sa ténacité et son agilité.
+  <p>Makura est une combattante féroce, connue pour sa ténacité et son agilité.
   Surnommée la "Iron Woman", elle est passé d'une motarde ordinaire à une reine
   Vampire dominante et sans pitié.</p>
 historique: []
