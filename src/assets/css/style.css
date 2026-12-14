@@ -3,7 +3,7 @@
    Couleurs principales : modifiez-les ici.
    ========================================================= */
 :root {
-  --fond-page: #444444;
+  --fond-page: #000000;
   --fond-barre: #000000;
   --orange: #fe6d03;
   --orange-lien: #fd6f05;
@@ -302,3 +302,6 @@ address { color: #ddd; margin-top: 1rem; }
   .roster-onglets { gap: 16px; }
   .roster-onglets button { font-size: 1.05rem; }
 }
+#roster-liste { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 991px) { #roster-liste { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { #roster-liste { grid-template-columns: repeat(2, 1fr); } }

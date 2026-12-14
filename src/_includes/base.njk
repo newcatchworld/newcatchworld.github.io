@@ -49,17 +49,6 @@
   </nav>
 
   <div id="wrapper">
-    {% if page.url != "/" %}
-    <div class="container">
-      <ol class="breadcrumb">
-        <li class="breadcrumb-item"><a href="/">Accueil</a></li>
-        {% for e in collections.contenu | filAriane(page.url) %}
-        <li class="breadcrumb-item"><a href="{{ e.url }}">{{ e.title }}</a></li>
-        {% endfor %}
-        <li class="breadcrumb-item active">{{ title }}</li>
-      </ol>
-    </div>
-    {% endif %}
     <main id="main">
       {{ content | safe }}
     </main>
