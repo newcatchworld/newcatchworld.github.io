@@ -5,12 +5,6 @@ ordre: 20
 sections:
   - colonnes:
       - blocs:
-          - alignement: centre
-            liste:
-              - image: /medias/images/ncw-women-s-championship.png
-                largeur: 1136
-                description: Ncw women s championship
-            _block: images
           - texte: >-
               <p class="text-center"><strong>Anciens Noms :</strong> Ring
               Women's Championship (2024-2026)</p>
