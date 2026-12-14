@@ -260,6 +260,17 @@ content:
       - name: image_adresse
         label: OU adresse d'une image en ligne
         type: string
+      - name: banniere
+        label: Bannière large pour la page Évènements (facultatif, format paysage 16:9 comme une affiche TV)
+        type: image
+        options:
+          path: images
+      - name: bouton_texte
+        label: Texte d'un 2e bouton (facultatif, ex. Billets)
+        type: string
+      - name: bouton_lien
+        label: Lien du 2e bouton (ex. https://... )
+        type: string
       - name: lieu
         label: Lieu (une ligne, ex. Rhénus Sport - Strasbourg)
         type: string

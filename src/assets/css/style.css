@@ -195,3 +195,29 @@ address { color: #ddd; margin-top: 1rem; }
 .tableau-titre { font-size: 1.3rem; text-align: center; }
 .table-resultats td:first-child { text-align: center; }
 .table-resultats td, .table-resultats th { border-color: #fff; vertical-align: middle; }
+
+/* Page Évènements : grille de cartes */
+.evt-grille { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px; }
+.evt-carte { background: #0b0b0b; border: 1px solid #3a3a3a; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
+.evt-carte:hover { border-color: var(--orange); transform: translateY(-3px); }
+.evt-carte.passe { display: none; }
+.montrer-passes .evt-carte.passe { display: flex; opacity: .55; }
+.evt-visuel { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: radial-gradient(circle at 50% 40%, #3a2a1a 0%, #111 75%); }
+.evt-visuel::before { content: ""; position: absolute; inset: -20px; background: var(--fond) center / cover no-repeat; filter: blur(18px) brightness(.45); }
+.evt-visuel img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 10px; }
+.evt-visuel-large img { object-fit: cover; padding: 0; }
+.evt-corps { padding: 16px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+.evt-date { color: #c9a227; font-weight: 700; font-size: .8rem; letter-spacing: .08em; margin: 0 0 .5rem; }
+.evt-point { margin: 0 .6em; }
+.evt-titre { font-size: 1.15rem; font-weight: 800; text-transform: uppercase; line-height: 1.15; margin: 0 0 .7rem; }
+.evt-titre a { color: #fff; text-decoration: none; }
+.evt-titre a:hover { color: var(--orange); }
+.evt-lieu { display: flex; gap: 6px; align-items: flex-start; color: #fff; font-size: .95rem; margin: 0 0 1rem; }
+.evt-lieu svg { flex: 0 0 16px; margin-top: 3px; color: #c9a227; }
+.evt-lieu strong { font-weight: 400; }
+.evt-ville { color: #aaa; }
+.evt-boutons { margin: auto 0 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.evt-bouton { display: inline-block; background: #c9a227; color: #000; font-weight: 700; font-size: .9rem; padding: 8px 18px; border-radius: 999px; text-decoration: none; border: 1px solid #c9a227; }
+.evt-bouton:hover { background: #e0b830; color: #000; text-decoration: none; }
+.evt-bouton-2 { background: transparent; color: #fff; border-color: #fff; }
+.evt-bouton-2:hover { background: #fff; }

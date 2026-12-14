@@ -111,6 +111,11 @@ export default function (eleventyConfig) {
     const p = parseDate(d);
     return p && p.h !== null ? `${pad(p.h)}:${pad(p.mi)}` : "";
   });
+  // "LDLC Arena - Lyon" -> { nom: "LDLC Arena", ville: "Lyon" }
+  eleventyConfig.addFilter("lieuVille", (l) => {
+    const s = String(l || ""), i = s.lastIndexOf(" - ");
+    return i > 0 ? { nom: s.slice(0, i), ville: s.slice(i + 3) } : { nom: s, ville: "" };
+  });
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
 
   eleventyConfig.addFilter("texteBrut", (html) =>
