@@ -5,12 +5,6 @@ ordre: 60
 sections:
   - colonnes:
       - blocs:
-          - alignement: centre
-            liste:
-              - image: /medias/images/elgato-studio-2026-06-29-12-44-48-.png
-                largeur: 826
-                description: Elgato studio 2026 06 29 12 44 48
-            _block: images
           - texte: >-
               <p class="text-center"><strong>Ancien Nom :</strong> Twitch
               Women's Championship (2024-2026), Women's Intercontinental
