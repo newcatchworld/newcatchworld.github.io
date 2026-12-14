@@ -1,5 +1,6 @@
 ---
 title: Malus
+genre: homme
 prise_de_finition: '-'
 ville_origine: Le Côté Obscur
 carriere: 2026-...

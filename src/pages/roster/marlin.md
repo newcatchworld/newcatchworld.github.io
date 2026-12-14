@@ -1,5 +1,7 @@
 ---
 title: Marlin
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-b8d8a31d-4cd7-402a-8816-bee2e31e1870.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi1iOGQ4YTMxZC00Y2Q3LTQwMmEtODgxNi1iZWUyZTMxZTE4NzAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.VZfd1lB0g-RYXrXAXibeOBEJtc4IaITQefbFTxY7d5Q
 prise_de_finition: '-'
 ville_origine: Montréal, Canada

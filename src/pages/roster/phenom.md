@@ -1,5 +1,7 @@
 ---
 title: Phenom
+genre: homme
+show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-fda13630-4e26-43bc-a639-4f839e3f8fa3.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_05_by_thetitorup_dmv8ko5-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS1mZGExMzYzMC00ZTI2LTQzYmMtYTYzOS00ZjgzOWUzZjhmYTMucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.jCec7BlxTeDMsn36vPMUkQQppdvr3PZ6J0IQ7ayKGjw
 prise_de_finition: Phenomenal Forearm / Styles Clash
 surnom: The Phenomenal Machine
@@ -9,14 +11,6 @@ palmares: |-
   Men's Royal Rumble Winner : 2025
   Ring World Champion : 2 Fois
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Fan de F1 et véritable force phénoménale sur le ring, Phenom vit selon son surnom. Que ce soit dans un virage serré ou dans un match décisif, il ne manque jamais une occasion de montrer qu’il est VRAIMENT phénoménal.</p>
-        <p>- Challengeur fréquent au Ring World Title, échoue contre Dan à Revolution.</p>
-        <p>- Moment clé : attaque sournoise sur Kermitt avant leur match à Catch Attack.</p>
 - titre: Débuts, Heel Turn et Ring World Champion et perte du titre (2025)
   colonnes:
   - blocs:
@@ -40,4 +34,8 @@ sections:
       lignes:
       - ÉDITION | MATCH | RÉSULTAT
       - Catchmania | Phenom vs. Dan (c) | Victoire
+biographie: |-
+  <p>Fan de F1 et véritable force phénoménale sur le ring, Phenom vit selon son surnom. Que ce soit dans un virage serré ou dans un match décisif, il ne manque jamais une occasion de montrer qu’il est VRAIMENT phénoménal.</p>
+  <p>- Challengeur fréquent au Ring World Title, échoue contre Dan à Revolution.</p>
+  <p>- Moment clé : attaque sournoise sur Kermitt avant leur match à Catch Attack.</p>
 ---

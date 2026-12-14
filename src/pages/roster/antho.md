@@ -1,5 +1,7 @@
 ---
 title: Antho
+genre: homme
+show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmven1m-525c4d1d-978c-47b1-b04d-40deb85d37b7.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12ZW4xbS01MjVjNGQxZC05NzhjLTQ3YjEtYjA0ZC00MGRlYjg1ZDM3YjcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.vvmF7IzkDPYefLjN1qZPwVDQb6mbsKyRL5b0Y9Xpfkg
 prise_de_finition: Crowning Glory
 carriere: 2024-..
@@ -8,14 +10,6 @@ infos:
 - titre: Pays Natal
   valeur: Belgique
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Ancien lutteur amateur, Antho s’est forgé une réputation de technicien redoutable. Connu pour son Ankle Lock, il excelle dans les matchs au sol. Avec ses alliés, il forme The Devil’s Warriors, une équipe qui allie puissance et stratégie. Originaire de Belgique, Antho est un fervent admirateur d’Evanescence, un groupe qui influence son style et son attitude.</p>
-        <p>- Devient le premier Twitch Champion lors de Supreme Confrontation.</p>
-        <p>- Fait équipe avec Dan dans des matchs tag explosifs.</p>
 - titre: Twitch Champion puis membre de The Devil's Warriors (2025)
   colonnes:
   - blocs:
@@ -46,4 +40,8 @@ sections:
       lignes:
       - ÉDITION | MATCH | RÉSULTAT
       - Catchmania | Antho vs. Boug Major | Victoire
+biographie: |-
+  <p>Ancien lutteur amateur, Antho s’est forgé une réputation de technicien redoutable. Connu pour son Ankle Lock, il excelle dans les matchs au sol. Avec ses alliés, il forme The Devil’s Warriors, une équipe qui allie puissance et stratégie. Originaire de Belgique, Antho est un fervent admirateur d’Evanescence, un groupe qui influence son style et son attitude.</p>
+  <p>- Devient le premier Twitch Champion lors de Supreme Confrontation.</p>
+  <p>- Fait équipe avec Dan dans des matchs tag explosifs.</p>
 ---

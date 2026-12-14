@@ -1,5 +1,6 @@
 ---
 title: Mumpo
+genre: homme
 prise_de_finition: '-'
 ville_origine: Omaha, Nebraska
 carriere: 2026-...

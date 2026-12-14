@@ -1,5 +1,7 @@
 ---
 title: Kermitt
+genre: homme
+show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-7cd0ca0b-8d3c-446b-9239-cfd2a164c8e3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS03Y2QwY2EwYi04ZDNjLTQ0NmItOTIzOS1jZmQyYTE2NGM4ZTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qHziC2GJY3qJlcaHfj7xgV8Xl0qg4f9vymhFiGqUU7g
 prise_de_finition: Vertebreaker / Chokeslam
 surnom: The Amphibious Menace
@@ -8,15 +10,6 @@ palmares: |-
   Diamond Tag Team Champion : 1 Fois
   National Champion : 1 Fois
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Une grenouille redoutable qui n’a pas peur d’affronter quiconque se dresse sur son chemin. Agile et imprévisible, Kermitt surprend ses adversaires avec des mouvements éclairs et une personnalité unique.</p>
-        <p>- A été impliqué dans des rivalités explosives contre Phenom et The Devil's Warriors.</p>
-        <p>- S’est fait attaquer par surprise par Phenom, montrant sa capacité à encaisser et revenir plus fort.</p>
-        <p>- A participé à plusieurs matchs intenses où sa puissance a été mise en avant.</p>
 - titre: Débuts, National Champion et perte du titre (2025)
   colonnes:
   - blocs:
@@ -39,4 +32,9 @@ sections:
       - 2024 | 3 | 2 | 0
       - 2025 | 1 | 4
       - '**TOTAL** | **4** | **6** | **0**'
+biographie: |-
+  <p>Une grenouille redoutable qui n’a pas peur d’affronter quiconque se dresse sur son chemin. Agile et imprévisible, Kermitt surprend ses adversaires avec des mouvements éclairs et une personnalité unique.</p>
+  <p>- A été impliqué dans des rivalités explosives contre Phenom et The Devil's Warriors.</p>
+  <p>- S’est fait attaquer par surprise par Phenom, montrant sa capacité à encaisser et revenir plus fort.</p>
+  <p>- A participé à plusieurs matchs intenses où sa puissance a été mise en avant.</p>
 ---

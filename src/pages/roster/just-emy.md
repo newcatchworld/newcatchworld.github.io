@@ -1,18 +1,12 @@
 ---
 title: Just Emy
+genre: femme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-dd3075bc-806b-4a0b-8a22-c0f9af741321.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS1kZDMwNzViYy04MDZiLTRhMGItOGEyMi1jMGY5YWY3NDEzMjEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.u1xtOHeGPmO2Ao5gAPJ5O2Y9E1UGCCeaMvAMxmyS-GQ
 prise_de_finition: Heart Breaker / Over The Moon 'Sault
 carriere: 2024-...
 palmares: 'Women''s National Champion : 2 Fois'
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Surnommée "La gueularde", Just Emy ne passe jamais inaperçue. Ses éclats de voix résonnent aussi fort que ses coups sur le ring, et elle n’a pas peur de se faire entendre, que ce soit par ses adversaires ou le public.</p>
-        <p>- Participe au tournoi du National Women's Title 2024 mais échoue en demi-finale face à Yavanah.</p>
-        <p>- Fait équipe avec Lafraiseda pour former la Team Kiloutou.</p>
 - titre: Team Kiloutou et Rivalité avec Yavanah (2025)
   colonnes:
   - blocs:
@@ -37,4 +31,8 @@ sections:
       - 2024 | 2 | 4 | 1 | 3 | 0
       - 2025 | 3 | 0 | 3 | 2 | 0
       - '**TOTAL** | **5** | **4** | **4** | **5** | **0**'
+biographie: |-
+  <p>Surnommée "La gueularde", Just Emy ne passe jamais inaperçue. Ses éclats de voix résonnent aussi fort que ses coups sur le ring, et elle n’a pas peur de se faire entendre, que ce soit par ses adversaires ou le public.</p>
+  <p>- Participe au tournoi du National Women's Title 2024 mais échoue en demi-finale face à Yavanah.</p>
+  <p>- Fait équipe avec Lafraiseda pour former la Team Kiloutou.</p>
 ---

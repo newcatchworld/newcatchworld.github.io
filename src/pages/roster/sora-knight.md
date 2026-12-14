@@ -1,20 +1,13 @@
 ---
 title: Sora Knight
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmvenmz-adde0f27-c84d-4bb3-8d4a-eb61e27d411d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12ZW5tei1hZGRlMGYyNy1jODRkLTRiYjMtOGQ0YS1lYjYxZTI3ZDQxMWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.g9O8q-HEM5u2JYRMxFFdW3I8ZaI5ABvJ1vaQfCYzJ3Q
 prise_de_finition: Dragon Sleeper
 surnom: The Celestial Warrior
 carriere: 2024-...
 palmares: 'Ring World Champion : 1 Fois'
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Fier chevalier du Yavaland, Sora Knight est loyal et intrépide. Avec une épée imaginaire dans une main et une stratégie bien rodée dans l’autre, il combat pour l’honneur et la gloire de son royaume.</p>
-        <p>- A participé à plusieurs matchs par équipe avec Rider, montrant une grande alchimie.</p>
-        <p>- A rivalisé avec Les Devil’s Warriors dans des affrontements intenses.</p>
-        <p>- S’est démarqué par sa résilience et son esprit combatif dans des matchs physiques.</p>
 - titre: Ring World Champion et perte du titre (2025)
   colonnes:
   - blocs:
@@ -38,4 +31,9 @@ sections:
       - 2024 | 0 | 1 | 0 | 2 | 0
       - 2025 | 1 | 1 | 2
       - '**TOTAL** | **1** | **2** | **2** | **2** | **0**'
+biographie: |-
+  <p>Fier chevalier du Yavaland, Sora Knight est loyal et intrépide. Avec une épée imaginaire dans une main et une stratégie bien rodée dans l’autre, il combat pour l’honneur et la gloire de son royaume.</p>
+  <p>- A participé à plusieurs matchs par équipe avec Rider, montrant une grande alchimie.</p>
+  <p>- A rivalisé avec Les Devil’s Warriors dans des affrontements intenses.</p>
+  <p>- S’est démarqué par sa résilience et son esprit combatif dans des matchs physiques.</p>
 ---

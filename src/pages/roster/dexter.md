@@ -1,15 +1,11 @@
 ---
 title: Dexter
+genre: homme
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkg1k97-bc62fc52-1fb9-405a-9223-91949b7af5d4.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtnMWs5Ny1iYzYyZmM1Mi0xZmI5LTQwNWEtOTIyMy05MTk0OWI3YWY1ZDQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.VF1JckTfJKFFswLbBQZhRx-QtjK8TMiWIrzH_-49D4s
 prise_de_finition: Bull Hammer / Forearm Smash
 carriere: 2024-...
 palmares: '-'
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Passionné de multimédia et de technologies, Dexter est un vétéran du jeu vidéo depuis l'ère de l'Amstrad CPC 464. Fan inconditionnel de F1 et de séries TV, ce Breton n’hésite pas à mettre ses compétences tactiques au service de ses victoires sur le ring.</p>
 - titre: Débuts et The Digital Outlaws (2024)
   colonnes:
   - blocs:
@@ -26,4 +22,5 @@ sections:
       texte: |-
         <p>Dexter se fait remarquer dès ses premières apparitions en multipliant les confrontations de haut niveau contre Dan, R32 et Sora Knight. Il devient un compétiteur imprévisible, oscillant entre performances solides et défaites frustrantes.</p>
         <p>À l’automne 2025, il s’illustre dans les shows Uprising avant d’intégrer brièvement des rivalités secondaires. En novembre, il rejoint Yavanah dans plusieurs confrontations mixtes, servant souvent de catalyseur aux rivalités féminines majeures.</p>
+biographie: <p>Passionné de multimédia et de technologies, Dexter est un vétéran du jeu vidéo depuis l'ère de l'Amstrad CPC 464. Fan inconditionnel de F1 et de séries TV, ce Breton n’hésite pas à mettre ses compétences tactiques au service de ses victoires sur le ring.</p>
 ---

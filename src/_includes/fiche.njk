@@ -20,7 +20,6 @@
   <aside class="fiche-carte">
     <div class="fiche-photo">{% if photo %}<img src="{{ photo }}" alt="{{ title }}">{% endif %}</div>
     <div class="fiche-carte-bas">
-      <p class="fiche-nom">{{ title }}</p>
       <ul class="fiche-reseaux">
         {% if twitch %}<li><a href="{{ twitch }}" aria-label="Twitch"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[0][2] | safe }}</svg></a></li>{% endif %}
         {% if youtube %}<li><a href="{{ youtube }}" aria-label="YouTube"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{{ reseaux[1][2] | safe }}</svg></a></li>{% endif %}
@@ -37,6 +36,7 @@
   <div class="fiche-contenu">
     <ul class="fiche-onglets"><li class="actif">Bio</li></ul>
     <div class="fiche-presentation">{% if presentation %}{{ presentation | safe }}{% endif %}</div>
+    {% if biographie %}<div class="fiche-bio">{{ biographie | safe }}</div>{% endif %}
     <div class="fiche-infos">
       {% for i in infosFiche %}<p><strong>{{ i[0] | upper }}{% if i[0] %}:{% endif %}</strong> {{ i[1] }}</p>{% endfor %}
       {% if palmares %}<p><strong>PALMARÈS:</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}

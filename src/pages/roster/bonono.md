@@ -1,5 +1,7 @@
 ---
 title: Bonono
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvna2-9bdeec0e-a53b-4ee8-9bee-74aaf2a13b9b.png/v1/fill/w_856,h_933/catch_attack___bonono_by_thetitorup_dkfvna2-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdm5hMi05YmRlZWMwZS1hNTNiLTRlZTgtOWJlZS03NGFhZjJhMTNiOWIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.YjMbW884EhsjUn5DFwOYgPSCGBPBYwq3cz0mu7mWPiM
 ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
 ceinture_lien: /pages/championships/ring-tag-team-championships.html
@@ -8,15 +10,6 @@ prise_de_finition: Sweet Shin Music / Butterfly DDT
 carriere: 2024-...
 palmares: 'Ring Tag Team Champion : 4 Fois'
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Figure emblématique de l’humour et de l’audace, Bonono est un catcheur aussi divertissant qu’imprévisible. Sous-estimé par ses adversaires, il est capable de surprendre avec des prises habiles.</p>
-        <p>- A été un membre clé de Team R32 lors du Supreme Confrontation.</p>
-        <p>- S'est fait remarquer par sa ténacité dans les matchs par équipe.</p>
-        <p>- A commencé à développer une personnalité plus affirmée dans le ring, cherchant à prouver qu'il est plus qu’un « soutien ».</p>
 - titre: Débuts en solo (2024-2025)
   colonnes:
   - blocs:
@@ -35,4 +28,10 @@ sections:
         <p>Le 17 novembre 2025 à AfterShock, Bonono est défié directement par Pector El Polo sur le ring et accepte un match improvisé qui se solde par une défaite surprise.<br/>
         Le 24 novembre, John Rimbaud bat Bonono dans un combat marqué par une embuscade préalable de Bonono durant l’entrée de Rimbaud.<br/>
         Malgré ces revers individuels, Bonono reste champion par équipe et contribue à la victoire des Anarchists face à La Résistance le 11 décembre 2025, confirmant la suprématie du duo dans la division tag team.</p>
+ordre_champion: 60
+biographie: |-
+  <p>Figure emblématique de l’humour et de l’audace, Bonono est un catcheur aussi divertissant qu’imprévisible. Sous-estimé par ses adversaires, il est capable de surprendre avec des prises habiles.</p>
+  <p>- A été un membre clé de Team R32 lors du Supreme Confrontation.</p>
+  <p>- S'est fait remarquer par sa ténacité dans les matchs par équipe.</p>
+  <p>- A commencé à développer une personnalité plus affirmée dans le ring, cherchant à prouver qu'il est plus qu’un « soutien ».</p>
 ---

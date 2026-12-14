@@ -1,5 +1,7 @@
 ---
 title: Azazyel
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkfvn78-b609b471-15b5-473b-883c-767a2d647c2a.png/v1/fill/w_856,h_933/catch_attack___azazyel_by_thetitorup_dkfvn78-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiJcL2ZcLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOFwvZGtmdm43OC1iNjA5YjQ3MS0xNWI1LTQ3M2ItODgzYy03NjdhMmQ2NDdjMmEucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.1sa6mDfoBmU3BdeDLePKHxPFM0xaGI4xPbn1KTTUjHc
 ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
 ceinture_lien: /pages/championships/ring-tag-team-championships.html
@@ -9,14 +11,6 @@ carriere: 2024-...
 palmares: 'Ring Tag Team Champion : 4 Fois'
 twitch: https://www.twitch.tv/azazyel_17
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Mystérieux et imprévisible, Azazyel est un solitaire qui frappe fort et sans prévenir. Sa fascination pour les ténèbres le rend aussi captivant qu'effrayant, ce qui lui a valu de multiples rivalités marquantes.</p>
-        <p>- Réputé pour sa participation à des matchs brutaux et stratégiques.</p>
-        <p>- Affronte John Rimbaud et Maetys dans un Triple Threat Match à Revolution.</p>
 - titre: Débuts en solo (2024-2025)
   colonnes:
   - blocs:
@@ -34,4 +28,9 @@ sections:
         <p>Après CatchFest, les Anarchists remportent les Ring Tag Team Championships et entament un long règne ponctué de confrontations violentes contre La Résistance.</p>
         <p>Le 6 novembre 2025, après une victoire de La Résistance contre Dexter et Kermitt, Azazyel et Bonono attaquent John Rimbaud et Pector El Polo avec leurs propres ceintures, effectuant un heel turn officiel et plongeant la rivalité dans une guerre ouverte.<br/>
         Le 11 décembre 2025, les Anarchists battent à nouveau La Résistance lors d’Uprising, consolidant leur statut d’équipe dominante de la fédération.</p>
+ordre_champion: 50
+biographie: |-
+  <p>Mystérieux et imprévisible, Azazyel est un solitaire qui frappe fort et sans prévenir. Sa fascination pour les ténèbres le rend aussi captivant qu'effrayant, ce qui lui a valu de multiples rivalités marquantes.</p>
+  <p>- Réputé pour sa participation à des matchs brutaux et stratégiques.</p>
+  <p>- Affronte John Rimbaud et Maetys dans un Triple Threat Match à Revolution.</p>
 ---

@@ -1,0 +1,88 @@
+---
+layout: base.njk
+---
+{# Page roster unique : champions en haut, filtres, puis tout le roster par ordre alphabétique #}
+{% set stars = collections.contenu | superstars %}
+{% set lettres = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" | list %}
+{% set presentes = [] %}
+{% for s in stars %}{% set presentes = (presentes.push(s.data.title | initiale), presentes) %}{% endfor %}
+<div class="view roster-page">
+  <div class="container">
+    <h1 class="roster-titre">{{ title }}</h1>
+
+    {% set champs = stars | champions %}
+    {% if champs.length %}
+    <h2 class="roster-section">Champions</h2>
+    <ul class="roster-grille">
+      {% for s in champs %}
+      <li class="roster-carte champion">
+        <a href="{{ s.url }}">
+          {% if s.data.photo %}<img class="roster-photo" src="{{ s.data.photo }}" alt="{{ s.data.title }}" loading="lazy">{% endif %}
+          {% if not s.data.photo %}<span class="roster-legende"><strong>{{ s.data.title }}</strong></span>{% endif %}
+        </a>
+        <p class="roster-titre-ceinture">{{ (collections.contenu | titrePage(s.data.ceinture_lien)) or s.data.ceinture_nom }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
+    <h2 class="roster-section">Roster complet</h2>
+    <div class="roster-filtres">
+      <ul class="roster-onglets" role="tablist">
+        <li><button type="button" class="actif" data-filtre="tous">Tous</button></li>
+        <li><button type="button" data-filtre="homme">Hommes</button></li>
+        <li><button type="button" data-filtre="femme">Femmes</button></li>
+        <li><button type="button" data-filtre="uprising">Uprising</button></li>
+        <li><button type="button" data-filtre="aftershock">AfterShock</button></li>
+      </ul>
+      <label class="roster-recherche"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg><input type="search" id="roster-cherche" placeholder="Rechercher..." aria-label="Rechercher une superstar"></label>
+    </div>
+    <ul class="roster-lettres">
+      {% for l in lettres %}<li><button type="button" data-lettre="{{ l }}"{% if l not in presentes %} disabled{% endif %}>{{ l }}</button></li>{% endfor %}
+    </ul>
+
+    <ul class="roster-grille" id="roster-liste">
+      {% for s in stars %}
+      <li class="roster-carte" data-genre="{{ s.data.genre }}" data-show="{{ s.data.show }}" data-lettre="{{ s.data.title | initiale }}" data-nom="{{ s.data.title | lower }}">
+        <a href="{{ s.url }}">
+          {% if s.data.photo %}<img class="roster-photo" src="{{ s.data.photo }}" alt="{{ s.data.title }}" loading="lazy">{% endif %}
+          {% if not s.data.photo %}<span class="roster-legende"><strong>{{ s.data.title }}</strong></span>{% endif %}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p id="roster-vide" hidden>Aucune superstar ne correspond.</p>
+
+    {{ content | safe }}
+  </div>
+</div>
+<script>
+  (function () {
+    var filtre = 'tous', lettre = null, cherche = '';
+    var cartes = document.querySelectorAll('#roster-liste .roster-carte');
+    function maj() {
+      var n = 0;
+      cartes.forEach(function (c) {
+        var ok = (filtre === 'tous' || c.dataset.genre === filtre || c.dataset.show === filtre)
+          && (!lettre || c.dataset.lettre === lettre)
+          && (!cherche || c.dataset.nom.indexOf(cherche) !== -1);
+        c.hidden = !ok; if (ok) n++;
+      });
+      document.getElementById('roster-vide').hidden = n > 0;
+    }
+    document.querySelectorAll('.roster-onglets button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.roster-onglets button').forEach(function (x) { x.classList.remove('actif'); });
+        b.classList.add('actif'); filtre = b.dataset.filtre; maj();
+      });
+    });
+    document.querySelectorAll('.roster-lettres button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var deja = b.classList.contains('actif');
+        document.querySelectorAll('.roster-lettres button').forEach(function (x) { x.classList.remove('actif'); });
+        lettre = deja ? null : b.dataset.lettre; if (!deja) b.classList.add('actif'); maj();
+      });
+    });
+    document.getElementById('roster-cherche').addEventListener('input', function () { cherche = this.value.trim().toLowerCase(); maj(); });
+  })();
+</script>

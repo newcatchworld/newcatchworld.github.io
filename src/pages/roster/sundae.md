@@ -1,5 +1,7 @@
 ---
 title: Sundae
+genre: homme
+show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-47e6fdc8-dada-4496-bf9e-1a5618ace4ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS00N2U2ZmRjOC1kYWRhLTQ0OTYtYmY5ZS0xYTU2MThhY2U0YWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.XVGNun7tR7XLvZvrNa_zu3TVgtyH7DPVDKyvRzPfaxo
 prise_de_finition: Spear / RKO
 surnom: The Saint of the Underwear
@@ -8,14 +10,6 @@ palmares: |-
   Diamond Champion : 1 Fois
   Ring Tag Team Champion : 1 Fois
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Il tire sa force et sa puissance de son saint slip, comme inscrit fièrement dessus. Sundae est imprévisible et hilarant, mais surtout redoutable dans ses techniques. Ses adversaires ne savent jamais à quoi s’attendre avec lui.</p>
-        <p>- Impressionne dans des matchs hardcore et extrêmes.</p>
-        <p>- Figure notable de la Team Rimbaud à Supreme Confrontation.</p>
 - titre: Diverses matchs et Alliance avec les Petits Gigolos (2025-2026)
   colonnes:
   - blocs:
@@ -39,4 +33,8 @@ sections:
       - 2024 | 3 | 1 | 5 | 4 | 1
       - 2025 | 5 |  |  | 1
       - '**TOTAL** | **8** | **1** | **5** | **5** | **1**'
+biographie: |-
+  <p>Il tire sa force et sa puissance de son saint slip, comme inscrit fièrement dessus. Sundae est imprévisible et hilarant, mais surtout redoutable dans ses techniques. Ses adversaires ne savent jamais à quoi s’attendre avec lui.</p>
+  <p>- Impressionne dans des matchs hardcore et extrêmes.</p>
+  <p>- Figure notable de la Team Rimbaud à Supreme Confrontation.</p>
 ---

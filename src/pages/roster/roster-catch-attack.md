@@ -194,4 +194,5 @@ sections:
       - largeur: 300
         lien: /pages/roster/yavanah.html
         adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b241e98a-8e74-4d4a-a48c-395eab58eec5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMjQxZTk4YS04ZTc0LTRkNGEtYTQ4Yy0zOTVlYWI1OGVlYzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._q_XwzZIjO2kYemsJ3DvwKZlaYVNqppDeFvdOZSXuHs
+brouillon: true
 ---

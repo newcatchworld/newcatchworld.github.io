@@ -1,5 +1,6 @@
 ---
 title: Salvador Ortiz
+genre: homme
 prise_de_finition: Codebreaker
 carriere: 2026-...
 ville_origine: San Salvador, Salvador

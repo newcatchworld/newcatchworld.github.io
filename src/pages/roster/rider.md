@@ -1,5 +1,7 @@
 ---
 title: Rider
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-c963c980-f119-41e8-9e20-d52c394582b4.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS1jOTYzYzk4MC1mMTE5LTQxZTgtOWUyMC1kNTJjMzk0NTgyYjQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.JMPhJJt1mG6j-DVSsv5xyuzi_85rg-xMJZDQe8mkY2c
 prise_de_finition: O'Connor Roll German Suplex / Suplex City
 carriere: 2024-...
@@ -12,15 +14,6 @@ infos:
 - titre: Pays Natal
   valeur: Suisse
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Avec son style suisse unique et sa tenue alpine, Rider est aussi coriace que charmant. Ses matchs sont un mélange d'élégance et de brutalité.</p>
-        <p>- A remporté plusieurs victoires avec Sora Knight contre des équipes redoutables.</p>
-        <p>- A été impliqué dans des matchs marquants contre Les Anarchistes et Les Disciples des Ténèbres.</p>
-        <p>- A vu son personnage évoluer, devenant plus agressif et déterminé.</p>
 - titre: Ring World Champion, Perte du titre et Alliance avec les Loubards (2025)
   colonnes:
   - blocs:
@@ -49,4 +42,9 @@ sections:
       - 2024 | 0 | 1 | 1 | 1 | 0
       - 2025 |  | 2 | 3 | 1
       - '**TOTAL** | **0** | **3** | **4** | **2** | **0**'
+biographie: |-
+  <p>Avec son style suisse unique et sa tenue alpine, Rider est aussi coriace que charmant. Ses matchs sont un mélange d'élégance et de brutalité.</p>
+  <p>- A remporté plusieurs victoires avec Sora Knight contre des équipes redoutables.</p>
+  <p>- A été impliqué dans des matchs marquants contre Les Anarchistes et Les Disciples des Ténèbres.</p>
+  <p>- A vu son personnage évoluer, devenant plus agressif et déterminé.</p>
 ---

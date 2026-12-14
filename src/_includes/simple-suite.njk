@@ -1,12 +1,4 @@
 {% import "blocs.njk" as blocsMacro with context %}
-{% if biographie %}
-<div class="row-container container">
-  <div class="row-content">
-    <h2 class="row-title">Biographie</h2>
-    <div class="col-text">{{ biographie | safe }}</div>
-  </div>
-</div>
-{% endif %}
 {% for h in historique %}
 <div class="row-container container">
   <div class="row-content">

@@ -1,5 +1,6 @@
 ---
 title: Granpita
+genre: homme
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-1aac59ce-9615-4a9b-88be-8e74d59f1371.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0xYWFjNTljZS05NjE1LTRhOWItODhiZS04ZTc0ZDU5ZjEzNzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.6GvLaSIOw4sDLCsAY50EoHAhoe0g9G-1OSJFnUanrOs
 prise_de_finition: Tombstone Piledriver
 surnom: The Unbreakable Titan / Le Batman
@@ -10,14 +11,6 @@ palmares: |-
   NCW Tag Team Champion : 1 Fois
 twitch: https://www.twitch.tv/granpita
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Catcheur expérimenté avec un style direct et brutal, Granpita est respecté pour sa résilience. Il a souvent défié les plus grands et se remet toujours debout après des défaites. Détestant le rose et les chats, il incarne une philosophie simple mais percutante, se concentrant uniquement sur ses performances. Mais adore qu'on le surnome Granpitou.</p>
-        <p>- Perd contre Dan pour le Ring World Title à Supreme Confrontation.</p>
-        <p>- Reconnu pour son style unique et ses commentaires acerbes envers les autres Superstars.</p>
 - titre: Débuts et Rivalité avec Antho et Twitch Champion (2024-2025)
   colonnes:
   - blocs:
@@ -35,4 +28,8 @@ sections:
         <p>Ancien Twitch Champion, Granpita reste une figure centrale après Catchfest 2025. Il connaît une période instable à l’automne, alternant victoires de prestige et défaites douloureuses. Le 11 octobre à Glory Storm, il s’impose contre Sora Knight, confirmant son statut de main eventer crédible.</p>
         <p>Fin novembre, sa carrière bascule lorsqu’il entre dans une rivalité violente avec Dan et Antho. Le 24 novembre à AfterShock, lui et R32 subissent une attaque sauvage de Dan &amp; Antho durant leur entrée, amorçant une feud majeure. Malgré cette hostilité constante, Granpita remporte une victoire décisive contre Rider le 11 décembre à Uprising, dans un match capital, avant de sauver ce dernier d’une attaque d’Antho, officialisant leur alliance et la création d’un trio avec R32.</p>
         <p>Cette alliance devient l’un des groupes les plus populaires de la fin d’année 2025.</p>
+biographie: |-
+  <p>Catcheur expérimenté avec un style direct et brutal, Granpita est respecté pour sa résilience. Il a souvent défié les plus grands et se remet toujours debout après des défaites. Détestant le rose et les chats, il incarne une philosophie simple mais percutante, se concentrant uniquement sur ses performances. Mais adore qu'on le surnome Granpitou.</p>
+  <p>- Perd contre Dan pour le Ring World Title à Supreme Confrontation.</p>
+  <p>- Reconnu pour son style unique et ses commentaires acerbes envers les autres Superstars.</p>
 ---

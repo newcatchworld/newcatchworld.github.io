@@ -116,6 +116,23 @@ export default function (eleventyConfig) {
     const s = String(l || ""), i = s.lastIndexOf(" - ");
     return i > 0 ? { nom: s.slice(0, i), ville: s.slice(i + 3) } : { nom: s, ville: "" };
   });
+  // Superstars du roster (fiches de /pages/roster/, hors alumni), triées par nom
+  eleventyConfig.addFilter("superstars", (collection) =>
+    collection
+      .filter((p) => p.url.startsWith("/pages/roster/") && !p.url.startsWith("/pages/roster/alumni/") && p.data.genre && !p.data.masquer_dans_liste)
+      .sort((a, b) => a.data.title.trim().localeCompare(b.data.title.trim(), "fr", { sensitivity: "base" }))
+  );
+  eleventyConfig.addFilter("champions", (liste) =>
+    liste.filter((p) => p.data.ceinture_lien).sort((a, b) => (a.data.ordre_champion ?? 999) - (b.data.ordre_champion ?? 999))
+  );
+  eleventyConfig.addFilter("titrePage", (collection, url) => {
+    const p = collection.find((x) => x.url === url);
+    return p ? p.data.title : "";
+  });
+  eleventyConfig.addFilter("initiale", (t) => {
+    const c = String(t || "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").charAt(0).toUpperCase();
+    return /[A-Z]/.test(c) ? c : "#";
+  });
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
 
   eleventyConfig.addFilter("texteBrut", (html) =>

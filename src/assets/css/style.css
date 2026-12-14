@@ -232,7 +232,7 @@ address { color: #ddd; margin-top: 1rem; }
 .fiche-carte { flex: 0 0 300px; border: 1px solid #333; background: #000; }
 .fiche-photo { aspect-ratio: 1 / 1; background: radial-gradient(circle at 50% 35%, #3b2a12 0%, #120d05 55%, #000 100%); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
 .fiche-photo img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
-.fiche-carte-bas { padding: 26px 20px 28px; text-align: center; }
+.fiche-carte-bas { padding: 18px 20px; text-align: center; }
 .fiche-nom { font-size: 1.9rem; font-weight: 800; line-height: 1.1; margin: 0 0 14px; color: #fff; }
 .fiche-reseaux { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 12px; }
 .fiche-reseaux a { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid #777; border-radius: 50%; color: #fff; }
@@ -257,3 +257,48 @@ address { color: #ddd; margin-top: 1rem; }
 }
 .fiche-nom, .fiche-onglets li, .fiche-presentation, .fiche-infos, .fiche-nom-grand { font-family: var(--police-titres); }
 .fiche-infos strong { font-weight: 700; color: #ddd; }
+.fiche-carte-bas:not(:has(li, img)) { display: none; }
+.fiche-bio { text-align: center; color: #ddd; font-size: 1.1rem; line-height: 1.6; max-width: 900px; margin: 0 auto; }
+.fiche-bio p { margin: 0 0 .7rem; }
+.fiche-presentation + .fiche-bio { margin-top: 1rem; }
+
+/* Page Roster */
+.roster-page { background: #000; padding-bottom: 40px; }
+.roster-titre { font-family: var(--police-titres); font-size: clamp(2.2rem, 4.5vw, 3.6rem); font-weight: 800; text-transform: uppercase; color: #fff; margin: 20px 0 30px; line-height: 1; }
+.roster-section { font-family: var(--police-titres); color: #c9a227; font-size: 1.6rem; font-weight: 800; text-transform: uppercase; margin: 10px 0 22px; }
+.roster-grille { list-style: none; padding: 0; margin: 0 0 50px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+.roster-carte[hidden] { display: none; }
+.roster-carte a { position: relative; display: block; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 6px; border: 1px solid #3a3020;
+  background: radial-gradient(circle at 50% 30%, #4a3a1c 0%, #1a1308 55%, #000 100%); color: #fff; text-decoration: none; }
+.roster-carte a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,.9) 100%); pointer-events: none; }
+.roster-carte a:hover { border-color: #c9a227; }
+.roster-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: bottom; transition: transform .25s; }
+.roster-carte a:hover .roster-photo { transform: scale(1.04); }
+.roster-ceinture { position: absolute; left: 6%; right: 6%; top: 10%; width: 88%; height: auto; opacity: .55; filter: saturate(1.1); }
+.roster-legende { position: absolute; left: 14px; right: 14px; bottom: 12px; z-index: 1; display: flex; flex-direction: column; }
+.roster-legende strong { font-family: var(--police-titres); font-size: 1.35rem; font-weight: 800; line-height: 1.1; }
+.roster-legende small { font-family: var(--police-titres); font-size: .78rem; font-weight: 600; text-transform: uppercase; color: #ddd; letter-spacing: .02em; margin-top: 3px; }
+.roster-filtres { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid #333; margin-bottom: 22px; flex-wrap: wrap; }
+.roster-onglets { list-style: none; padding: 0; margin: 0; display: flex; gap: 26px; flex-wrap: wrap; }
+.roster-onglets button { background: none; border: 0; padding: 0 0 12px; font-family: var(--police-titres); font-size: 1.3rem; font-weight: 700; color: #888; position: relative; cursor: pointer; }
+.roster-onglets button:hover, .roster-onglets button.actif { color: #fff; }
+.roster-onglets button.actif::after { content: ""; position: absolute; left: 0; width: 30px; bottom: -1px; height: 3px; background: #c9a227; border-radius: 2px; }
+.roster-recherche { display: flex; align-items: center; gap: 8px; border: 1px solid #555; border-radius: 999px; padding: 8px 16px; color: #fff; margin-bottom: 10px; }
+.roster-recherche input { background: none; border: 0; color: #fff; outline: none; width: 160px; font-weight: 600; }
+.roster-lettres { list-style: none; padding: 0; margin: 0 0 30px; display: flex; flex-wrap: wrap; gap: 9px; }
+.roster-lettres button { width: 38px; height: 38px; border-radius: 50%; border: 1px solid #444; background: none; color: #ddd; font-family: var(--police-titres); font-weight: 700; font-size: .85rem; cursor: pointer; }
+.roster-lettres button:hover:not(:disabled), .roster-lettres button.actif { border-color: #c9a227; color: #fff; background: #1a1508; }
+.roster-lettres button:disabled { color: #333; border-color: #1c1c1c; cursor: default; }
+.roster-carte a::after { display: none; }
+.roster-photo { object-fit: cover; object-position: top; }
+.roster-titre-ceinture { font-family: var(--police-titres); color: #c9a227; font-size: .85rem; font-weight: 700; text-transform: uppercase; text-align: center; margin: 8px 0 0; letter-spacing: .03em; }
+.roster-carte a { aspect-ratio: 1251 / 1363; }
+.roster-photo { object-fit: contain; object-position: center; }
+.fiche-photo { aspect-ratio: 1251 / 1363; }
+.fiche-photo img { object-position: center; }
+@media (max-width: 600px) {
+  .roster-grille { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .roster-titre-ceinture { font-size: .7rem; }
+  .roster-onglets { gap: 16px; }
+  .roster-onglets button { font-size: 1.05rem; }
+}

@@ -1,5 +1,7 @@
 ---
 title: Dan
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-8bab4511-7a70-443e-9ecf-bb7fa66b6c62.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_september_2026_part_02_by_thetitorup_dmv8jo3-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy04YmFiNDUxMS03YTcwLTQ0M2UtOWVjZi1iYjdmYTY2YjZjNjIucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.HWyKMPHpLkjJKaWwvLfKh4oIDI8qBV-XXDMlLa_op68
 ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-9f0e20c4-0bb4-4136-ae50-d24da0b390c1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC05ZjBlMjBjNC0wYmI0LTQxMzYtYWU1MC1kMjRkYTBiMzkwYzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KuSrkxnfmqVNQG0_f1xzcMOSMyK6eCTVce56Verb4N0
 ceinture_lien: /pages/championships/national-championship.html
@@ -13,11 +15,6 @@ infos:
 - titre: Pays Natal
   valeur: Belgique
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Actuel champion Ring World et National, Dan est un athlète complet. Leader des Devil’s Warriors, il combine puissance brute et stratégie pour dominer ses adversaires. Sa double ceinture témoigne de sa suprématie.</p>
 - titre: Débuts en solo (2024)
   colonnes:
   - blocs:
@@ -56,4 +53,6 @@ sections:
       texte: |-
         <p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>
         <p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d'après-match, interrompue par Dan avant même qu'elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu'ils auront plus souvent l'occasion de s'affronter sur le ring.</p>
+ordre_champion: 30
+biographie: <p>Actuel champion Ring World et National, Dan est un athlète complet. Leader des Devil’s Warriors, il combine puissance brute et stratégie pour dominer ses adversaires. Sa double ceinture témoigne de sa suprématie.</p>
 ---

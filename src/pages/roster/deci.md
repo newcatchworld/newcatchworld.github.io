@@ -1,5 +1,7 @@
 ---
 title: Deci
+genre: femme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-02b0f46b-2830-4a12-b75b-c0a55c262002.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy0wMmIwZjQ2Yi0yODMwLTRhMTItYjc1Yi1jMGE1NWMyNjIwMDIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.PoGNrrZ4qcLxW19LE-GDVVN1-aZsQiW3UF0NgPpguFg
 prise_de_finition: Sharpshooter
 surnom: The Undisputed Empress
@@ -8,11 +10,6 @@ palmares: |-
   Ring Women's Champion : 2 Fois
   Women's National Champion : 1 Fois
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Fan numéro 1 de Mylène Farmer, Deci puise son inspiration dans la musique de son idole pour affronter tous ses défis sur le ring. Avec une passion inébranlable pour l'art et la performance, elle est prête à briller, accompagnée désormais par Mylène elle-même.</p>
 - titre: The Assassins et Rivalité avec The Dream Team (2025)
   colonnes:
   - blocs:
@@ -34,4 +31,5 @@ sections:
         <p>- Remporte un Gauntlet Match pour devenir challengeuse au Ring Women's Title à Revolution.</p>
         <p>- Perd contre Hiaraa lors du PPV Revolution pour le Ring Women's Title.</p>
         <p>- Victoire historique sur Hiaraa pour devenir Ring Women's Champion le 26 décembre à Catch Attack.</p>
+biographie: <p>Fan numéro 1 de Mylène Farmer, Deci puise son inspiration dans la musique de son idole pour affronter tous ses défis sur le ring. Avec une passion inébranlable pour l'art et la performance, elle est prête à briller, accompagnée désormais par Mylène elle-même.</p>
 ---

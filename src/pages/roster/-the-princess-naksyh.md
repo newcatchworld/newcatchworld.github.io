@@ -1,5 +1,7 @@
 ---
 title: Naksyh
+genre: femme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-22b6f04b-a43d-40af-aab2-670944fa66b8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0yMmI2ZjA0Yi1hNDNkLTQwYWYtYWFiMi02NzA5NDRmYTY2YjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.5i0pabK6PQiOst2KWSiNdXBvyiAZptdsdlSL4sEdhEc
 prise_de_finition: Shining Wizard
 carriere: 2024-...
@@ -9,14 +11,6 @@ infos:
 - titre: Pays Natal
   valeur: Belgique
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Technicienne redoutable et membre des Devil’s Warriors, Naksyh impressionne par sa précision et sa maîtrise technique. Elle forme un duo redoutable avec Dan. S’autoproclame "Princess" et adore le rose. Originaire de Belgique, elle est inséparable de son lapin Haru, qu’elle considère comme son petit prince.</p>
-        <p>- Gagne en popularité grâce à son style distinct et son lapin Haru.</p>
-        <p>- Fait équipe avec Dan dans Mixed Match Challenge, établissant une dynamique intrigante.</p>
 - titre: Ring Women's Champion, Rivalité avec Hiaraa et Perte du titre (2025)
   colonnes:
   - blocs:
@@ -39,4 +33,8 @@ sections:
       - 2024 | 0 | 3 | 1 | 0 | 0
       - 2025 | 1 | 6 | 1 | 3 | 0
       - '**TOTAL** | **1** | **9** | **2** | **3** | **0**'
+biographie: |-
+  <p>Technicienne redoutable et membre des Devil’s Warriors, Naksyh impressionne par sa précision et sa maîtrise technique. Elle forme un duo redoutable avec Dan. S’autoproclame "Princess" et adore le rose. Originaire de Belgique, elle est inséparable de son lapin Haru, qu’elle considère comme son petit prince.</p>
+  <p>- Gagne en popularité grâce à son style distinct et son lapin Haru.</p>
+  <p>- Fait équipe avec Dan dans Mixed Match Challenge, établissant une dynamique intrigante.</p>
 ---

@@ -1,5 +1,6 @@
 ---
 title: Keylo
+genre: homme
 prise_de_finition: Claymore
 carriere: 2026-...
 ville_origine: Bâton-Rouge, Louisiane

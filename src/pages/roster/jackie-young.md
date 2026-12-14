@@ -1,5 +1,6 @@
 ---
 title: Jackie Young
+genre: femme
 prise_de_finition: Sit-Out Piledriver / Rotating Piledriver
 carriere: 2026-...
 ville_origine: New-York

@@ -303,6 +303,21 @@ content:
         label: Nom
         type: string
         required: true
+      - name: genre
+        label: Catégorie (pour le filtre de la page Roster)
+        type: select
+        default: homme
+        options:
+          values:
+            - { value: homme, label: Homme }
+            - { value: femme, label: Femme }
+      - name: show
+        label: Show (pour le filtre de la page Roster)
+        type: select
+        options:
+          values:
+            - { value: uprising, label: Uprising }
+            - { value: aftershock, label: AfterShock }
       - name: photo
         label: Photo (envoyée depuis votre ordinateur)
         type: image
@@ -365,14 +380,17 @@ content:
         label: Lien TikTok (facultatif)
         type: string
       - name: ceinture_image
-        label: Ceinture détenue — adresse de l'image (facultatif, affichée sous la photo)
+        label: Ceinture détenue — adresse de l'image (affichée sous la photo)
         type: string
       - name: ceinture_lien
-        label: Ceinture — lien au clic (ex. /pages/championships/diamond-championship.html)
+        label: "Champion actuel : lien de la page du titre (ex. /pages/championships/diamond-championship.html). Remplir = apparaît dans les Champions de la page Roster ; vider = n'y est plus."
         type: string
       - name: ceinture_nom
         label: Ceinture — nom du titre
         type: string
+      - name: ordre_champion
+        label: Position dans la liste des Champions (10, 20, 30…)
+        type: number
       - name: biographie
         label: Biographie
         type: rich-text

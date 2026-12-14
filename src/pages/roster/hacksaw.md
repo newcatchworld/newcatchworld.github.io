@@ -1,5 +1,6 @@
 ---
 title: Hacksaw
+genre: homme
 prise_de_finition: Prettiest Moonsault Ever / Corkscrew Aphrodite Bomb
 ville_origine: The Bottomless Pit
 carriere: 2026-...

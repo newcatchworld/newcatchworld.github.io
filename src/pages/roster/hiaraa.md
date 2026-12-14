@@ -1,5 +1,7 @@
 ---
 title: Hiaraa
+genre: femme
+show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-af4ac9ad-7771-4d30-b17e-33cb1b2a0336.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1hZjRhYzlhZC03NzcxLTRkMzAtYjE3ZS0zM2NiMWIyYTAzMzYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OI50o9gkIY-WHFi64xQBQiV2b-jAWGxLxAxXgPRSZno
 prise_de_finition: Over The Moon 'Sault / Koji Clutch
 surnom: The Skyblade
@@ -10,15 +12,6 @@ palmares: |-
   Ring Women's Champion : 4 Fois
 twitch: https://www.twitch.tv/hiaraa_
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Une superstar aérienne et déterminée, Hiaraa passe son temps libre à jouer à Call of Duty, mais elle adore également Tomb Raider et House Flipper. Entre deux acrobaties, elle rénove des maisons virtuelles avec autant de passion que lorsqu’elle domine le ring. Ancienne Ring Women’s Champion, elle est déterminée à reconquérir le titre.</p>
-        <p>- Devient Ring Women's Champion à Supreme Confrontation 2024.</p>
-        <p>- Défend son titre avec succès à plusieurs reprises, jusqu’à le perdre contre Deci le 26 décembre 2024.</p>
-        <p>- Remarquée pour son style aérien et ses victoires marquantes dans des matchs à stipulation.</p>
 - titre: Débuts et Ring Women's Champion (2024-2025)
   colonnes:
   - blocs:
@@ -38,4 +31,9 @@ sections:
         <p>Lors de AfterShock du 10 Août, Hiaraa et Aphrodite se sont mal débrouillés et ont failli se saboter mutuellement en tant que partenaires d'équipe face à Emilie et Madison Payne. En tentant de s'utiliser l'un l'autre comme marchepied vers la gloire, cela a mené à des engueulades entre les deux, qui ont eu du mal contre une équipe unie. Lors de AfterShock du 17 Août, les états d'âme s'enflamment après la surenchère entre les rivales lors de leur match en équipe. Un blind tag de Aphrodite, c'en était trop pour Hiaraa, qui a répliqué avec un coup de poing bien placé avant de quitter le match. Paradoxalement, Aphrodite s'est retrouvée au centre de l'attention comme elle le souhaitait, mais s'est mise en situation épineuse, et a dû affronter Calamity et Cynthia Garcia seule, et a gagnée. Lors de AfterShock du 24 Août, Aphrodite a fait une apparition effrayante après le match de Hiaraa face à Phaedra, utilisant l'obscurité pour lancer une attaque hostile. Cette monstrueuse offensive est un avertissement : face à Aphrodite aucun endroit n'est sûr, et Hiaraa ne verra eput-être pas sa prochaine attaque venir. Lors de AfterShock du 31 Août, Hiaraa est apparue au bord du ring avant le match de Aphrodite face à Madison Payne avec de sombrs projets : pénétrer sur le ring et attaquer Aphrodite pour que le match se termine sur une disqualification. La tension entre les deux échappe à tout contrôle, ces deux-là faisant tout pour se blesser mutuellement.</p>
         <p>Lors de AfterShock du 7 Septembre, Aphrodite a fait une apparition effrayante après le match de Hiaraa face à Lafraiseda, utilisant l'obscurité pour lancer une attaque hostile. Cette monstrueuse offensive est un avertissement : face à Aphrodite aucun endroit n'est sûr, et Hiaraa ne verra eput-être pas sa prochaine attaque venir. Lors de AfterShock du 21 Septembre, Aphrodite a appelé Hiaraa à venir sur le ring et a proposé à la championne un affrontement dans un Inferno Match. Hiaraa n'a eu aucune honte à rejeter immédiatement cette demande, au grand regret des fans et de Aphrodite. Après cet événement, les fans espère assister à sa chute et à la fin rapide de son règne. La semaine suivante le 28 Septembre, Aphrodite s'est fait piéger par l'attaque sournoise de Hiaraa après leur un contre un face à Phaedra. La championne envoie un message fort à sa rivale en lui assénant un coup par-derrière, qui plus est, avec sa propre ceinture.</p>
         <p>La semaine suivante, lors du 5 Octobre, Aphrodite a pleinement profité de l'absence de disqualifications en montant sur le ring et en attaquant Hiaraa dans son match face à Madison Payne. Malgré une action légale mais peu glorieuse, Hiaraa cherchera probablement une occasion de prendre sa revanche pour cette attaque qui à mené à sa défaite.</p>
+biographie: |-
+  <p>Une superstar aérienne et déterminée, Hiaraa passe son temps libre à jouer à Call of Duty, mais elle adore également Tomb Raider et House Flipper. Entre deux acrobaties, elle rénove des maisons virtuelles avec autant de passion que lorsqu’elle domine le ring. Ancienne Ring Women’s Champion, elle est déterminée à reconquérir le titre.</p>
+  <p>- Devient Ring Women's Champion à Supreme Confrontation 2024.</p>
+  <p>- Défend son titre avec succès à plusieurs reprises, jusqu’à le perdre contre Deci le 26 décembre 2024.</p>
+  <p>- Remarquée pour son style aérien et ses victoires marquantes dans des matchs à stipulation.</p>
 ---

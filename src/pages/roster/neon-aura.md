@@ -1,5 +1,6 @@
 ---
 title: Neon Aura
+genre: femme
 prise_de_finition: '-'
 ville_origine: Providence, Rhode Island
 carriere: 2026-...

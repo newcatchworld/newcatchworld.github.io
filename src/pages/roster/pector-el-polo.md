@@ -1,5 +1,7 @@
 ---
 title: Pector
+genre: homme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-809ad473-ab1b-4776-96af-d7f649fadbed.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi04MDlhZDQ3My1hYjFiLTQ3NzYtOTZhZi1kN2Y2NDlmYWRiZWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ZlICM96BVuJl2iVEdtU-2XXfUQp2vxRP0c9IoC8Z6YU
 prise_de_finition: Scoop Powerslam / Deadlift Powerslam
 ville_origine: Montréal, Canada
@@ -11,14 +13,6 @@ infos:
 - titre: Autres Noms
   valeur: Pector El Polo
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Capitaine de bord du grand navire du Yavaland, Pector ne navigue jamais sans sa cargaison de bières à distribuer à tout va. Avec sa personnalité charismatique, il dirige son équipage avec panache et détermination.</p>
-        <p>- Capitaine de l’équipe perdante dans le 4v4 Elimination Match à Supreme Confrontation.</p>
-        <p>- Participe à des matchs chaotiques, souvent en rivalité avec les grandes stars.</p>
 - titre: Débuts, La Résistance et Ring Tag Team Champion (2024-2025)
   colonnes:
   - blocs:
@@ -44,4 +38,8 @@ sections:
       - 2024 | 1 | 1 | 2 | 2 | 0
       - 2025 | 2 | 3 | 4 | 1
       - '**TOTAL** | **3** | **4** | **6** | **3** | **0**'
+biographie: |-
+  <p>Capitaine de bord du grand navire du Yavaland, Pector ne navigue jamais sans sa cargaison de bières à distribuer à tout va. Avec sa personnalité charismatique, il dirige son équipage avec panache et détermination.</p>
+  <p>- Capitaine de l’équipe perdante dans le 4v4 Elimination Match à Supreme Confrontation.</p>
+  <p>- Participe à des matchs chaotiques, souvent en rivalité avec les grandes stars.</p>
 ---

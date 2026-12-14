@@ -1,5 +1,7 @@
 ---
 title: Clara
+genre: femme
+show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-38a32ca3-020f-4464-9e7e-495c71167ba5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My0zOGEzMmNhMy0wMjBmLTQ0NjQtOWU3ZS00OTVjNzExNjdiYTUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.NfUSLYrzWWUeIacBeBCAC68SdWlq1Uaf322YJZLXozw
 ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dkozdpt-760f4693-0b37-4876-bcf1-783364f14b65.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZGtvemRwdC03NjBmNDY5My0wYjM3LTQ4NzYtYmNmMS03ODMzNjRmMTRiNjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.iLd2Ov2FqLAyUCGpL-dLU9Ntgcz-NxdhDxkNSI_1yaw
 ceinture_lien: /pages/championships/national-women-s-championship.html
@@ -13,11 +15,6 @@ palmares: |-
   Women's National Champion : 1 Fois
 twitch: https://www.twitch.tv/myclaraa
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Style technique et agile, avec une finesse stratégique dans son approche des matchs. Amoureuse de son Audi et de son chat Nicky, elle apporte un mélange de sophistication et de compétitivité.</p>
 - titre: Débuts et Twitch Women's Champion (2024-2025)
   colonnes:
   - blocs:
@@ -45,4 +42,6 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Lors d'Ultimate Ascension 2026, Clara remporte le Women's National Championship dans un Triple Ladder Match en battant Just Emy et Riley Blackwell.</p>
+ordre_champion: 40
+biographie: <p>Style technique et agile, avec une finesse stratégique dans son approche des matchs. Amoureuse de son Audi et de son chat Nicky, elle apporte un mélange de sophistication et de compétitivité.</p>
 ---
