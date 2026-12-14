@@ -19,14 +19,8 @@ ceinture_nom: Women's Intercontinental Championship
 ordre_champion: 100
 biographie: >-
   <p>Makukat est une combattante féroce, connue pour sa ténacité et son agilité.
-  Bien qu'elle ne soit pas la plus imposante physiquement, elle compense avec
-  une rapidité et une détermination à toute épreuve, faisant d’elle une
-  adversaire redoutable.</p>
-
-  <p>- Éliminée rapidement dans plusieurs matchs multi-participants.</p>
-
-  <p>- Fait une forte impression au public grâce à ses références au Japon et à
-  son cuirassé Yamato.</p>
+  Surnommée la "Iron Woman", elle est passé d'une motarde ordinaire à une reine
+  Vampire dominante et sans pitié.</p>
 historique: []
 sections:
   - titre: Rivalité avec Lafraiseda et Vampire Makura (2025)
