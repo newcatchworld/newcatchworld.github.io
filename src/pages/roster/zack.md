@@ -3,7 +3,19 @@ title: Zack
 genre: homme
 show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-00e96d94-2826-4d81-80c5-ce1be88ad8d0.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS0wMGU5NmQ5NC0yODI2LTRkODEtODBjNS1jZTFiZTg4YWQ4ZDAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.B6O7xzLz0QfPkDJ9sHcajF6jt7_mDFizqa8laL37rTM
-prise_de_finition: '-'
+presentation: >-
+  <p>Zack s’est progressivement imposé comme l’un des outsiders les plus
+  dangereux du roster. Sans grande déclaration ni mise en scène, il accumule les
+  performances importantes et a déjà battu plusieurs adversaires de premier
+  plan. Sa progression repose sur une philosophie simple : gagner suffisamment
+  pour devenir impossible à ignorer.</p>
+prise_de_finition: "-"
+ville_origine: "-"
+infos: []
+palmares: "-"
 carriere: 2026-...
-palmares: '-'
+historique: []
+sections: []
+masquer_dans_liste: false
+brouillon: false
 ---
