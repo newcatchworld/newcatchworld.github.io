@@ -5,9 +5,7 @@ image: /medias/images/holiday-clash-2026.png
 diffusion:
   - youtube
 lieu: Rhénus Sport - Strasbourg
-adresse: |-
-  Rhénus Sport
-  Strasbourg
+adresse: ""
 matchs: []
 blocs: []
 sections: []
