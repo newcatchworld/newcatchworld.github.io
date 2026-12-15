@@ -3,13 +3,22 @@ title: Jack Kincaid
 genre: homme
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b0d7e6f3-3b0b-4409-a304-2ae2d3794d06.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMGQ3ZTZmMy0zYjBiLTQ0MDktYTMwNC0yYWUyZDM3OTRkMDYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.oqooMIuMe378lugRijD8GqGEWSuMahlO-pwJSxXFKp4
+presentation: >-
+  <p>Jack Kincaid est un compétiteur ambitieux qui considère chaque match comme
+  une opportunité de grimper dans la hiérarchie. Accompagné par Erica Fenwick,
+  il avance avec une confiance parfois arrogante et une obsession constante :
+  prouver qu’il mérite une place parmi les plus grands noms de la NCW.</p>
 prise_de_finition: Burning Hammer
-carriere: 2026-...
 ville_origine: Hamilton, Ontario
-palmares: '-'
 infos:
-- titre: Taille
-  valeur: 1,88 cm
-- titre: Poids
-  valeur: 111 kg
+  - titre: Taille
+    valeur: 1,88 cm
+  - titre: Poids
+    valeur: 111 kg
+palmares: "-"
+carriere: 2026-...
+historique: []
+sections: []
+masquer_dans_liste: false
+brouillon: false
 ---
