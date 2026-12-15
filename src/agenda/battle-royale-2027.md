@@ -7,9 +7,7 @@ diffusion:
   - youtube
   - kick
 lieu: Stade Pierre-Mauroy - Lille
-adresse: |-
-  Stade Pierre-Mauroy
-  Lille
+adresse: ""
 matchs: []
 blocs: []
 sections: []
