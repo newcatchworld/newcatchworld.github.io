@@ -3,6 +3,12 @@ title: Damian Graves
 genre: homme
 show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dniboeg-d0027527-8eb7-454a-b3b4-4e50ac964527.png/v1/fill/w_856,h_933,q_70,strp/damian_graves_diamond_tag_team_champion_by_thetitorup_dniboeg-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYm9lZy1kMDAyNzUyNy04ZWI3LTQ1NGEtYjNiNC00ZTUwYWM5NjQ1MjcucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.qrOEIRb7MZ7w7dNBe4o0Jy3c4FH5KONoiN1lwUd3Hgc
+presentation: >-
+  <p>Figure inquiétante de <strong>The Ministry</strong>, Damian Graves semble
+  davantage guidé par une idéologie que par une simple ambition sportive.
+  Calculateur et impassible, il considère chaque combat comme une nouvelle étape
+  dans l’expansion du groupe et forme avec Luscious une équipe aussi méthodique
+  que dangereuse.</p>
 prise_de_finition: "-"
 ville_origine: Le côté obscur
 infos: []
