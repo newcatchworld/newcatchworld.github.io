@@ -29,7 +29,7 @@ sections:
             liste:
               - adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnet6t5-8ea54165-35c9-407b-81f3-b992c847a436.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5ldDZ0NS04ZWE1NDE2NS0zNWM5LTQwN2ItODFmMy1iOTkyYzg0N2E0MzYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.pYDrbKazVTvSsESbjwYHPIG71wDtadxgTKfTzkeq7r0
                 largeur: 1200
-                lien: /agenda/supreme-confrontation.html
+                lien: /pages/shows/ple/ncw-supreme-confrontation/accueil-ncw-supreme-confrontation.html
             _block: images
         espace: false
   - titre: "NCW : ARCHIVES"

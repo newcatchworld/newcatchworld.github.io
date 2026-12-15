@@ -29,6 +29,18 @@
       </table>
     </div>
 
+  {% elif b._block == "liste" and b.type == "evenements" %}
+    {% set evts = collections.contenu | evenementsAVenir((b.nombre or 3) + 3) %}
+    {% if evts.length %}
+    <div class="evt-entete">
+      <h2 class="evt-entete-titre">{{ b.titre or "Prochains évènements" }}</h2>
+      <a class="evt-entete-lien" href="/agenda/">Voir tout</a>
+    </div>
+    <ul class="evt-grille evt-grille-accueil" data-max="{{ b.nombre or 3 }}">
+      {% for e in evts %}{% include "carte-evenement.njk" %}{% endfor %}
+    </ul>
+    <script src="/assets/js/evenements.js?v={{ versionCss }}"></script>
+    {% endif %}
   {% elif b._block == "liste" %}
     {% if b.type == "actualites" %}
       {% set liste = collections.contenu | actualites(b.nombre or 4) %}

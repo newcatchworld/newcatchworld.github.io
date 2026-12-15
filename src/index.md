@@ -48,11 +48,8 @@ sections:
       texte: <p class="text-center"><a class="btn btn-light mx-3 btn-rouge" href="/pages/articles/">PLUS DE NEWS</a></p>
 - colonnes:
   - blocs:
-    - _block: images
-      alignement: centre
-      liste:
-      - image: /medias/images/banniere-patreon.png
-        largeur: 1200
-        lien: https://www.patreon.com/cw/myncw
-        description: Banniere patreon
+    - _block: liste
+      type: evenements
+      titre: Prochains évènements
+      nombre: 3
 ---

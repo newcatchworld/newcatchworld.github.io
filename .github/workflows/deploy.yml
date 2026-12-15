@@ -6,6 +6,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Reconstruction chaque nuit (vers minuit et demi, heure de Paris) :
+  # les évènements passés disparaissent automatiquement du site.
+  schedule:
+    - cron: "30 23 * * *"
 
 permissions:
   contents: read

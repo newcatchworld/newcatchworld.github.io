@@ -345,3 +345,11 @@ address { color: #ddd; margin-top: 1rem; }
 .match-carte .match-image { display: block; width: 100%; height: auto; aspect-ratio: auto; border: 0; background: none; object-fit: initial; }
 .matchs-grille { gap: 22px; align-items: start; }
 .match-affiche { display: block; width: 100%; height: auto; }
+
+/* Accueil : prochains évènements */
+.evt-entete { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin: 10px 0 22px; }
+#main .evt-entete-titre { font-family: var(--police-titres); font-size: 1.8rem; font-weight: 800; text-transform: uppercase; color: #fff; margin: 0; }
+.evt-entete-lien { font-family: var(--police-titres); font-weight: 700; font-size: 1.15rem; color: #c9a227; text-decoration: none; }
+.evt-entete-lien:hover { color: #e0b830; }
+.evt-grille-accueil { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 991px) { .evt-grille-accueil { grid-template-columns: 1fr; } }

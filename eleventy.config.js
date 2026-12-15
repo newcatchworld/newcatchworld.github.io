@@ -24,6 +24,12 @@ function parseDate(d) {
   return { y: +m[1], m: +m[2], d: +m[3], h: m[4] ? +m[4] : null, mi: m[5] ? +m[5] : null };
 }
 const pad = (n) => String(n).padStart(2, "0");
+// Date du jour à Paris (AAAA-MM-JJ), au moment de la construction du site
+function aujourdhui() {
+  return new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(new Date());
+}
+const estPasse = (d) => { const k = dateKey(d); return k !== "" && k.slice(0, 10) < aujourdhui(); };
+
 function dateKey(d) {
   const p = parseDate(d);
   return p ? `${p.y}-${pad(p.m)}-${pad(p.d)}T${pad(p.h ?? 0)}:${pad(p.mi ?? 0)}` : "";
@@ -35,6 +41,8 @@ export default function (eleventyConfig) {
   // Les pages marquées "brouillon" ne sont pas publiées
   eleventyConfig.addPreprocessor("brouillons", "md", (data) => {
     if (data.brouillon) return false;
+    // Évènements passés : retirés du site automatiquement (le site est reconstruit chaque nuit)
+    if (data.page?.inputPath?.includes("/agenda/") && estPasse(data.date)) return false;
   });
 
   eleventyConfig.addPassthroughCopy("src/medias");
@@ -151,6 +159,12 @@ export default function (eleventyConfig) {
   });
   // Numéro de version du CSS : force les navigateurs à recharger le style après chaque publication
   eleventyConfig.addGlobalData("versionCss", () => Date.now().toString(36));
+  eleventyConfig.addFilter("evenementsAVenir", (collection, nombre) => {
+    const l = collection
+      .filter((p) => p.url.startsWith("/agenda/") && p.url !== "/agenda/" && !p.data.brouillon && !estPasse(p.data.date))
+      .sort((a, b) => dateKey(a.data.date).localeCompare(dateKey(b.data.date)));
+    return nombre ? l.slice(0, nombre) : l;
+  });
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
 
   eleventyConfig.addFilter("texteBrut", (html) =>

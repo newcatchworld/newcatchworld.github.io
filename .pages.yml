@@ -161,8 +161,12 @@ content:
                   values:
                     - { value: actualites, label: Dernières actualités }
                     - { value: sous-pages, label: Pages de cette rubrique }
+                    - { value: evenements, label: Prochains évènements }
+              - name: titre
+                label: Titre (pour « Prochains évènements », facultatif)
+                type: string
               - name: nombre
-                label: Nombre d'actualités à afficher
+                label: Nombre d'actualités ou d'évènements à afficher
                 type: number
               - name: images
                 label: Afficher les images
