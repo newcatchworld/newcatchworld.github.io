@@ -13,16 +13,8 @@ twitch: https://www.twitch.tv/excessritalin
 biographie: >-
   <p>Provocateur et imprévisible, Excess Ritalin est connu pour ses insultes
   cinglantes et ses coups explosifs. Il n’hésite jamais à briser les codes pour
-  imposer son style unique.</p>
-
-  <p>Ce Canadien adepte du trashtalk a un faible pour son chat Pixel, qui
-  partage son goût pour la provocation.</p>
-
-  <p>- A remporté des victoires importantes en équipe, notamment aux côtés
-  d’Olys.</p>
-
-  <p>- A participé au tournoi pour l’Intercontinental Title, montrant une grande
-  intensité.</p>
+  imposer son style unique.</p><p>Ce Canadien adepte du trashtalk a un faible
+  pour son chat Pixel, qui partage son goût pour la provocation.</p>
 historique: []
 sections:
   - titre: Débuts et The Digital Outlaws (2024)
