@@ -6,7 +6,7 @@ diffusion:
   - twitch
   - youtube
   - kick
-lieu: Cairo Stadium Indoor Halls Complex — Hall 1 - Le Caire
+lieu: Cairo Stadium Indoor Halls Complex — Hall 1 - Le Caire, Égypte
 adresse: ""
 matchs:
   - image_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnic6q3-c88be5ef-63cd-4832-899d-df077b123076.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYzZxMy1jODhiZTVlZi02M2NkLTQ4MzItODk5ZC1kZjA3N2IxMjMwNzYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xuFNX6DIofLWTpWgGJgVQc3JdGvHY3HEBfQBBF63Oj0
