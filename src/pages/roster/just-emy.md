@@ -4,35 +4,58 @@ genre: femme
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-dd3075bc-806b-4a0b-8a22-c0f9af741321.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS1kZDMwNzViYy04MDZiLTRhMGItOGEyMi1jMGY5YWY3NDEzMjEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.u1xtOHeGPmO2Ao5gAPJ5O2Y9E1UGCCeaMvAMxmyS-GQ
 prise_de_finition: Heart Breaker / Over The Moon 'Sault
+ville_origine: "-"
+infos: []
+palmares: "Women's National Champion : 2 Fois"
 carriere: 2024-...
-palmares: 'Women''s National Champion : 2 Fois'
+biographie: >-
+  <p>Surnommée "La gueularde", Just Emy ne passe jamais inaperçue. Ses éclats de
+  voix résonnent aussi fort que ses coups sur le ring, et elle n’a pas peur de
+  se faire entendre, que ce soit par ses adversaires ou le public.</p>
+historique: []
 sections:
-- titre: Team Kiloutou et Rivalité avec Yavanah (2025)
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Just Emy multiplie les apparitions majeures dès les premiers mois, affrontant notamment Yavanah dans plusieurs rivalités tendues. Elle remporte avec Deci et Emilie le 3v3 Hell in a Cell Match de Supreme Confrontation 2025, renforçant sa position au sommet de la hiérarchie féminine.</p>
-        <p>À Uprising Armageddon, elle bat Yavanah, avant de perdre contre Yavanah lors du main event féminin de Revolution le 13 décembre 2025 dans un No Holds Barred Match.</p>
-- titre: Women's National Champion et Perte du titre (2026)
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Just Emy a dominé la division Women's National. Elle termine l'histoire de Catch Attack avec un statut important : Dernière Women's National Champion de Catch Attack Elle a notamment défendu son titre avec succès contre Deci.</p>
-        <p>Lors d'Ultimate Ascension 2026, Clara remporte le Women's National Championship dans un Triple Ladder Match en battant Just Emy et Riley Blackwell.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 2 | 4 | 1 | 3 | 0
-      - 2025 | 3 | 0 | 3 | 2 | 0
-      - '**TOTAL** | **5** | **4** | **4** | **5** | **0**'
-biographie: |-
-  <p>Surnommée "La gueularde", Just Emy ne passe jamais inaperçue. Ses éclats de voix résonnent aussi fort que ses coups sur le ring, et elle n’a pas peur de se faire entendre, que ce soit par ses adversaires ou le public.</p>
-  <p>- Participe au tournoi du National Women's Title 2024 mais échoue en demi-finale face à Yavanah.</p>
-  <p>- Fait équipe avec Lafraiseda pour former la Team Kiloutou.</p>
+  - titre: Team Kiloutou et Rivalité avec Yavanah (2025)
+    colonnes:
+      - blocs:
+          - texte: >-
+              <p>Just Emy multiplie les apparitions majeures dès les premiers
+              mois, affrontant notamment Yavanah dans plusieurs rivalités
+              tendues. Elle remporte avec Deci et Emilie le 3v3 Hell in a Cell
+              Match de Supreme Confrontation 2025, renforçant sa position au
+              sommet de la hiérarchie féminine.</p>
+
+              <p>À Uprising Armageddon, elle bat Yavanah, avant de perdre contre
+              Yavanah lors du main event féminin de Revolution le 13 décembre
+              2025 dans un No Holds Barred Match.</p>
+            _block: texte
+        espace: false
+  - titre: Women's National Champion et Perte du titre (2026)
+    colonnes:
+      - blocs:
+          - texte: >-
+              <p>Just Emy a dominé la division Women's National. Elle termine
+              l'histoire de Catch Attack avec un statut important : Dernière
+              Women's National Champion de Catch Attack Elle a notamment défendu
+              son titre avec succès contre Deci.</p>
+
+              <p>Lors d'Ultimate Ascension 2026, Clara remporte le Women's
+              National Championship dans un Triple Ladder Match en battant Just
+              Emy et Riley Blackwell.</p>
+            _block: texte
+        espace: false
+  - titre: Statistiques
+    colonnes:
+      - blocs:
+          - entete: true
+            lignes:
+              - >-
+                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
+                NUL
+              - 2024 | 2 | 4 | 1 | 3 | 0
+              - 2025 | 3 | 0 | 3 | 2 | 0
+              - "**TOTAL** | **5** | **4** | **4** | **5** | **0**"
+            _block: tableau
+        espace: false
+masquer_dans_liste: false
+brouillon: false
 ---
