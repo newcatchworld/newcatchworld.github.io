@@ -7,9 +7,7 @@ diffusion:
   - youtube
   - kick
 lieu: Plenitude Arena - Paris–La Défense, France
-adresse: |-
-  Plenitude Arena
-  Paris–La Défense, France
+adresse: ""
 matchs: []
 blocs: []
 sections: []
