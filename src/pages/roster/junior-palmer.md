@@ -2,6 +2,11 @@
 title: Junior Palmer
 genre: homme
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibhf9-2344ebf2-4a45-4ebc-8a7a-35e8083836ca.png/v1/fill/w_856,h_933,q_70,strp/ncw_roster_news_december_2026_by_thetitorup_dnibhf9-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmhmOS0yMzQ0ZWJmMi00YTQ1LTRlYmMtOGE3YS0zNWU4MDgzODM2Y2EucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.L_YKlT0VDbd20BrkmKiK9It0pZ4nZv74see37Pn3p50
+presentation: >-
+  <p>Junior Palmer représente une nouvelle génération de compétiteurs cherchant
+  encore à faire leurs preuves. Courageux et volontaire, il accepte volontiers
+  les défis difficiles, convaincu que chaque défaite comme chaque victoire peut
+  l’aider à devenir un élément important du futur de la NCW.</p>
 prise_de_finition: Sharpshooter / Yes Lock
 ville_origine: Miami, Floride
 infos: []
