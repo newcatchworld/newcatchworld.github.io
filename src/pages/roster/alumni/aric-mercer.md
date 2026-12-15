@@ -6,10 +6,5 @@ ville_origine: Battle Creek, États-Unis
 carriere: '2026'
 palmares: '-'
 ordre: 170
-sections:
-- titre: BIOGRAPHIE
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Né à Battle Creek, Aric Mercer se présente comme un leader naturel. Puissant et charismatique, il aime imposer sa loi psychologique avant même que le match ne commence. Il ne cherche pas seulement à gagner — il veut dominer.</p>
+biographie: <p>Né à Battle Creek, Aric Mercer se présente comme un leader naturel. Puissant et charismatique, il aime imposer sa loi psychologique avant même que le match ne commence. Il ne cherche pas seulement à gagner — il veut dominer.</p>
 ---

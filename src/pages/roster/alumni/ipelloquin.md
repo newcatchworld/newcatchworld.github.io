@@ -6,12 +6,8 @@ surnom: The Celtic Warrior
 carriere: 2025-...
 palmares: '-'
 ordre: 90
+biographie: '<p>Fier Français d’origine irlandaise, Ipelloquin est un colosse roux au style brut et agressif. Inspiré par la tradition des combattants celtiques, il ne se contente pas de gagner : il veut dominer. Avec son style de catch basé sur la force et la résistance, il encaisse les coups et répond avec une puissance phénoménale. Son charisme naturel et son côté bagarreur en font une figure populaire auprès du public. Et il est toujours prêt à écraser quiconque se mettra sur son chemin.</p>'
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: '<p>Fier Français d’origine irlandaise, Ipelloquin est un colosse roux au style brut et agressif. Inspiré par la tradition des combattants celtiques, il ne se contente pas de gagner : il veut dominer. Avec son style de catch basé sur la force et la résistance, il encaisse les coups et répond avec une puissance phénoménale. Son charisme naturel et son côté bagarreur en font une figure populaire auprès du public. Et il est toujours prêt à écraser quiconque se mettra sur son chemin.</p>'
 - titre: STATISTIQUES
   colonnes:
   - blocs:

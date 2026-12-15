@@ -1,0 +1,14 @@
+{# Logos des plateformes de diffusion d'un évènement. Variables : liste (diffusion), site #}
+{% set logos = {
+  "twitch": ["Twitch", '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.3 3 3 6.4v13.3h4.6V22h2.6l2.4-2.3h3.6l4.8-4.7V3zm15.1 11.2-2.8 2.7h-4.4l-2.4 2.3v-2.3H6.1V4.7h13.3zM16.6 8.2v4.7h-1.7V8.2zm-4.7 0v4.7h-1.7V8.2z"/></svg>'],
+  "youtube": ["YouTube", '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8M10 15V9l5.2 3z"/></svg>'],
+  "kick": ["Kick", '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h6v4h2V5h2V3h6v6h-2v2h-2v2h2v2h2v6h-6v-2h-2v-2H9v4H3z"/></svg>']
+} %}
+{% set plateformes = liste if (liste | isArray) else ([liste] if liste else []) %}
+{% if plateformes.length %}
+<ul class="diffusion">
+  {% for p in plateformes %}{% if logos[p] %}
+  <li><a class="diffusion-{{ p }}" href="{{ site.plateformes[p] or '#' }}" target="_blank" rel="noopener" title="Regarder sur {{ logos[p][0] }}">{{ logos[p][1] | safe }}<span>{{ logos[p][0] }}</span></a></li>
+  {% endif %}{% endfor %}
+</ul>
+{% endif %}

@@ -35,5 +35,10 @@
   ],
   "twitch": "https://www.twitch.tv/the_titorup",
   "youtube": "https://www.youtube.com/@T1tOlive",
-  "instagram": "https://www.instagram.com/ncw2k_/"
+  "instagram": "https://www.instagram.com/ncw2k_/",
+  "plateformes": {
+    "twitch": "https://www.twitch.tv/the_titorup",
+    "youtube": "https://www.youtube.com/@T1tOlive",
+    "kick": "https://kick.com/thetitorup"
+  }
 }

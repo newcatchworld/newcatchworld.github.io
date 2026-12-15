@@ -12,9 +12,17 @@
 {% if ville_origine %}{% set infosFiche = (infosFiche.push(["Ville d'origine", ville_origine]), infosFiche) %}{% endif %}
 {% for i in infos %}{% if i.titre or i.valeur %}{% set infosFiche = (infosFiche.push([i.titre, i.valeur]), infosFiche) %}{% endif %}{% endfor %}
 
+{% set grandeImage = banniere or banniere_adresse %}
+{% if grandeImage %}
+<div class="fiche-hero">
+  <img src="{{ grandeImage }}" alt="{{ title }}">
+  <div class="container"><h1 class="fiche-nom-grand">{{ title }}</h1></div>
+</div>
+{% else %}
 <div class="fiche-bandeau"{% if photo %} style="--fond: url('{{ photo }}')"{% endif %}>
   <div class="container"><h1 class="fiche-nom-grand">{{ title }}</h1></div>
 </div>
+{% endif %}
 
 <div class="container fiche">
   <aside class="fiche-carte">

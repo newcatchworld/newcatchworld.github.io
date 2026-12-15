@@ -13,15 +13,11 @@ infos:
 - titre: Anciens Noms
   valeur: The Titorup
 ordre: 20
+biographie: |-
+  <p>Connu comme l’aigri originel ou encore le râleur professionnel, The Titorup est une figure incontournable. Passionné de jeux vidéo, de films, et de courses automobiles, il a GTA, Red Dead Redemption, et Yavanah qui coulent dans ses veines. Avec lui, c’est du sérieux… ou presque.</p>
+  <p>- A participé à plusieurs matchs marquants en équipe avec Sundae.</p>
+  <p>- A perdu sa malette contre Dan pour le Ring World Title.</p>
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Connu comme l’aigri originel ou encore le râleur professionnel, The Titorup est une figure incontournable. Passionné de jeux vidéo, de films, et de courses automobiles, il a GTA, Red Dead Redemption, et Yavanah qui coulent dans ses veines. Avec lui, c’est du sérieux… ou presque.</p>
-        <p>- A participé à plusieurs matchs marquants en équipe avec Sundae.</p>
-        <p>- A perdu sa malette contre Dan pour le Ring World Title.</p>
 - titre: '"Hollywood" Tito et Ascension (2025)'
   colonnes:
   - blocs:

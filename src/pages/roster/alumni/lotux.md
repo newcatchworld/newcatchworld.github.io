@@ -7,10 +7,5 @@ infos:
 - titre: Pays Natal
   valeur: Belgique
 ordre: 120
-sections:
-- titre: BIOGRAPHIE
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Originaire de Belgique, Lotux est un cogneur pur. Brutal, direct et sans finesse inutile, il mise sur la puissance et la domination physique. Il ne parle pas beaucoup, mais il impose sa présence.</p>
+biographie: <p>Originaire de Belgique, Lotux est un cogneur pur. Brutal, direct et sans finesse inutile, il mise sur la puissance et la domination physique. Il ne parle pas beaucoup, mais il impose sa présence.</p>
 ---

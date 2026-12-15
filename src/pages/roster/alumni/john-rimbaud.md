@@ -8,15 +8,11 @@ palmares: |-
   Ring Champion : 2 Fois
   Ring Tag Team Champion : 2 Fois
 ordre: 10
+biographie: |-
+  <p>Intellectuel et philosophe dans l'âme, Rimbaud combine intelligence et technique dans ses matchs. Son charisme naturel en fait un leader sur le ring.</p>
+  <p>- Vainqueur d'un 4v4 Elimination Tag Match à Supreme Confrontation.</p>
+  <p>- Une des figures les plus respectées de la fédération en 2024.</p>
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Intellectuel et philosophe dans l'âme, Rimbaud combine intelligence et technique dans ses matchs. Son charisme naturel en fait un leader sur le ring.</p>
-        <p>- Vainqueur d'un 4v4 Elimination Tag Match à Supreme Confrontation.</p>
-        <p>- Une des figures les plus respectées de la fédération en 2024.</p>
 - titre: Débuts et premier Ring World Champion 2024)
   colonnes:
   - blocs:

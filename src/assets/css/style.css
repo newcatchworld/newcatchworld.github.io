@@ -353,3 +353,25 @@ address { color: #ddd; margin-top: 1rem; }
 .evt-entete-lien:hover { color: #e0b830; }
 .evt-grille-accueil { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 991px) { .evt-grille-accueil { grid-template-columns: 1fr; } }
+
+/* Grande image en haut des fiches (1920x1080) */
+.fiche-hero { position: relative; background: #000; margin-top: -1px; }
+.fiche-hero img { display: block; width: 100%; max-width: 1920px; aspect-ratio: 16 / 9; max-height: 82vh; object-fit: cover; object-position: center top; margin: 0 auto;
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 100%); mask-image: linear-gradient(to bottom, #000 60%, transparent 100%); }
+.fiche-hero .container { position: absolute; left: 0; right: 0; bottom: 6%; }
+.fiche-hero .fiche-nom-grand { text-shadow: 0 2px 18px rgba(0,0,0,.7); }
+
+/* Plateformes de diffusion */
+.diffusion { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.diffusion a { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 6px; color: #fff; text-decoration: none; font-family: var(--police-titres); font-weight: 700; font-size: .9rem; transition: filter .2s, transform .2s; }
+.diffusion a:hover { filter: brightness(1.15); transform: translateY(-1px); color: #fff; text-decoration: none; }
+.diffusion svg { width: 18px; height: 18px; }
+.diffusion-twitch { background: #9146ff; }
+.diffusion-youtube { background: #ff0000; }
+.diffusion-kick { background: #53fc18; color: #000 !important; }
+.diffusion-bloc { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 14px; }
+.diffusion-titre { color: #ddd; font-weight: 600; }
+.evt-diffusion { margin: -4px 0 14px; }
+.evt-diffusion .diffusion a { padding: 0; width: 32px; height: 32px; justify-content: center; border-radius: 50%; }
+.evt-diffusion .diffusion span { display: none; }
+.evt-diffusion .diffusion svg { width: 17px; height: 17px; }

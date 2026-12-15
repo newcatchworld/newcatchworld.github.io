@@ -5,12 +5,8 @@ prise_de_finition: Skull Crushing Finale / Figure 4 Leglock
 carriere: 2025-...
 palmares: '-'
 ordre: 70
+biographie: '<p>Pedro et Robert sont les mystérieux et imposants gardes du corps de Makukat. Toujours vêtus de hauts bleus assortis, ils la suivent partout et assurent sa sécurité avec un sérieux absolu. Peu bavards, ils imposent leur présence par leur simple posture et regard intimidant. Bien que leur passé soit flou, une chose est sûre : s’attaquer à Makukat, c’est s’attirer les foudres de Pedro et Robert. Ils forment le duo The Enforcers dans la division par équipes.</p>'
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: '<p>Pedro et Robert sont les mystérieux et imposants gardes du corps de Makukat. Toujours vêtus de hauts bleus assortis, ils la suivent partout et assurent sa sécurité avec un sérieux absolu. Peu bavards, ils imposent leur présence par leur simple posture et regard intimidant. Bien que leur passé soit flou, une chose est sûre : s’attaquer à Makukat, c’est s’attirer les foudres de Pedro et Robert. Ils forment le duo The Enforcers dans la division par équipes.</p>'
 - titre: STATISTIQUES
   colonnes:
   - blocs:

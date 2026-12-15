@@ -6,10 +6,5 @@ ville_origine: France
 carriere: '2026'
 palmares: '-'
 masquer_dans_liste: true
-sections:
-- titre: BIOGRAPHIE
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Originaire de France, Matheo s'est imposé sur la scène indépendante grâce à un style brutal et discipliné. Surnommé "The French General", il entre dans l'arène avec une attitude militaire, froide et stratégique. Pour lui, chaque match esy une bataille à gagner, chaque adversaire une cible à neutraliser.</p>
+biographie: <p>Originaire de France, Matheo s'est imposé sur la scène indépendante grâce à un style brutal et discipliné. Surnommé "The French General", il entre dans l'arène avec une attitude militaire, froide et stratégique. Pour lui, chaque match esy une bataille à gagner, chaque adversaire une cible à neutraliser.</p>
 ---

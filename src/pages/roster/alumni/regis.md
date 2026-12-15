@@ -7,10 +7,5 @@ infos:
 - titre: Équipes
   valeur: Les Disciples des Ténèbres (2024-2025)
 ordre: 50
-sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: '<p>Régis est une personnalité inoubliable : obèse, vêtu uniquement d’un caleçon, il est tout sauf discret. Entre ses cris retentissants de "Argh, Pétain !" et ses insultes colorées, il est une force imprévisible en bord de ring. Manager de Sundae, Régis n’hésite pas à perturber les adversaires en usant de sa verve légendaire et de sa présence imposante. Avec lui dans le coin, tout peut arriver.</p>'
+biographie: '<p>Régis est une personnalité inoubliable : obèse, vêtu uniquement d’un caleçon, il est tout sauf discret. Entre ses cris retentissants de "Argh, Pétain !" et ses insultes colorées, il est une force imprévisible en bord de ring. Manager de Sundae, Régis n’hésite pas à perturber les adversaires en usant de sa verve légendaire et de sa présence imposante. Avec lui dans le coin, tout peut arriver.</p>'
 ---

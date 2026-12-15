@@ -165,6 +165,7 @@ export default function (eleventyConfig) {
       .sort((a, b) => dateKey(a.data.date).localeCompare(dateKey(b.data.date)));
     return nombre ? l.slice(0, nombre) : l;
   });
+  eleventyConfig.addFilter("isArray", (v) => Array.isArray(v));
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));
 
   eleventyConfig.addFilter("texteBrut", (html) =>

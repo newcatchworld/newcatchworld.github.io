@@ -275,6 +275,15 @@ content:
       - name: bouton_lien
         label: Lien du 2e bouton (ex. https://... )
         type: string
+      - name: diffusion
+        label: Diffusion (plusieurs choix possibles)
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: twitch, label: Twitch }
+            - { value: youtube, label: YouTube }
+            - { value: kick, label: Kick }
       - name: lieu
         label: Lieu (une ligne, ex. Rhénus Sport - Strasbourg)
         type: string
@@ -352,6 +361,14 @@ content:
         type: image
         options:
           path: images
+      - name: banniere
+        label: Grande image en haut de la fiche (format 1920x1080, envoyée depuis votre ordinateur)
+        type: image
+        options:
+          path: images
+      - name: banniere_adresse
+        label: OU adresse de la grande image en ligne (DeviantArt…)
+        type: string
       - name: photo_adresse
         label: OU adresse d'une image en ligne (DeviantArt…)
         type: string
@@ -590,3 +607,16 @@ content:
       - name: instagram
         label: Lien Instagram
         type: string
+      - name: plateformes
+        label: Chaînes de diffusion des évènements
+        type: object
+        fields:
+          - name: twitch
+            label: Chaîne Twitch
+            type: string
+          - name: youtube
+            label: Chaîne YouTube
+            type: string
+          - name: kick
+            label: Chaîne Kick
+            type: string

@@ -6,10 +6,5 @@ ville_origine: Birmingham, Angleterre
 carriere: '2026'
 palmares: '-'
 ordre: 220
-sections:
-- titre: BIOGRAPHIE
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Venue de Birmingham, Kelly Valentine allie élégance et brutalité. Elle sait jouer avec la foule tout en restant redoutable dans le ring. Sa confiance et son style puissant font d’elle une superstar destinée aux grandes scènes.</p>
+biographie: <p>Venue de Birmingham, Kelly Valentine allie élégance et brutalité. Elle sait jouer avec la foule tout en restant redoutable dans le ring. Sa confiance et son style puissant font d’elle une superstar destinée aux grandes scènes.</p>
 ---

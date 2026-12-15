@@ -8,10 +8,5 @@ infos:
 - titre: Équipes
   valeur: Les Disciples des Ténèbres (2024-2025), nWo (2026-...)
 ordre: 60
-sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>DG est un Youtubeur passionné, connu pour ses let's play de jeux vidéo et ses critiques cinéma souvent intenses et très animées. Doté d'une voix qui ne passe jamais inaperçue, il est aussi célèbre pour ses coups de gueule qui résonnent comme un véritable gong. En tant que manager de The Titorup, il utilise son esprit critique tranchant et son enthousiasme explosif pour motiver son protégé et semer le chaos chez ses adversaires.</p>
+biographie: <p>DG est un Youtubeur passionné, connu pour ses let's play de jeux vidéo et ses critiques cinéma souvent intenses et très animées. Doté d'une voix qui ne passe jamais inaperçue, il est aussi célèbre pour ses coups de gueule qui résonnent comme un véritable gong. En tant que manager de The Titorup, il utilise son esprit critique tranchant et son enthousiasme explosif pour motiver son protégé et semer le chaos chez ses adversaires.</p>
 ---

@@ -7,10 +7,5 @@ infos:
 - titre: Équipes
   valeur: '-'
 ordre: 40
-sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Icône de la musique française et reine incontestée de la scène, Mylène Farmer est une légende vivante. Admirée pour sa poésie sombre et son univers mystérieux, elle a accepté de devenir la manageuse de Deci, sa fan numéro 1. Mylène apporte une aura de sophistication et d’intensité à chaque apparition, inspirant Deci à repousser ses limites. Sa présence en bord de ring est aussi envoûtante que ses concerts, et elle sait captiver autant le public que les adversaires.</p>
+biographie: <p>Icône de la musique française et reine incontestée de la scène, Mylène Farmer est une légende vivante. Admirée pour sa poésie sombre et son univers mystérieux, elle a accepté de devenir la manageuse de Deci, sa fan numéro 1. Mylène apporte une aura de sophistication et d’intensité à chaque apparition, inspirant Deci à repousser ses limites. Sa présence en bord de ring est aussi envoûtante que ses concerts, et elle sait captiver autant le public que les adversaires.</p>
 ---

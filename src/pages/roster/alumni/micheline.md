@@ -5,15 +5,11 @@ prise_de_finition: Kentucky Knee / Prism Trap
 carriere: 2024-2026
 palmares: '-'
 ordre: 30
+biographie: |-
+  <p>Véritable guerrière, Micheline est connue pour sa force brute et son style agressif. Elle ne recule devant rien pour imposer son autorité sur le ring. Guerrière venue tout droit de l’enfer, elle est aussi une chasseuse de boss redoutable, apportant une intensité inégalée sur le ring.</p>
+  <p>- Demi-finaliste du National Women's Title Tournament, battue par Lafraiseda.</p>
+  <p>- Une force dominante dans la division féminine, issue des profondeurs de l’enfer.</p>
 sections:
-- titre: Biographie
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: |-
-        <p>Véritable guerrière, Micheline est connue pour sa force brute et son style agressif. Elle ne recule devant rien pour imposer son autorité sur le ring. Guerrière venue tout droit de l’enfer, elle est aussi une chasseuse de boss redoutable, apportant une intensité inégalée sur le ring.</p>
-        <p>- Demi-finaliste du National Women's Title Tournament, battue par Lafraiseda.</p>
-        <p>- Une force dominante dans la division féminine, issue des profondeurs de l’enfer.</p>
 - titre: Alliance avec Deci et Rivalité avec The Dream Team (2025)
   colonnes:
   - blocs:

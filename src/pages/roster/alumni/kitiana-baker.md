@@ -6,10 +6,5 @@ ville_origine: Salt Lake City, Utah, États-Unis
 carriere: '2026'
 palmares: '-'
 ordre: 160
-sections:
-- titre: BIOGRAPHIE
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Originaire de Salt Lake City, Kitiana Baker est une athlète explosive au style percutant. Son intensité et sa vitesse surprennent ses adversaires. Elle vise le sommet et refuse d’être considérée comme une simple recrue.</p>
+biographie: <p>Originaire de Salt Lake City, Kitiana Baker est une athlète explosive au style percutant. Son intensité et sa vitesse surprennent ses adversaires. Elle vise le sommet et refuse d’être considérée comme une simple recrue.</p>
 ---

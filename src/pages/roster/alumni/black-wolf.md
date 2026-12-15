@@ -8,10 +8,5 @@ infos:
 - titre: Pays Natal
   valeur: Belgique
 ordre: 250
-sections:
-- titre: BIOGRAPHIE
-  colonnes:
-  - blocs:
-    - _block: texte
-      texte: <p>Issu de Belgique, Black Wolf est un combattant brutal au style direct. Son approche agressive et son endurance redoutable font de lui un prédateur dans le ring. Il frappe fort, il frappe vite, et il ne recule jamais.</p>
+biographie: <p>Issu de Belgique, Black Wolf est un combattant brutal au style direct. Son approche agressive et son endurance redoutable font de lui un prédateur dans le ring. Il frappe fort, il frappe vite, et il ne recule jamais.</p>
 ---
