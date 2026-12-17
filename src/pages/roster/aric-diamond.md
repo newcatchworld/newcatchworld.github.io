@@ -2,9 +2,14 @@
 title: Aric Diamond
 genre: homme
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-18f05dc7-6b9e-4389-b4d0-c32150e1c5f3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS0xOGYwNWRjNy02YjllLTQzODktYjRkMC1jMzIxNTBlMWM1ZjMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.WVi0dCKdNF9FI75aIC1mQlXBiRfh-q24OIxxxzmw8OY
+surnom: Unbreakable
 prise_de_finition: Trick Shot
 ville_origine: Long Beach, Californie
-infos: []
+infos:
+  - titre: Taille
+    valeur: 1,78 cm
+  - titre: Poids
+    valeur: 90 kg
 palmares: "-"
 carriere: 2026-...
 biographie: >-
