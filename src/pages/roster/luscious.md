@@ -9,7 +9,7 @@ presentation: >-
   provocation, cruauté et fascination pour le macabre. Aux côtés de Damian
   Graves, il a rapidement transformé cette alliance en menace majeure pour la
   division par équipes.</p>
-prise_de_finition: "-"
+prise_de_finition: Crucifix Bomb / Guillotine Choke
 ville_origine: Transylvanie, Roumanie
 infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
