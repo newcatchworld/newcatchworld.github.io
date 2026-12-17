@@ -9,6 +9,7 @@ presentation: >-
   adversaires beaucoup plus exposés que lui. Il attend désormais l’opportunité
   qui lui permettra de transformer ces exploits isolés en véritable
   ascension.</p>
+surnom: The Wanderer
 prise_de_finition: Steiner Screwdriver / Omega Driver
 ville_origine: Toronto, Ontario, Canada
 infos:
