@@ -18,21 +18,35 @@ sections:
           - entete: true
             lignes:
               - N° | Matchs | Stipulations
-              - " 1 | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
-              - " 2 | Natalia Suliega vs. Jackie Young | Match Simple"
-              - " 3 | Niles Pratt vs. Rider ou Dan (c) | Match Simple pour le National Championship"
+              - " Kickoff | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
+              - " Kickoff | Natalia Suliega vs. Jackie Young | Match Simple"
+              - " Kickoff | Niles Pratt vs. Rider ou Dan (c) | Match Simple pour le National Championship"
               - >-
-                4 | Belle Ramsland vs. Aphrodite (c) | Match Simple pour le
-                Diamond Women's Championship
-              - " | Granpita vs. Darth (c) | Ladder Match pour le NCW World Championship"
-              - " | The Nation (Aric Diamond & Shoot Hudson) vs. The Anarchists (Azazyel & Bonono) (c) | Tag Team Match pour les NCW World Tag Team Championship"
-              - " | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour les Inaugural NCW Women's World Tag Team Championship"
-              - " | Yavanah vs. Lilian Kennedy | Match simple pour le NCW Women's World Championship"
-              - " | Les Petits Gigolos (Duc Geosta & Sundae) vs. The Ministry (Damian Graves & Luscious) (c) | Tag Team Match pour les NCW Diamond Tag Team Championship"
-              - " | 0lys vs. Fraga Rousakis | Iron League Tournament Match"
-              - " | Sora Knight vs. Terry Shockey | Iron League Tournament Match"
-              - " | Tyler Cole vs. Zack vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
-              - " | Zack vs. Tyler Cole vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
+                Kickoff | Belle Ramsland vs. Aphrodite (c) | Match Simple pour
+                le Diamond Women's Championship
+              - >-
+                1 | Zack vs. Tyler Cole vs. Djow (c) | 3-Way Match pour le NCW
+                Television Championship
+              - 2 | 0lys vs. Fraga Rousakis | Iron League Tournament Match
+              - >-
+                3 | The Nation (Aric Diamond & Shoot Hudson) vs. The Anarchists
+                (Azazyel & Bonono) (c) | Tag Team Match pour les NCW World Tag
+                Team Championship
+              - 4 | Sora Knight vs. Terry Shockey | Iron League Tournament Match
+              - >-
+                5 | Les Petits Gigolos (Duc Geosta & Sundae) vs. The Ministry
+                (Damian Graves & Luscious) (c) | Tag Team Match pour les NCW
+                Diamond Tag Team Championship
+              - >-
+                6 | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession
+                (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour
+                les Inaugural NCW Women's World Tag Team Championship
+              - >-
+                7 | Yavanah vs. Lilian Kennedy | Match simple pour le NCW
+                Women's World Championship
+              - >-
+                8 | Granpita vs. Darth (c) | Ladder Match pour le NCW World
+                Championship
             _block: tableau
         espace: false
 ordre: 10
