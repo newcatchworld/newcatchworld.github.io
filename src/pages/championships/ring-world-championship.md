@@ -3,19 +3,6 @@ title: NCW World Championship
 vignette_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibucu-7a3ac44d-80cb-4c86-b550-0a040bf3a29d.png/v1/fill/w_856,h_933,q_70,strp/ncw_championships_2027_by_thetitorup_dnibucu-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYnVjdS03YTNhYzQ0ZC04MGNiLTRjODYtYjU1MC0wYTA0MGJmM2EyOWQucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.fpWeve-dz8Gd4ATJG8FanJ6YUv05mUMJocbAh4c_oec
 ordre: 10
 sections:
-  - colonnes:
-      - blocs:
-          - alignement: centre
-            liste:
-              - image: /medias/images/ncw-championship.png
-                largeur: 1109
-                description: Ncw championship
-            _block: images
-          - texte: >-
-              <p class="text-center"><strong>Anciens Noms :</strong> Ring World
-              Championship (2024-2026)</p>
-            _block: texte
-        espace: false
   - titre: Historique des règnes
     colonnes:
       - blocs:
