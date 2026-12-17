@@ -1,0 +1,20 @@
+---
+title: Yuri Bolek
+genre: homme
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uecnp.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdWVjbnAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CY84nSeeX8_Kc5ttSQLxRzs_0oe1X-j7EyWsRWuyOjU
+presentation: >-
+  <p>Yuri Bolek est un combattant imposant qui aborde le catch avec une
+  discipline presque militaire. Peu démonstratif et rarement impressionné, il
+  préfère imposer une pression constante jusqu’à ce que ses adversaires
+  finissent par céder. Aux côtés de Grant Murphy, il forme <strong>Iron
+  Dominion</strong>, une équipe qui considère la puissance, l’endurance et
+  l’ordre comme les fondations de toute véritable domination. Yuri ne cherche
+  pas la popularité : il veut construire un règne suffisamment solide pour que
+  son nom devienne synonyme d’autorité à la ZPW.</p>
+prise_de_finition: "-"
+ville_origine: "-"
+palmares: "-"
+carriere: 2026-...
+masquer_dans_liste: false
+brouillon: false
+---
