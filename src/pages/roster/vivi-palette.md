@@ -11,7 +11,11 @@ presentation: >-
   doivent rien au hasard.</p>
 prise_de_finition: Northern Lights Bomb / Arrivederci
 ville_origine: Brooklyn, New-York
-infos: []
+infos:
+  - titre: Taille
+    valeur: 1,78 cm
+  - titre: Poids
+    valeur: 63 kg
 palmares: "-"
 carriere: 2026-...
 historique: []
