@@ -9,7 +9,7 @@ presentation: >-
   rapidement fait remarquer en obtenant des résultats inattendus contre des
   adversaires établies et veut maintenant montrer que ces performances ne
   doivent rien au hasard.</p>
-prise_de_finition: "-"
+prise_de_finition: Northern Lights Bomb / Arrivederci
 ville_origine: Brooklyn, New-York
 infos: []
 palmares: "-"
