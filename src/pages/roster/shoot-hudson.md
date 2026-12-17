@@ -9,7 +9,7 @@ presentation: >-
   sein de <strong>The Nation</strong>, il s’est rapidement imposé comme l’un des
   piliers du groupe et cherche désormais à étendre son influence en recrutant de
   nouveaux alliés.</p>
-prise_de_finition: "-"
+prise_de_finition: Attitude Adjustment Pliedriver / Titanium Punch
 ville_origine: "-"
 infos: []
 palmares: "-"
