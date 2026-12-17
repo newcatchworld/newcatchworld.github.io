@@ -8,7 +8,7 @@ presentation: >-
   presque enfantin avec une brutalité inquiétante. Son apparence colorée
   contraste avec une violence qui fait de lui l’élément le plus difficile à
   contrôler du trio.</p>
-prise_de_finition: "-"
+prise_de_finition: Whoopie Cushion
 ville_origine: Omaha, Nebraska
 infos:
   - titre: Taille
