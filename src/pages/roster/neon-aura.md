@@ -8,7 +8,7 @@ presentation: >-
   cherche constamment à créer des mouvements inattendus et à maintenir ses
   adversaires sous pression. Sa présence colorée cache pourtant une compétitrice
   extrêmement sérieuse.</p>
-prise_de_finition: "-"
+prise_de_finition: Snap DDT / Litasault
 ville_origine: Providence, Rhode Island
 infos:
   - titre: Taille
