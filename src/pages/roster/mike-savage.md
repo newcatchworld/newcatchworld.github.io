@@ -7,7 +7,7 @@ presentation: >-
   son style autour de la puissance et de l’intimidation. Il ne cherche pas à
   séduire le public : son objectif est simplement de laisser chaque adversaire
   dans un état pire que celui dans lequel il l’a trouvé.</p>
-prise_de_finition: "-"
+prise_de_finition: Cross Rhodes
 ville_origine: Blackpool, Angleterre
 infos: []
 palmares: "-"
