@@ -10,8 +10,12 @@ presentation: >-
   difficile à lire et l’un des visages appelés à construire l’identité de la
   ZPW.</p>
 prise_de_finition: Mexican Destroyer / Canadian Destroyer
-ville_origine: "-"
-infos: []
+ville_origine: Tijuana, Mexique
+infos:
+  - titre: Taille
+    valeur: 1,88 cm
+  - titre: Poids
+    valeur: 109 kg
 palmares: "-"
 carriere: 2026-...
 historique: []
