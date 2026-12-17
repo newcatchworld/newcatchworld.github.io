@@ -9,7 +9,7 @@ presentation: >-
   combattre, méthodique et agressive, en fait un adversaire particulièrement
   difficile à lire et l’un des visages appelés à construire l’identité de la
   ZPW.</p>
-prise_de_finition: "-"
+prise_de_finition: Mexican Destroyer / Canadian Destroyer
 ville_origine: "-"
 infos: []
 palmares: "-"
