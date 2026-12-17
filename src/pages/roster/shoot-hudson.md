@@ -10,8 +10,12 @@ presentation: >-
   piliers du groupe et cherche désormais à étendre son influence en recrutant de
   nouveaux alliés.</p>
 prise_de_finition: Attitude Adjustment Pliedriver / Titanium Punch
-ville_origine: "-"
-infos: []
+ville_origine: Tacoma, Washington
+infos:
+  - titre: Taille
+    valeur: 1,92 cm
+  - titre: Poids
+    valeur: 109 kg
 palmares: "-"
 carriere: 2026-...
 historique: []
