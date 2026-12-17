@@ -7,7 +7,7 @@ presentation: >-
   Puissant, imprévisible et extrêmement agressif, il transforme chaque match en
   affrontement physique. Sous son masque de clown se cache un compétiteur qui
   semble prendre autant de plaisir à faire peur qu’à gagner.</p>
-prise_de_finition: "-"
+prise_de_finition: Spinning Back Elbow / Omega Driver
 ville_origine: Le Côté Obscur
 infos:
   - titre: Taille
