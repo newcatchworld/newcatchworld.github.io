@@ -18,6 +18,7 @@ sections:
           - entete: true
             lignes:
               - N° | Matchs | Stipulations
+              - " 1 | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
               - " | Granpita vs. Darth (c) | Ladder Match pour le NCW World Championship"
               - " | The Nation (Aric Diamond & Shoot Hudson) vs. The Anarchists (Azazyel & Bonono) (c) | Tag Team Match pour les NCW World Tag Team Championship"
               - " | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour les Inaugural NCW Women's World Tag Team Championship"
@@ -27,7 +28,6 @@ sections:
               - " | Sora Knight vs. Terry Shockey | Iron League Tournament Match"
               - " | Tyler Cole vs. Zack vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
               - " | Zack vs. Tyler Cole vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
-              - " | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
               - " | Natalia Suliega vs. Jackie Young | Match Simple"
               - " | Belle Ramsland vs. Aphrodite (c) | Match Simple pour le Diamond Women's Championship"
               - " | Niles Pratt vs. Rider ou Dan (c) | Match Simple pour le National Championship"
