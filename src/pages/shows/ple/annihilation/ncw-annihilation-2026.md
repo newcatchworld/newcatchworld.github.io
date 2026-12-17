@@ -26,6 +26,7 @@ sections:
               - " | 0lys vs. Fraga Rousakis | Iron League Tournament Match"
               - " | Sora Knight vs. Terry Shockey | Iron League Tournament Match"
               - " | Tyler Cole vs. Zack vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
+              - " | Zack vs. Tyler Cole vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
             _block: tableau
         espace: false
 ordre: 10
