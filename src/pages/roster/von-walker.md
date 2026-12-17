@@ -11,7 +11,11 @@ presentation: >-
   ascension.</p>
 prise_de_finition: Steiner Screwdriver / Omega Driver
 ville_origine: Toronto, Ontario, Canada
-infos: []
+infos:
+  - titre: Taille
+    valeur: 1,93 cm
+  - titre: Poids
+    valeur: 106 kg
 palmares: "-"
 carriere: 2026-...
 historique: []
