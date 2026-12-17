@@ -4,24 +4,17 @@ genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uefih.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_2240215.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWZpaC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.DY4XeINo8qsTMoUoZlkrZ0utj_NSTP9kmZDGbrH6EtE
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmvenmz-adde0f27-c84d-4bb3-8d4a-eb61e27d411d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12ZW5tei1hZGRlMGYyNy1jODRkLTRiYjMtOGQ0YS1lYjYxZTI3ZDQxMWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.g9O8q-HEM5u2JYRMxFFdW3I8ZaI5ABvJ1vaQfCYzJ3Q
+presentation: >-
+  <p>Fier chevalier du Yavaland, Sora Knight est loyal et intrépide. Avec une
+  épée imaginaire dans une main et une stratégie bien rodée dans l’autre, il
+  combat pour l’honneur et la gloire de son royaume.</p>
 surnom: The Celestial Warrior
 prise_de_finition: Dragon Sleeper
 ville_origine: "-"
 infos: []
-palmares: "Ring World Champion : 1 Fois"
+palmares: "NCW World Champion : 1 Fois"
 carriere: 2024-...
-biographie: >-
-  <p>Fier chevalier du Yavaland, Sora Knight est loyal et intrépide. Avec une
-  épée imaginaire dans une main et une stratégie bien rodée dans l’autre, il
-  combat pour l’honneur et la gloire de son royaume.</p>
-
-  <p>- A participé à plusieurs matchs par équipe avec Rider, montrant une grande
-  alchimie.</p>
-
-  <p>- A rivalisé avec Les Devil’s Warriors dans des affrontements intenses.</p>
-
-  <p>- S’est démarqué par sa résilience et son esprit combatif dans des matchs
-  physiques.</p>
+biographie: <p></p>
 historique: []
 sections:
   - titre: Ring World Champion et perte du titre (2025)
