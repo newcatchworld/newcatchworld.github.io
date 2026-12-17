@@ -20,7 +20,7 @@ sections:
               - N° | Matchs | Stipulations
               - " Kickoff | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
               - " Kickoff | Natalia Suliega vs. Jackie Young | Match Simple"
-              - " Kickoff | Niles Pratt vs. Rider ou Dan (c) | Match Simple pour le National Championship"
+              - " Kickoff | Niles Pratt vs. Dan (c) | Match Simple pour le National Championship"
               - >-
                 Kickoff | Belle Ramsland vs. Aphrodite (c) | Match Simple pour
                 le Diamond Women's Championship
