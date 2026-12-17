@@ -2,6 +2,15 @@
 title: Grant Murphy
 genre: homme
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/ue407.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdWU0MDcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.KYi_ZtAo2p29kzqXwU8gKzuoq_ee3-OwCs_ZJhG63tA
+presentation: >-
+  <p>Grant Murphy est un combattant expérimenté dont la puissance physique
+  s’accompagne d’un tempérament particulièrement fier. Convaincu que le respect
+  se gagne uniquement par les résultats, il n’hésite jamais à répondre à un
+  défi, même lorsqu’il doit pour cela provoquer directement ses adversaires. Aux
+  côtés de Yuri Bolek au sein d’<strong>Iron Dominion</strong>, Murphy forme un
+  duo construit autour de la force, de la discipline et d’une volonté commune
+  d’imposer leur domination. Pour Grant, chaque victoire représente une preuve
+  supplémentaire qu’il appartient au sommet.</p>
 prise_de_finition: The Stomp
 ville_origine: Las Vegas, Nevada, États-Unis
 infos:
