@@ -23,6 +23,9 @@ sections:
               - " | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour les Inaugural NCW Women's World Tag Team Championship"
               - " | Yavanah vs. Lilian Kennedy | Match simple pour le NCW Women's World Championship"
               - " | Les Petits Gigolos (Duc Geosta & Sundae) vs. The Ministry (Damian Graves & Luscious) (c) | Tag Team Match pour les NCW Diamond Tag Team Championship"
+              - " | 0lys vs. Fraga Rousakis | Iron League Tournament Match"
+              - " | Sora Knight vs. Terry Shockey | Iron League Tournament Match"
+              - " | Tyler Cole vs. Zack vs. Djow (c) | 3-Way Match pour le NCW Television Championship"
             _block: tableau
         espace: false
 ordre: 10
