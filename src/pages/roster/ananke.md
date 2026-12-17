@@ -2,9 +2,20 @@
 title: Ananke
 genre: homme
 show: uprising
+banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uefgf.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_2069792.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWZnZi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.48YzPHv3P3yE7g_iW4n5zialrJyHCL1jga3-r3SrIvg
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-52819b85-8d0d-4266-8e9f-44ddc5d11f57.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My01MjgxOWI4NS04ZDBkLTQyNjYtOGU5Zi00NGRkYzVkMTFmNTcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.HasWHLMZIxq8pHKuPlSUPXNyUmXU01qs4ujvMkFWEPo
 prise_de_finition: Psycho Trap
+ville_origine: "-"
+infos: []
+palmares: "National Champion : 2 Fois"
 carriere: 2026-...
-palmares: 'National Champion : 2 Fois'
-biographie: <p>Mystérieux et calculateur, Ananke impose un style méthodique et violent. Sa présence glaciale et son approche stratégique en font un adversaire imprévisible. Il ne parle pas beaucoup, mais ses actions dans le ring parlent pour lui.</p>
+biographie: >-
+  <p>Mystérieux et calculateur, Ananke impose un style méthodique et violent. Sa
+  présence glaciale et son approche stratégique en font un adversaire
+  imprévisible. Il ne parle pas beaucoup, mais ses actions dans le ring parlent
+  pour lui.</p>
+historique: []
+sections: []
+masquer_dans_liste: false
+brouillon: false
 ---
