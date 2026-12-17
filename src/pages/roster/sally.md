@@ -7,7 +7,7 @@ presentation: >-
   tempérament une fois la cloche sonnée. Persévérante et travailleuse, elle
   cherche à progresser sans raccourci et veut prouver qu’une détermination
   constante peut finir par renverser les favorites les mieux établies.</p>
-prise_de_finition: "-"
+prise_de_finition: Heart Breaker / Diving Moonsault
 ville_origine: Allemagne
 infos: []
 palmares: "-"
