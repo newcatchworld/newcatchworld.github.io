@@ -5,7 +5,6 @@ description: >-
   L'Iron League, le tournoi de la NCW : classements des divisions, programme et
   résultats.
 title: Iron League
-banniere: /medias/Logo métallique 3D Iron League.png
 banniere_adresse: ""
 a_propos_titre: À propos de l'Iron League
 a_propos: >-
