@@ -2,7 +2,7 @@
 title: Koyuki Arai
 genre: femme
 show: uprising
-photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-916b42ad-c5bb-45b6-bd12-5730bb2ef662.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC05MTZiNDJhZC1jNWJiLTQ1YjYtYmQxMi01NzMwYmIyZWY2NjIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.rXyAnH7OaCq0SBqrXiYRtFdZAW5OefjwkqKTVl4Tjh4
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uo1ka.png/v1/fill/w_856,h_933,q_70,strp/koyuki_arai_ncw_women_s_world_tag_team_champion_by_thetitorup_dnjkcc4-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdW8xa2EucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.xix22kmOfzcvf7Uiql-bLf1P6zDKkS_xk-5kBNWYrT0
 presentation: >-
   <p>Koyuki Arai est la précision de <strong>TYPE AV</strong>. Plus méthodique
   que Kayleigh Von, elle combine discipline, vitesse et intelligence de ring.
@@ -16,8 +16,7 @@ infos:
     valeur: 1,65 cm
   - titre: Poids
     valeur: 49 kg
-palmares: |-
-  NCW Women's World Tag Team Champion : 1 Fois
+palmares: "NCW Women's World Tag Team Champion : 1 Fois"
 carriere: 2026-...
 ceinture_image: /medias/images/dnhcrzn-de567016-b65b-40a4-8b95-1cbb2d631415.png
 ceinture_lien: /pages/championships/ncw-women-s-world-tag-team-championship.html
