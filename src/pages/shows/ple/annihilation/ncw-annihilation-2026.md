@@ -18,11 +18,11 @@ sections:
           - entete: true
             lignes:
               - N° | Matchs | Stipulations
-              - " Kickoff | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
-              - " Kickoff | Natalia Suliega vs. Jackie Young | Match Simple"
-              - " Kickoff | Niles Pratt vs. Dan (c) | Match Simple pour le National Championship"
+              - " Kickoff | Pector | 8-Man Battle Royale for the #1 Contender NCW World Champioonship Match at Uprising New Year's Revolution"
+              - " Kickoff | Natalia Suliega def. Jackie Young | Match Simple"
+              - " Kickoff | Dan (c) def. Niles Pratt | Match Simple pour le National Championship"
               - >-
-                Kickoff | Belle Ramsland vs. Aphrodite (c) | Match Simple pour
+                Kickoff | Aphrodite (c) def. Belle Ramsland | Match Simple pour
                 le Diamond Women's Championship
               - >-
                 1 | Zack vs. Tyler Cole vs. Djow (c) | 3-Way Match pour le NCW
