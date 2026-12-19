@@ -1,0 +1,87 @@
+---
+layout: base.njk
+---
+{# Iron League : grande image, présentation + programme, tableaux des divisions (calculés depuis les pages de résultats) #}
+{% set ligue = divisions | ironLeague(points) %}
+{% set grandeImage = banniere or banniere_adresse %}
+{% macro dateFr(d) %}{% if d %}{% set x = d.split("-") %}{{ x[2] | int }}/{{ x[1] }}/{{ x[0] }}{% endif %}{% endmacro %}
+
+{% if grandeImage %}
+<div class="fiche-hero il-hero">
+  <img src="{{ grandeImage }}" alt="{{ title }}">
+</div>
+{% endif %}
+
+<div class="view il">
+  <div class="container">
+    {% if not grandeImage %}<h1 class="roster-titre">{{ title }}</h1>{% endif %}
+
+    <div class="il-infos">
+      <section>
+        <h2 class="il-entete">{{ a_propos_titre or "À propos" }}</h2>
+        <div class="il-texte">{{ a_propos | safe }}</div>
+      </section>
+      <section>
+        <h2 class="il-entete">{{ programme_titre or "Programme" }}</h2>
+        <div class="il-programme">
+          {% if programme %}{{ programme | safe }}{% endif %}
+          {# matchs déjà disputés, regroupés par show #}
+          {% set showPrec = "" %}
+          {% for m in ligue.matchs %}
+            {% set cle = m.show + m.date %}
+            {% if cle != showPrec %}{% if not loop.first %}</p>{% endif %}<p><strong>{{ m.show | title }} – {{ dateFr(m.date) }}</strong>{% set showPrec = cle %}{% endif %}
+            <br>{% if m.nul %}{{ m.gagnant }} et {{ m.perdant }} : match nul{% else %}{{ m.gagnant }} def. {{ m.perdant }}{% endif %}
+            {% if loop.last %}</p>{% endif %}
+          {% endfor %}
+          {# matchs annoncés sur les prochains évènements #}
+          {% for e in collections.contenu | evenementsAVenir(50) %}
+            {% set annonces = [] %}
+            {% for mt in e.data.matchs or [] %}{% if "iron league" in ((mt.stipulation or "") + " " + (mt.titre_ceinture or "")) | lower %}{% set annonces = (annonces.push(mt.titre), annonces) %}{% endif %}{% endfor %}
+            {% if annonces.length %}
+            <p class="il-a-venir"><strong><a href="{{ e.url }}">{{ e.data.title }}</a> – {{ dateFr((e.data.date | string).slice(0,10)) }}</strong>
+              {% for t in annonces %}<br>{{ t }}{% endfor %}</p>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+
+    <div class="il-tableaux">
+      {% for t in ligue.tableaux %}
+      <section class="il-division il-{{ t.couleur }}">
+        <h2 class="il-division-nom"><span>Iron League</span>{{ t.nom }}</h2>
+        <div class="il-defile">
+        <table class="il-grille">
+          <thead>
+            <tr><th></th><th></th>
+              {% for m in t.membres %}<th class="il-col">{{ m }}</th>{% endfor %}
+              <th class="il-score-titre">Score</th></tr>
+          </thead>
+          <tbody>
+            {% for l in t.lignes %}
+            {% set f = collections.contenu | ficheParNom(l.nom) %}
+            <tr{% if l.enTete %} class="il-tete"{% endif %}>
+              <th class="il-lettre">{{ l.lettre }}</th>
+              <th class="il-nom">
+                {% if f %}<a href="{{ f.url }}">{% endif %}
+                <span class="il-photo">{% if f and f.data.photo %}<img src="{{ f.data.photo }}" alt="" loading="lazy">{% endif %}</span>
+                <span>{{ l.nom }}</span>
+                {% if f %}</a>{% endif %}
+              </th>
+              {% for c in l.cellules %}
+              <td class="il-c il-{{ c.type }}">{% if c.points !== undefined %}{{ c.points }}{% endif %}</td>
+              {% endfor %}
+              <td class="il-score">{{ l.score }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        </div>
+      </section>
+      {% endfor %}
+    </div>
+    <p class="il-legende">Victoire : 3 points · Match nul : 1 point · Défaite : 0 point. Une case vide = match pas encore disputé.</p>
+
+    {{ content | safe }}
+  </div>
+</div>

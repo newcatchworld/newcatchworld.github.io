@@ -27,9 +27,9 @@
       "sous_menu": []
     },
     {
-      "texte": "MyNCW",
-      "lien": "https://www.patreon.com/cw/myncw",
-      "rubrique": "",
+      "texte": "Iron League",
+      "lien": "/pages/iron-league.html",
+      "rubrique": "/pages/iron-league",
       "sous_menu": []
     }
   ],

@@ -1,4 +1,5 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { ironLeague } from "./lib/iron-league.js";
 
 // URL d'une page à partir de son fichier : src/pages/roster/jason-x.md -> /pages/roster/jason-x.html
 function urlFromInput(inputPath) {
@@ -164,6 +165,11 @@ export default function (eleventyConfig) {
       .filter((p) => p.url.startsWith("/agenda/") && p.url !== "/agenda/" && !p.data.brouillon && !estPasse(p.data.date))
       .sort((a, b) => dateKey(a.data.date).localeCompare(dateKey(b.data.date)));
     return nombre ? l.slice(0, nombre) : l;
+  });
+  eleventyConfig.addFilter("ironLeague", (divisions, points) => ironLeague(divisions, points));
+  eleventyConfig.addFilter("ficheParNom", (collection, nom) => {
+    const n = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[“”"'’]/g, "").trim().toLowerCase();
+    return (collection || []).find((p) => p.inputPath.replace(/\\/g, "/").includes("/roster/") && n(p.data.title) === n(nom));
   });
   eleventyConfig.addFilter("isArray", (v) => Array.isArray(v));
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));

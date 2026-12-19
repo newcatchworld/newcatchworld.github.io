@@ -511,6 +511,7 @@ content:
     icon: Folder01
     type: collection
     path: src/pages
+    exclude: [iron-league.md]
     filename: "{primary}.md"
     create:
       label: Nouvelle page
@@ -541,6 +542,54 @@ content:
         label: Description pour Google (facultatif)
         type: text
 
+  - name: iron-league
+    label: Iron League
+    type: file
+    path: src/pages/iron-league.md
+    fields:
+      - name: title
+        label: Titre
+        type: string
+      - name: banniere
+        label: Grande image en haut (format 1920x1080, envoyée depuis votre ordinateur)
+        type: image
+        options:
+          path: images
+      - name: banniere_adresse
+        label: OU adresse de la grande image en ligne (DeviantArt…)
+        type: string
+      - name: a_propos_titre
+        label: Titre du cadre de présentation
+        type: string
+      - name: a_propos
+        label: Présentation du tournoi
+        type: rich-text
+      - name: programme_titre
+        label: Titre du cadre programme
+        type: string
+      - name: programme
+        label: Texte en plus au-dessus du programme (facultatif, les matchs s'ajoutent tout seuls)
+        type: rich-text
+      - name: divisions
+        label: Divisions (les scores se calculent tout seuls à partir des pages de résultats)
+        type: object
+        list: true
+        fields:
+          - name: nom
+            label: Nom de la division
+            type: string
+            required: true
+          - name: couleur
+            label: Couleur
+            type: select
+            options:
+              values:
+                - { value: or, label: Or }
+                - { value: acier, label: Acier (bleu) }
+          - name: membres
+            label: Participants (le nom exact de leur fiche)
+            type: string
+            list: true
   - name: accueil
     label: Page d'accueil
     icon: Home01
