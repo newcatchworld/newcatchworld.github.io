@@ -35,9 +35,9 @@ sections:
                 largeur: 200
                 description: NCW SummerBreak 2026 Logo
             _block: images
-          - texte: >-
+          - texte: >
               <p class="text-center"><a class="btn btn-light mx-3 btn-ncw"
-              href="/pages/shows/ple/ncw-supreme-confrontation/ncw-supreme-confrontation-2026.html">Résultats</a></p>
+              href="https://newcatchworld.github.io/pages/shows/ple/annihilation/ncw-annihilation-2026.html">Résultats</a></p>
             _block: texte
         largeur: 33
         espace: false
