@@ -25,27 +25,29 @@ sections:
                 Kickoff | Aphrodite (c) def. Belle Ramsland | Match Simple pour
                 le Diamond Women's Championship
               - >-
-                1 | Zack vs. Tyler Cole vs. Djow (c) | 3-Way Match pour le NCW
+                1 | Djow (c) def. Zack et Tyler Cole | 3-Way Match pour le NCW
                 Television Championship
-              - 2 | 0lys vs. Fraga Rousakis | Iron League Tournament Match
+              - 2 | Fraga Rousakis def. 0lys | Iron League Tournament Match
               - >-
-                3 | The Nation (Aric Diamond & Shoot Hudson) vs. The Anarchists
+                3 | The Nation (Aric Diamond & Shoot Hudson) def. The Anarchists
                 (Azazyel & Bonono) (c) | Tag Team Match pour les NCW World Tag
                 Team Championship
-              - 4 | Sora Knight vs. Terry Shockey | Iron League Tournament Match
               - >-
-                5 | Les Petits Gigolos (Duc Geosta & Sundae) vs. The Ministry
-                (Damian Graves & Luscious) (c) | Tag Team Match pour les NCW
+                4 | Sora Knight def. Terry Shockey | Iron League Tournament
+                Match
+              - >-
+                5 | The Ministry (Damian Graves & Luscious) (c) def. Les Petits
+                Gigolos (Duc Geosta & Sundae) | Tag Team Match pour les NCW
                 Diamond Tag Team Championship
               - >-
-                6 | Type AV (Koyuki Arai & Kayleigh Von) vs. The Obsession
-                (Naksyh & Queen Hope) | Falls Count Anywhere Tag Team Match pour
-                les Inaugural NCW Women's World Tag Team Championship
+                6 | Type AV (Koyuki Arai & Kayleigh Von) def. The Obsession
+                (Naksyh & Queen Hope) | Extreme Rules Tag Team Match pour les
+                Inaugural NCW Women's World Tag Team Championship
               - >-
-                7 | Yavanah vs. Lilian Kennedy | Match simple pour le NCW
+                7 | Yavanah def. Lilian Kennedy (c) | Match simple pour le NCW
                 Women's World Championship
               - >-
-                8 | Granpita vs. Darth (c) | Ladder Match pour le NCW World
+                8 | Darth (c) def. Granpita | Ladder Match pour le NCW World
                 Championship
             _block: tableau
         espace: false
