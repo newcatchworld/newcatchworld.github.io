@@ -568,8 +568,25 @@ content:
         label: Titre du cadre programme
         type: string
       - name: programme
-        label: Texte en plus au-dessus du programme (facultatif, les matchs s'ajoutent tout seuls)
+        label: Texte en plus au-dessus du programme (facultatif)
         type: rich-text
+      - name: programme_matchs
+        label: Matchs à venir (ils disparaissent tout seuls une fois la date passée ou le résultat publié)
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: Show
+            type: string
+          - name: date
+            label: Date
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: match
+            label: Match
+            type: string
+            required: true
       - name: divisions
         label: Divisions (les scores se calculent tout seuls à partir des pages de résultats)
         type: object

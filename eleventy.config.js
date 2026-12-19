@@ -167,6 +167,38 @@ export default function (eleventyConfig) {
     return nombre ? l.slice(0, nombre) : l;
   });
   eleventyConfig.addFilter("ironLeague", (divisions, points) => ironLeague(divisions, points));
+  // Programme de l'Iron League : matchs à venir (liste du CMS + matchs "Iron League" des prochains évènements), sans ceux déjà disputés
+  eleventyConfig.addFilter("programmeIronLeague", (manuels, collection, joues) => {
+    const n = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const jour = aujourdhui();
+    const evenements = (collection || []).filter((p) => p.inputPath.replace(/\\/g, "/").includes("/agenda/") && p.data.date);
+    const evtDuJour = (d) => evenements.find((e) => dateKey(e.data.date).slice(0, 10) === d);
+    const items = [];
+    for (const m of manuels || []) {
+      if (!m || !m.match) continue;
+      const d = dateKey(m.date).slice(0, 10);
+      items.push({ date: d, show: m.show || evtDuJour(d)?.data.title || "", match: m.match, url: evtDuJour(d)?.url });
+    }
+    for (const e of evenements) {
+      for (const mt of e.data.matchs || []) {
+        if (/iron\s*league/i.test((mt.stipulation || "") + " " + (mt.titre_ceinture || "")) && mt.titre)
+          items.push({ date: dateKey(e.data.date).slice(0, 10), show: e.data.title, match: mt.titre, url: e.url });
+      }
+    }
+    const dejaJoue = (txt) => (joues || []).some((j) => n(txt).includes(n(j.gagnant)) && n(txt).includes(n(j.perdant)));
+    const vus = new Set();
+    const restants = items
+      .filter((i) => i.date && i.date >= jour && !dejaJoue(i.match))
+      .filter((i) => { const k = i.date + n(i.match); if (vus.has(k)) return false; vus.add(k); return true; })
+      .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+    const groupes = [];
+    for (const i of restants) {
+      let g = groupes.find((x) => x.date === i.date && n(x.show) === n(i.show));
+      if (!g) groupes.push((g = { date: i.date, show: i.show, url: i.url, matchs: [] }));
+      g.matchs.push(i.match);
+    }
+    return groupes;
+  });
   eleventyConfig.addFilter("ficheParNom", (collection, nom) => {
     const n = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[“”"'’]/g, "").trim().toLowerCase();
     return (collection || []).find((p) => p.inputPath.replace(/\\/g, "/").includes("/roster/") && n(p.data.title) === n(nom));

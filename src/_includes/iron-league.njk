@@ -25,22 +25,12 @@ layout: base.njk
         <h2 class="il-entete">{{ programme_titre or "Programme" }}</h2>
         <div class="il-programme">
           {% if programme %}{{ programme | safe }}{% endif %}
-          {# matchs déjà disputés, regroupés par show #}
-          {% set showPrec = "" %}
-          {% for m in ligue.matchs %}
-            {% set cle = m.show + m.date %}
-            {% if cle != showPrec %}{% if not loop.first %}</p>{% endif %}<p><strong>{{ m.show | title }} – {{ dateFr(m.date) }}</strong>{% set showPrec = cle %}{% endif %}
-            <br>{% if m.nul %}{{ m.gagnant }} et {{ m.perdant }} : match nul{% else %}{{ m.gagnant }} def. {{ m.perdant }}{% endif %}
-            {% if loop.last %}</p>{% endif %}
-          {% endfor %}
-          {# matchs annoncés sur les prochains évènements #}
-          {% for e in collections.contenu | evenementsAVenir(50) %}
-            {% set annonces = [] %}
-            {% for mt in e.data.matchs or [] %}{% if "iron league" in ((mt.stipulation or "") + " " + (mt.titre_ceinture or "")) | lower %}{% set annonces = (annonces.push(mt.titre), annonces) %}{% endif %}{% endfor %}
-            {% if annonces.length %}
-            <p class="il-a-venir"><strong><a href="{{ e.url }}">{{ e.data.title }}</a> – {{ dateFr((e.data.date | string).slice(0,10)) }}</strong>
-              {% for t in annonces %}<br>{{ t }}{% endfor %}</p>
-            {% endif %}
+          {% set aVenir = programme_matchs | programmeIronLeague(collections.contenu, ligue.matchs) %}
+          {% for g in aVenir %}
+          <p><strong>{% if g.url %}<a href="{{ g.url }}">{{ g.show }}</a>{% else %}{{ g.show }}{% endif %} – {{ dateFr(g.date) }}</strong>
+            {% for t in g.matchs %}<br>{{ t }}{% endfor %}</p>
+          {% else %}
+          <p>Les prochains matchs seront annoncés bientôt.</p>
           {% endfor %}
         </div>
       </section>
