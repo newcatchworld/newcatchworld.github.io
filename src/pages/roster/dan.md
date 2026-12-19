@@ -8,8 +8,9 @@ presentation: >-
   <p>Dan est un athlète complet. Ancien leader des Devil’s Warriors, il combine
   puissance brute et stratégie pour dominer ses adversaires. Figure emblématique
   de Catch Attack grâce à ses règnes historiques.</p>
+surnom: The Champ
 prise_de_finition: Pedigree
-ville_origine: "-"
+ville_origine: ""
 infos:
   - titre: Pays Natal
     valeur: Belgique
