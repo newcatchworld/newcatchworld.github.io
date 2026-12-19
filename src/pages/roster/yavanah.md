@@ -3,7 +3,7 @@ title: Yavanah
 genre: femme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uegpi.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_4787033.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWdwaS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.so_730o1qAryVCeOaenNEiw8O4dPqF2gl_IEg-QBWmk
-photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dn8yrit-b241e98a-8e74-4d4a-a48c-395eab58eec5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG44eXJpdC1iMjQxZTk4YS04ZTc0LTRkNGEtYTQ4Yy0zOTVlYWI1OGVlYzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._q_XwzZIjO2kYemsJ3DvwKZlaYVNqppDeFvdOZSXuHs
+photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uo1g9.png/v1/fill/w_856,h_933,q_70,strp/yavanah_ncw_women_s_world_champion_by_thetitorup_dnjkc4r-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdW8xZzkucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.9C3hUX5vJdhMEo9KsynUTSdlp6OFDe4BLqvjvfT950A
 prise_de_finition: Figure 8 Leglock / Natural Selection
 ville_origine: Montréal, Canada
 infos: []
@@ -16,15 +16,15 @@ carriere: 2024-2026, 2026-...
 twitch: https://www.twitch.tv/yavanah__
 youtube: https://www.youtube.com/@yyavanah
 instagram: https://www.instagram.com/yavanah__/
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u7c8b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdTdjOGIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.EhR5Ne_av5cC0-NfiMcNf79tpXIWRrrYIFdy7DtNGzA
+ceinture_lien: /pages/championships/ring-women-s-championship.html
+ceinture_nom: Women's Championship
+ordre_champion: 20
 biographie: >-
   <p>Yavanah est une amoureuse des jeux Souls et de Zelda. Maman de deux
   adorables chats, Link et Marceline, elle est aussi connue pour sa peur intense
   des serpents et des fonds marins. Une guerrière élégante avec une touche de
   mystère. A enfin obtenu son partenariat Twitch en Janvier 2025.&nbsp;</p>
-ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u7c8b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdTdjOGIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.EhR5Ne_av5cC0-NfiMcNf79tpXIWRrrYIFdy7DtNGzA
-ceinture_lien: /pages/championships/ring-women-s-championship.html
-ceinture_nom: Women's Championship
-ordre_champion: 20
 historique: []
 sections:
   - titre: Heel Turn et Rivalité avec Just Emy (2025)
