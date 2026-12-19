@@ -12,6 +12,15 @@ sections:
                 description: NCW Women's World Tag Team Championship
             _block: images
         espace: false
+  - titre: Historique des règnes
+    colonnes:
+      - blocs:
+          - entete: true
+            lignes:
+              - "# | Championnes | Règne | Date de début | Évènement | Durée (en jours)"
+              - "**1** | Type AV (Koyuki Arai & Kayleigh Von) | 1 | 19 Décembre 2026 | Annihilation | Actuel"
+            _block: tableau
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

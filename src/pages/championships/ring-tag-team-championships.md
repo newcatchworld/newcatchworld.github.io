@@ -19,8 +19,11 @@ sections:
                 # | Champions | Règne | Date de début | Évènement | Durée (en
                 jours)
               - >-
+                **10** | The Nation (Aric Diamond & Shoot Hudson) | 1 | 19
+                Décembre 2026 | Annihilation | Actuel
+              - >-
                 **9** | The Anarchists (Azazyel & Bonono) | 4 | 28 Novembre 2026
-                | Supreme Confrontation | Actuel
+                | Supreme Confrontation | 21
               - >-
                 **8** | Les Loubards (Granpita & Rider) | 1 | 27 Août 2026 |
                 Uprising : Rising Fall | 93

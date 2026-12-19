@@ -18,7 +18,8 @@ sections:
               - >-
                 # | Championne | Règne | Date de Début | Évènement | Durée (en
                 jours)
-              - 16 | Lilian Kennedy | 2 | 19 Novembre 2026 | Uprising | Actuel
+              - 17 | Yavanah | 3 | 19 Décembre 2026 | Annihilation | Actuel
+              - 16 | Lilian Kennedy | 2 | 19 Novembre 2026 | Uprising | 30
               - 15 | Riley Blackwell | 1 | 14 Novembre 2026 | Shock Wave | 5
               - 14 | Lilian Kennedy | 1 | 8 Octobre 2026 | Uprising | 37
               - 13 | Amber Weaver | 1 | 2 Août 2026 | SummerBreak | 67

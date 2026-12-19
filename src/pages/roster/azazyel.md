@@ -10,10 +10,6 @@ infos: []
 palmares: "Ring Tag Team Champion : 4 Fois"
 carriere: 2024-...
 twitch: https://www.twitch.tv/azazyel_17
-ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
-ceinture_lien: /pages/championships/ring-tag-team-championships.html
-ceinture_nom: Elgato studio 2026 06 29 12 42 52
-ordre_champion: 50
 biographie: >-
   <p>Mystérieux et imprévisible, Azazyel est un solitaire qui frappe fort et
   sans prévenir. Sa fascination pour les ténèbres le rend aussi captivant

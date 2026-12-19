@@ -16,8 +16,13 @@ infos:
     valeur: 1,92 cm
   - titre: Poids
     valeur: 109 kg
-palmares: "-"
+palmares: |-
+  NCW World Tag Team Champion : 1 Fois
 carriere: 2026-...
+ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
+ceinture_lien: /pages/championships/ring-tag-team-championships.html
+ceinture_nom: NCW World Tag Team Championship
+ordre_champion: 60
 historique: []
 sections: []
 masquer_dans_liste: false

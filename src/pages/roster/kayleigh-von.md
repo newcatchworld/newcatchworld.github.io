@@ -16,8 +16,13 @@ infos:
     valeur: 1,55 cm
   - titre: Poids
     valeur: 45 kg
-palmares: "-"
+palmares: |-
+  NCW Women's World Tag Team Champion : 1 Fois
 carriere: 2026-...
+ceinture_image: /medias/images/dnhcrzn-de567016-b65b-40a4-8b95-1cbb2d631415.png
+ceinture_lien: /pages/championships/ncw-women-s-world-tag-team-championship.html
+ceinture_nom: NCW Women's World Tag Team Championship
+ordre_champion: 140
 historique: []
 sections: []
 masquer_dans_liste: false

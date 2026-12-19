@@ -8,10 +8,6 @@ ville_origine: Indiana, États-Unis
 infos: []
 palmares: "NCW Women's Champion : 2 Fois"
 carriere: 2026-...
-ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u7c8b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdTdjOGIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.EhR5Ne_av5cC0-NfiMcNf79tpXIWRrrYIFdy7DtNGzA
-ceinture_lien: /pages/championships/ring-women-s-championship.html
-ceinture_nom: Women's Championship
-ordre_champion: 20
 biographie: >-
   <p>Originaire de l’Indiana, Lilian Kennedy possède une aura dérangeante et un
   style imprévisible. Son mental instable la rend dangereuse dans n’importe

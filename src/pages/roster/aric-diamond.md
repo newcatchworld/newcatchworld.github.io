@@ -10,7 +10,8 @@ infos:
     valeur: 1,78 cm
   - titre: Poids
     valeur: 90 kg
-palmares: "-"
+palmares: |-
+  NCW World Tag Team Champion : 1 Fois
 carriere: 2026-...
 biographie: >-
   <p>Né à Long Beach, Aric Diamond a bâti sa réputation sur une certitude :
@@ -23,6 +24,10 @@ biographie: >-
   athlétique et imprévisible, Diamond utilise ses frappes pour créer une
   ouverture et terminer ses adversaires avant même qu'ils comprennent ce qui
   leur arrive.</p>
+ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
+ceinture_lien: /pages/championships/ring-tag-team-championships.html
+ceinture_nom: NCW World Tag Team Championship
+ordre_champion: 50
 historique: []
 sections: []
 masquer_dans_liste: false

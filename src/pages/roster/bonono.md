@@ -9,10 +9,6 @@ ville_origine: "-"
 infos: []
 palmares: "Ring Tag Team Champion : 4 Fois"
 carriere: 2024-...
-ceinture_image: /medias/images/elgato-studio-2026-06-29-12-42-52-.png
-ceinture_lien: /pages/championships/ring-tag-team-championships.html
-ceinture_nom: Elgato studio 2026 06 29 12 42 52
-ordre_champion: 60
 biographie: >-
   <p>Figure emblématique de l’humour et de l’audace, Bonono est un catcheur
   aussi divertissant qu’imprévisible. Sous-estimé par ses adversaires, il est
