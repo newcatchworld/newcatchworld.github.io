@@ -18,11 +18,6 @@ biographie: >-
   <p>Mystérieux et imprévisible, Azazyel est un solitaire qui frappe fort et
   sans prévenir. Sa fascination pour les ténèbres le rend aussi captivant
   qu'effrayant, ce qui lui a valu de multiples rivalités marquantes.</p>
-
-  <p>- Réputé pour sa participation à des matchs brutaux et stratégiques.</p>
-
-  <p>- Affronte John Rimbaud et Maetys dans un Triple Threat Match à
-  Revolution.</p>
 historique: []
 sections:
   - titre: Débuts en solo (2024-2025)
