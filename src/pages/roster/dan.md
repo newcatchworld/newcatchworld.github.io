@@ -4,6 +4,10 @@ genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uegmp.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_3936076.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWdtcC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.YJVAYnjGQ49lSoQyoF493fObFhN55WmO_4p9Reg-F30
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibohe-ea71fa3e-7846-4da9-9633-58a3a9685ff6.png/v1/fill/w_856,h_933,q_70,strp/dan_national_champion_by_thetitorup_dnibohe-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYm9oZS1lYTcxZmEzZS03ODQ2LTRkYTktOTYzMy01OGEzYTk2ODVmZjYucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.oRQnWDWNTK9YmTiaKabb-A8b-xE5l3U_0dmGAeT4hLA
+presentation: >-
+  <p>Dan est un athlète complet. Ancien leader des Devil’s Warriors, il combine
+  puissance brute et stratégie pour dominer ses adversaires. Figure emblématique
+  de Catch Attack grâce à ses règnes historiques.</p>
 prise_de_finition: Pedigree
 ville_origine: "-"
 infos:
@@ -18,10 +22,7 @@ ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778
 ceinture_lien: /pages/championships/national-championship.html
 ceinture_nom: National Championship
 ordre_champion: 30
-biographie: >-
-  <p>Actuel champion Ring World et National, Dan est un athlète complet. Leader
-  des Devil’s Warriors, il combine puissance brute et stratégie pour dominer ses
-  adversaires. Sa double ceinture témoigne de sa suprématie.</p>
+biographie: <p></p>
 historique: []
 sections:
   - titre: Débuts en solo (2024)
