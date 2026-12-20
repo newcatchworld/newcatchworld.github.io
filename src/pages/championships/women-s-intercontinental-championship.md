@@ -3,38 +3,58 @@ title: Women's Television Championship
 vignette_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibucu-8e44a67c-edc4-46ef-b736-9a11ca30720f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYnVjdS04ZTQ0YTY3Yy1lZGM0LTQ2ZWYtYjczNi05YTExY2EzMDcyMGYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.hVbHlg4yUL-GRxTpZBUwedMZxzU6YSkFi14rWsGbgVk
 ordre: 60
 sections:
-  - colonnes:
-      - blocs:
-          - texte: >-
-              <p class="text-center"><strong>Ancien Nom :</strong> Twitch
-              Women's Championship (2024-2026), Women's Intercontinental
-              Championship (2024)</p>
-            _block: texte
-        espace: false
-  - titre: Historique des règnes
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                # | Championne | Règne | Date de début | Évènement | Durée (en
-                jours)
-              - >-
-                **9** | Makura | 2 | 10 Octobre 2026 | Ultimate Ascension |
-                Actuel
-              - "**8** | Yoko Yamamoto | 1 | 27 Juillet 2026 | AfterShock | 75"
-              - "**Passage à la NCW**"
-              - "**7** | Lafraiseda | 3 | 25 Janvier 2026 | Revolution | 56"
-              - "**6** | Makura | 1 | 13 Décembre 2025 | Revolution | 43"
-              - >-
-                **5** | Lafraiseda | 2 | 20 Septembre 2025 | CatchFest (2025) |
-                84
-              - "**4** | Clara | 2 | 20 Septembre 2025 | CatchFest (2025) | 1"
-              - "**3** | Clara | 1 | 24 Mars 2025 | Extreme Attack | 38"
-              - "**2** | Lafraiseda | 1 | 23 Janvier 2025 | Catch Attack | 60"
-              - "**1** | Mimi | 1 | 12 Décembre 2024 | Catch Attack | 42"
-            _block: tableau
-        espace: false
+- colonnes:
+  - blocs:
+    - texte: <p class="text-center"><strong>Ancien Nom :</strong> Twitch Women's Championship (2024-2026), Women's Intercontinental Championship (2024)</p>
+      _block: texte
+    espace: false
+regnes:
+- champion: Makura
+  debut: '2026-10-10'
+  evenement: Ultimate Ascension
+  texte: Makura a remporté le Women's Television Championship pour la 2e fois lors d'Ultimate Ascension.
+- champion: Yoko Yamamoto
+  photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ko5-3367b63a-4b88-4417-a3f8-b69bdab0314f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtvNS0zMzY3YjYzYS00Yjg4LTQ0MTctYTNmOC1iNjliZGFiMDMxNGYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CTW37_rB0guGH_w9gg787wGMLNV7md0w8REG5D8DpOM
+  debut: '2026-07-27'
+  evenement: AfterShock
+  jours: 75
+  texte: Yoko Yamamoto a remporté le titre alors vacant en battant Mimi, Emilie, Kerry Watts et Madison Payne dans un Ladder Match lors d'AfterShock.
+- separateur: Passage à la NCW
+- champion: Lafraiseda
+  debut: '2026-01-25'
+  evenement: Revolution
+  jours: 56
+  texte: Lafraiseda a remporté le Women's Television Championship pour la 3e fois en battant Makura dans un No Holds Barred Match lors de Revolution.
+- champion: Makura
+  debut: '2025-12-13'
+  evenement: Revolution
+  jours: 43
+  texte: Makura a remporté le Women's Television Championship en battant Lafraiseda lors de Revolution.
+- champion: Lafraiseda
+  debut: '2025-09-20'
+  evenement: CatchFest (2025)
+  jours: 84
+  texte: Lafraiseda a remporté le Women's Television Championship pour la 2e fois en battant Clara lors de CatchFest (2025).
+- champion: Clara
+  debut: '2025-09-20'
+  evenement: CatchFest (2025)
+  jours: 1
+  texte: Clara a remporté le Women's Television Championship pour la 2e fois lors de CatchFest (2025).
+- champion: Clara
+  debut: '2025-03-24'
+  evenement: Extreme Attack
+  jours: 38
+  texte: Clara a remporté le Women's Television Championship en battant Lafraiseda dans un Extreme Rules Match lors d'Extreme Attack.
+- champion: Lafraiseda
+  debut: '2025-01-23'
+  evenement: Catch Attack
+  jours: 60
+  texte: Lafraiseda a remporté le Women's Television Championship en battant Mimi lors de Catch Attack.
+- champion: Mimi
+  debut: '2024-12-12'
+  evenement: Catch Attack
+  jours: 42
+  texte: Mimi a remporté le titre alors vacant en battant Makukat et Naksyh lors de Catch Attack.
 masquer_dans_liste: false
 brouillon: false
 ---

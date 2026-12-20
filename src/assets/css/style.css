@@ -420,3 +420,23 @@ address { color: #ddd; margin-top: 1rem; }
 .il-acier .il-tete .il-score { background: #8fc2ff !important; }
 .il-legende { color: #999; font-size: .85rem; text-align: center; margin: 18px 0 40px; }
 @media (max-width: 1000px) { .il-tableaux, .il-infos { grid-template-columns: 1fr; } }
+
+/* ===== Historique des règnes (cartes façon AEW) ===== */
+.regnes { margin: 40px 0 60px; }
+.regnes-titre { font-family: var(--police-titres); font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 800; text-transform: uppercase; color: #fff; margin: 0 0 30px; }
+.regnes-grille { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px 20px; }
+.regne-photo { aspect-ratio: 1; background: linear-gradient(180deg, #e9edf1, #fff); overflow: hidden; display: flex; }
+.regne-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; min-width: 0; }
+.regne-photo-2 img { width: 50%; }
+.regne-photo-0 { background: #111; align-items: center; justify-content: center; }
+.regne-photo .regne-ceinture { object-fit: contain; padding: 12%; }
+.regne-nom { font-family: var(--police-titres); font-size: 1.3rem; font-weight: 800; color: #fff; margin: 14px 0 6px; line-height: 1.15; }
+.regne-nom a { color: #fff; text-decoration: none; }
+.regne-nom a:hover { color: var(--orange-lien); }
+.regne-dates { color: #fff; font-family: var(--police-titres); font-size: .98rem; margin: 0 0 12px; }
+.regne-duree { color: #c9a24a; font-family: var(--police-titres); font-weight: 700; font-size: .9rem; margin: 0 0 10px; }
+.regne-texte { color: #c9a24a; font-size: .88rem; line-height: 1.5; margin: 0; }
+.regne-separateur { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; color: #999; font-family: var(--police-titres); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .9rem; }
+.regne-separateur::before, .regne-separateur::after { content: ""; flex: 1; height: 1px; background: #333; }
+@media (max-width: 1000px) { .regnes-grille { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 700px) { .regnes-grille { grid-template-columns: repeat(2, 1fr); gap: 26px 14px; } .regne-nom { font-size: 1.05rem; } }

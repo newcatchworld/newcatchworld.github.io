@@ -199,6 +199,24 @@ export default function (eleventyConfig) {
     }
     return groupes;
   });
+  // Règne : dates en français, fin = début + durée, durée en jours (règne actuel : jusqu'à aujourd'hui)
+  eleventyConfig.addFilter("infosRegne", (r) => {
+    const jourFr = (iso) => { const [a, m, j] = iso.split("-").map(Number); return `${j} ${MOIS[m - 1]} ${a}`; };
+    const debut = dateKey(r.debut).slice(0, 10);
+    const actuel = r.jours === undefined || r.jours === null || r.jours === "";
+    const ms = (iso) => Date.UTC(...iso.split("-").map((x, i) => (i === 1 ? x - 1 : +x)));
+    let jours, fin = "";
+    if (actuel) jours = Math.max(0, Math.round((ms(aujourdhui()) - ms(debut)) / 864e5));
+    else { jours = Number(r.jours); fin = new Date(ms(debut) + jours * 864e5).toISOString().slice(0, 10); }
+    const nom = String(r.champion || "");
+    const p = nom.match(/^(.*?)\s*\((.*)\)\s*$/);
+    const membres = p ? p[2].split(/\s*(?:&|,|\bet\b)\s*/).map((x) => x.trim()).filter(Boolean) : [nom.trim()];
+    return {
+      actuel, debutFr: debut ? jourFr(debut) : "", finFr: actuel ? "Aujourd'hui" : jourFr(fin),
+      duree: actuel ? `${jours}+ jour${jours > 1 ? "s" : ""}` : `${jours} jour${jours > 1 ? "s" : ""}`,
+      nomSeul: p ? p[1] : nom, membres,
+    };
+  });
   eleventyConfig.addFilter("ficheParNom", (collection, nom) => {
     const n = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[“”"'’]/g, "").trim().toLowerCase();
     return (collection || []).find((p) => p.inputPath.replace(/\\/g, "/").includes("/roster/") && n(p.data.title) === n(nom));

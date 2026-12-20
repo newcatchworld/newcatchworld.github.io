@@ -10,5 +10,6 @@ layout: base.njk
   {% endif %}
   {% include "simple.njk" %}
   {% include "sections.njk" %}
+  {% if regnes and regnes.length %}<div class="container">{% include "regnes.njk" %}</div>{% endif %}
   {% endif %}
 </div>

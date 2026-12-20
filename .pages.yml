@@ -499,6 +499,39 @@ content:
         label: Position dans la grille (10, 20, 30…)
         type: number
       - *sections
+      - name: regnes
+        label: Historique des règnes (le plus récent en premier)
+        type: object
+        list: true
+        fields:
+          - name: champion
+            label: Champion(s) (ex. Darth, ou The Nation (Aric Diamond & Shoot Hudson))
+            type: string
+          - name: debut
+            label: Date de début
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: evenement
+            label: Évènement
+            type: string
+          - name: jours
+            label: Durée en jours (laisser vide pour le champion actuel)
+            type: number
+          - name: texte
+            label: Texte sous la photo
+            type: text
+          - name: photo
+            label: Autre photo (facultatif, sinon celle de la fiche)
+            type: image
+            options:
+              path: images
+          - name: photo_adresse
+            label: OU adresse d'une autre photo en ligne
+            type: string
+          - name: separateur
+            label: OU séparateur (ex. Titre vacant, Passage à la NCW) – laisser le reste vide
+            type: string
       - name: masquer_dans_liste
         label: Ne pas afficher dans l'Historique des Championnats
         type: boolean
