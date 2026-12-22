@@ -48,6 +48,7 @@ sections:
               Luscious</p></li><li><p>Promo de Damian Graves</p></li><li><p>Djow
               def. Baldwin</p></li><li><p><strong>Diamond Championship
               :</strong> 0lys (c) def. Phenom</p></li></ul><p></p>
+              <p><strong>AFTERSHOCK : HOLIDAY CLASH - 21/12/2026</strong></p><ul><li><p><strong>Iron League :</strong> Djow def. Zack</p></li><li><p>Beverly Bush def. Nina Drama</p></li><li><p>Les Visiteurs def. The Nation</p></li><li><p>Makura def. Lafraiseda</p></li><li><p><strong>Iron League :</strong> Phenom def. Kevin Trioux</p></li><li><p>Aphrodite &amp; Belle Ramsland def. Madison Carter &amp; Mimi</p></li><li><p><strong>Extreme Rules Match :</strong> Antho def. Sundae</p></li><li><p><strong>Diamond Championship :</strong> 0lys (c) def. Fraga Rousakis</p></li></ul><p></p>
             _block: texte
         espace: false
 ordre: 10
