@@ -1,6 +1,6 @@
 ---
 title: "Uprising : Holiday Clash"
-date: 2026-12-24T20:00
+date: 2026-12-24T13:00
 image: /medias/Affrontement de Noël du NCW.png
 diffusion:
   - twitch
