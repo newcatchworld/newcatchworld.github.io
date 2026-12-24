@@ -198,7 +198,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("evenementsAVenir", (collection, nombre, url) => {
     const l = collection
       .filter((p) => (estZpw(url) ? dansRubriqueZpw("/zpw/evenements/")(p) : p.url.startsWith("/agenda/") && p.url !== "/agenda/") && !p.data.brouillon && !estPasse(p.data.date))
-      .sort((a, b) => dateKey(a.data.date).localeCompare(dateKey(b.data.date)));
+      .sort((a, b) => (dateKey(a.data.date) || "9999").localeCompare(dateKey(b.data.date) || "9999")); // sans date = à la fin
     return nombre ? l.slice(0, nombre) : l;
   });
   eleventyConfig.addFilter("ironLeague", (divisions, points) => ironLeague(divisions, points));

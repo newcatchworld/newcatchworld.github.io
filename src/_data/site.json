@@ -53,12 +53,6 @@
     "logo": "/medias/zpw/zpw-logo.png",
     "menu": [
       {
-        "texte": "Shows",
-        "lien": "/zpw/shows.html",
-        "rubrique": "/zpw/shows",
-        "sous_menu": []
-      },
-      {
         "texte": "Roster",
         "lien": "/zpw/roster/",
         "rubrique": "/zpw/roster/",
