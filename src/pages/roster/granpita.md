@@ -8,11 +8,16 @@ prise_de_finition: Tombstone Piledriver
 ville_origine: "-"
 infos: []
 palmares: |-
+  NCW World Champion : 1 Fois
   King of the Ring 2026
   Television Champion : 2 Fois
   NCW World Tag Team Champion : 1 Fois
 carriere: 2024-...
 twitch: https://www.twitch.tv/granpita
+ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u7c72.png/v1/fill/w_1077,h_504/ncw_championships_2027_png_by_thetitorup_dnimeqx-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTA0IiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91N2M3Mi5wbmciLCJ3aWR0aCI6Ijw9MTA3NyJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.OSlbnw0SgeQP75zSD1qD_xW-ld1u4CcWCnQh4zhPcrs
+ceinture_lien: /pages/championships/ring-world-championship.html
+ceinture_nom: NCW World Championship
+ordre_champion: 10
 biographie: >-
   <p>Catcheur expérimenté avec un style direct et brutal, Granpita est respecté
   pour sa résilience. Il a souvent défié les plus grands et se remet toujours

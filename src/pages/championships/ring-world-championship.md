@@ -4,9 +4,14 @@ vignette_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e77
 ordre: 10
 sections: []
 regnes:
+- champion: Granpita
+  debut: '2026-12-24'
+  evenement: 'Uprising : Holiday Clash'
+  texte: "Granpita a remporté le NCW World Championship en battant Darth lors d'Uprising : Holiday Clash."
 - champion: Darth
   debut: '2026-11-28'
   evenement: Supreme Confrontation
+  jours: 26
   texte: Darth a remporté le NCW World Championship en encaissant sa mallette face à Pector lors de Supreme Confrontation.
 - champion: Pector
   debut: '2026-10-10'
