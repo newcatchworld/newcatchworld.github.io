@@ -1,11 +1,16 @@
 ---
 title: ZPW World TV Championship
+vignette_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u1kpfj.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdTFrcGZqLnBuZyJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTpmaWxlLmRvd25sb2FkIl19.ZfX3kgxWFNaEEOzz0l42dyBY8xBH4TN7YDUU7Tg5bMo
 ordre: 30
 sections:
   - colonnes:
       - blocs:
-          - _block: texte
-            texte: "<p class=\"text-center\">Le championnat télévisé masculin de la ZPW.</p>"
+          - texte: >-
+              <p class="text-center">Le championnat télévisé masculin de la
+              ZPW.</p>
+            _block: texte
         espace: false
 regnes: []
+masquer_dans_liste: false
+brouillon: false
 ---
