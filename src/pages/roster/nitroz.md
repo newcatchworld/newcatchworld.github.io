@@ -1,6 +1,10 @@
 ---
 title: Nitroz
 genre: homme
+federations:
+  - ncw
+  - zpw
+photo_zpw_adresse: https://zpw2k.e-monsite.com/medias/images/dnh7lxf-71bb4a19-3eed-464e-ad01-0a3a4b6ebde1.png?fx=r_625_681
 show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-a3bcde25-4d86-4225-b809-df133257a6b7.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi1hM2JjZGUyNS00ZDg2LTQyMjUtYjgwOS1kZjEzMzI1N2E2YjcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.6SM5rGByR6FCNaAKzqQVQj_zvzsUguaPk7mLhXG_ero
 prise_de_finition: The Stomp

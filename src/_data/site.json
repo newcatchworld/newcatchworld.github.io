@@ -31,6 +31,12 @@
       "lien": "/pages/iron-league.html",
       "rubrique": "/pages/iron-league",
       "sous_menu": []
+    },
+    {
+      "texte": "ZPW",
+      "lien": "/zpw/",
+      "rubrique": "/zpw/",
+      "sous_menu": []
     }
   ],
   "twitch": "https://www.twitch.tv/the_titorup",
@@ -40,5 +46,42 @@
     "twitch": "https://www.twitch.tv/the_titorup",
     "youtube": "https://www.youtube.com/@TheTitorup",
     "kick": "https://kick.com/thetitorup"
+  },
+  "zpw": {
+    "nom": "ZPW",
+    "sous_titre": "Zero Point Wrestling",
+    "logo": "/medias/zpw/zpw-logo.png",
+    "menu": [
+      {
+        "texte": "Shows",
+        "lien": "/zpw/shows.html",
+        "rubrique": "/zpw/shows",
+        "sous_menu": []
+      },
+      {
+        "texte": "Roster",
+        "lien": "/zpw/roster/",
+        "rubrique": "/zpw/roster/",
+        "sous_menu": [
+          {
+            "texte": "Historique des Championnats",
+            "lien": "/zpw/championships/"
+          }
+        ]
+      },
+      {
+        "texte": "Évènements",
+        "lien": "/zpw/evenements/",
+        "rubrique": "/zpw/evenements/",
+        "sous_menu": []
+      },
+      {
+        "texte": "NCW",
+        "lien": "/",
+        "rubrique": "",
+        "sous_menu": []
+      }
+    ],
+    "youtube": "https://www.youtube.com/channel/UCUH2ny9XGphtrpGvljM-jZg"
   }
 }

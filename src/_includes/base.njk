@@ -1,3 +1,4 @@
+{% set zpw = page.url and page.url.startsWith('/zpw/') %}{% set marque = site.zpw if zpw else site %}{% set accueil = '/zpw/' if zpw else '/' %}
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,15 +8,16 @@
   {% if description %}<meta name="description" content="{{ description }}">{% endif %}
   <meta property="og:title" content="{{ title }}">
   {% if image %}<meta property="og:image" content="{{ image }}">{% endif %}
-  <link rel="icon" href="/medias/site/favicon/logo-2027-transparent.png">
+  <link rel="icon" href="{{ '/medias/zpw/zpw-favicon.png' if zpw else '/medias/site/favicon/logo-2027-transparent.png' }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+  {% if zpw %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&family=Kumbh+Sans:wght@300;400;700;800&display=swap">{% endif %}
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="/assets/css/style.css?v={{ versionCss }}">
   <link rel="stylesheet" href="/assets/css/couleurs.css">
 </head>
-<body>
+<body{% if zpw %} class="zpw"{% endif %}>
   {% set icones = {
     "recherche": '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>',
     "twitch": '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4.3 3 3 6.4v13.3h4.6V22h2.6l2.4-2.3h3.6l4.8-4.7V3zm15.1 11.2-2.8 2.7h-4.4l-2.4 2.3v-2.3H6.1V4.8h13.3zm-2.8-5.5v4.7h-1.7V8.7zm-4.6 0v4.7h-1.7V8.7z"/></svg>',
@@ -24,13 +26,13 @@
   } %}
   <nav id="navbar">
     <div class="container nav-inner">
-      <a class="brand" href="/" aria-label="Accueil"><img src="{{ site.logo }}" alt="{{ site.nom }}"></a>
+      <a class="brand" href="{{ accueil }}" aria-label="Accueil"><img src="{{ marque.logo }}" alt="{{ marque.nom }}"></a>
       <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" onclick="document.body.classList.toggle('menu-ouvert'); this.setAttribute('aria-expanded', document.body.classList.contains('menu-ouvert'))">
         <span></span><span></span><span></span>
       </button>
       <div class="nav-zone">
         <ul class="nav-menu">
-          {% for item in site.menu %}
+          {% for item in marque.menu %}
           <li{% if item.sous_menu and item.sous_menu.length %} class="a-sous-menu"{% endif %}><a href="{{ item.lien }}" class="{% if item.rubrique and page.url.startsWith(item.rubrique) %}actif{% endif %}"{% if item.lien.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{{ item.texte }}</a>
             {% if item.sous_menu and item.sous_menu.length %}
             <ul class="sous-menu">
@@ -42,13 +44,13 @@
         </ul>
         <button class="nav-icone" type="button" aria-label="Rechercher" onclick="document.body.classList.toggle('recherche-ouverte'); document.getElementById('champ-recherche').focus()">{{ icones.recherche | safe }}</button>
         <ul class="nav-social">
-          {% if site.twitch %}<li><a href="{{ site.twitch }}" target="_blank" rel="noopener" aria-label="Twitch">{{ icones.twitch | safe }}</a></li>{% endif %}
-          {% if site.youtube %}<li><a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ icones.youtube | safe }}</a></li>{% endif %}
-          {% if site.instagram %}<li><a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ icones.instagram | safe }}</a></li>{% endif %}
+          {% if marque.twitch %}<li><a href="{{ marque.twitch }}" target="_blank" rel="noopener" aria-label="Twitch">{{ icones.twitch | safe }}</a></li>{% endif %}
+          {% if marque.youtube %}<li><a href="{{ marque.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ icones.youtube | safe }}</a></li>{% endif %}
+          {% if marque.instagram %}<li><a href="{{ marque.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ icones.instagram | safe }}</a></li>{% endif %}
         </ul>
       </div>
     </div>
-    <form class="barre-recherche container" action="/recherche/" method="get">
+    <form class="barre-recherche container" action="{{ accueil }}recherche/" method="get">
       <input id="champ-recherche" type="text" name="q" placeholder="Votre recherche" aria-label="Votre recherche">
       <button type="submit">{{ icones.recherche | safe }}</button>
     </form>
@@ -63,9 +65,9 @@
   <footer id="footer">
     <div class="container">
       <ul class="footer-social">
-        {% if site.twitch %}<li><a href="{{ site.twitch }}" target="_blank" rel="noopener" aria-label="Twitch">{{ icones.twitch | safe }}</a></li>{% endif %}
-        {% if site.youtube %}<li><a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ icones.youtube | safe }}</a></li>{% endif %}
-        {% if site.instagram %}<li><a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ icones.instagram | safe }}</a></li>{% endif %}
+        {% if marque.twitch %}<li><a href="{{ marque.twitch }}" target="_blank" rel="noopener" aria-label="Twitch">{{ icones.twitch | safe }}</a></li>{% endif %}
+        {% if marque.youtube %}<li><a href="{{ marque.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ icones.youtube | safe }}</a></li>{% endif %}
+        {% if marque.instagram %}<li><a href="{{ marque.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ icones.instagram | safe }}</a></li>{% endif %}
       </ul>
     </div>
   </footer>

@@ -1,6 +1,10 @@
 ---
 title: Mr. Cobr4k
 genre: homme
+federations:
+  - ncw
+  - zpw
+photo_zpw_adresse: https://zpw2k.e-monsite.com/medias/images/dnh7iun-cbeba440-3a44-4112-b515-1d4ae989086e.png?fx=r_625_681
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-120b588d-dd98-4239-b05b-9041bc03b202.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0xMjBiNTg4ZC1kZDk4LTQyMzktYjA1Yi05MDQxYmMwM2IyMDIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.5kkXj6PT_MTvUrZh21ND9A0ilTJpbEZhaBowekFwKD0
 prise_de_finition: Uranage / Protoplex

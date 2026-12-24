@@ -3,5 +3,5 @@ permalink: /recherche.json
 eleventyExcludeFromCollections: true
 ---
 [{% for p in collections.contenu %}{% if not p.data.brouillon %}{{ "," if not loop.first }}
-{"titre": {{ p.data.title | dump | safe }}, "url": {{ (p.url | url) | dump | safe }}, "texte": {{ p.data | contenuTexte | dump | safe }}}{% endif %}{% endfor %}
+{"titre": {{ p.data.title | dump | safe }}, "url": {{ (p.url | url) | dump | safe }}, {% set uz = p | urlZpw %}"ncw": {{ "false" if p.url.startsWith("/zpw/") else "true" }}, {% if uz %}"zpw": {{ (uz | url) | dump | safe }}, {% endif %}"texte": {{ p.data | contenuTexte | dump | safe }}}{% endif %}{% endfor %}
 ]

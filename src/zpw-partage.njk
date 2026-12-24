@@ -1,0 +1,55 @@
+---
+layout: base.njk
+pagination:
+  data: collections.partagesZpw
+  size: 1
+  alias: fichePartagee
+permalink: "{{ fichePartagee | urlZpw }}"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ fichePartagee.data.title }}"
+---
+{# Version ZPW d'une fiche, d'une actualité ou d'un évènement présent dans les deux fédérations #}
+{% set d = fichePartagee.data %}
+{% set title = d.title %}
+{% set image = d.image %}
+{% set date = d.date %}
+{% set lieu = d.lieu %}
+{% set diffusion = d.diffusion %}
+{% set adresse = d.adresse %}
+{% set matchs = d.matchs %}
+{% set blocs = d.blocs %}
+{% set sections = d.sections %}
+{% set contenu = d.contenu %}
+{% set biographie = d.biographie %}
+{% set historique = d.historique %}
+{% set presentation = d.presentation %}
+{% set surnom = d.surnom %}
+{% set prise_de_finition = d.prise_de_finition %}
+{% set ville_origine = d.ville_origine %}
+{% set infos = d.infos %}
+{% set palmares = d.palmares %}
+{% set carriere = d.carriere %}
+{% set twitch = d.twitch %}
+{% set youtube = d.youtube %}
+{% set instagram = d.instagram %}
+{% set x = d.x %}
+{% set tiktok = d.tiktok %}
+{% set banniere = d.banniere %}
+{% set banniere_adresse = d.banniere_adresse %}
+{% set photo = fichePartagee | photoFed(page.url) %}
+{% set ceinture_image = "" %}{% set ceinture_lien = "" %}{% set ceinture_nom = "" %}
+{% for c in collections.contenu | championsZpw %}{% if c.fiche.url == fichePartagee.url and not ceinture_nom %}
+{% set ceinture_image = c.titre.data.vignette %}{% set ceinture_lien = c.titre.url %}{% set ceinture_nom = c.titre.data.title %}
+{% endif %}{% endfor %}
+{% if page.url.startsWith("/zpw/evenements/") %}{% include "evenement-corps.njk" %}
+{% else %}
+<div class="view">
+  {% if page.url.startsWith("/zpw/roster/") %}{% include "fiche.njk" %}
+  {% else %}
+  <div class="container"><h1 class="view-title">{{ title }}</h1></div>
+  {% include "simple.njk" %}
+  {% include "sections.njk" %}
+  {% endif %}
+</div>
+{% endif %}

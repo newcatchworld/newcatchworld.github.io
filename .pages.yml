@@ -31,6 +31,14 @@ content:
         label: Titre
         type: string
         required: true
+      - name: federations
+        label: "Fédération(s) : NCW, ZPW ou les deux (vide = NCW)"
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: ncw, label: NCW }
+            - { value: zpw, label: ZPW }
       - name: date
         label: Date de publication
         type: date
@@ -250,6 +258,14 @@ content:
         label: Nom de l'évènement
         type: string
         required: true
+      - name: federations
+        label: "Fédération(s) : NCW, ZPW ou les deux (vide = NCW)"
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: ncw, label: NCW }
+            - { value: zpw, label: ZPW }
       - name: date
         label: Date et heure
         type: date
@@ -341,6 +357,14 @@ content:
         label: Nom
         type: string
         required: true
+      - name: federations
+        label: "Fédération(s) : NCW, ZPW ou les deux (vide = NCW)"
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: ncw, label: NCW }
+            - { value: zpw, label: ZPW }
       - name: genre
         label: Catégorie (pour le filtre de la page Roster)
         type: select
@@ -371,6 +395,14 @@ content:
         type: string
       - name: photo_adresse
         label: OU adresse d'une image en ligne (DeviantArt…)
+        type: string
+      - name: photo_zpw
+        label: Photo pour la ZPW (facultatif, envoyée depuis votre ordinateur)
+        type: image
+        options:
+          path: images
+      - name: photo_zpw_adresse
+        label: OU adresse de la photo ZPW en ligne (DeviantArt…)
         type: string
       - name: presentation
         label: Petit texte de présentation (affiché en grand sous « Bio », facultatif)
@@ -719,3 +751,110 @@ content:
           - name: kick
             label: Chaîne Kick
             type: string
+
+  - name: championnats-zpw
+    label: ZPW – Championnats
+    icon: Award01
+    type: collection
+    path: src/zpw/championships
+    exclude: [index.md]
+    filename: "{primary}.md"
+    create:
+      label: Nouveau championnat
+    view:
+      fields: [title]
+      primary: title
+      default:
+        sort: ordre
+        order: asc
+    fields:
+      - name: title
+        label: Nom du championnat
+        type: string
+        required: true
+      - name: vignette
+        label: Image pour la page « Historique des Championnats » (vide = la ceinture en haut de la page du titre)
+        type: image
+        options:
+          path: images
+      - name: vignette_adresse
+        label: OU adresse d'une image en ligne
+        type: string
+      - name: ordre
+        label: Position dans la grille (10, 20, 30…)
+        type: number
+      - *sections
+      - name: regnes
+        label: Historique des règnes (le plus récent en premier)
+        type: object
+        list: true
+        fields:
+          - name: champion
+            label: Champion(s) (ex. Darth, ou The Nation (Aric Diamond & Shoot Hudson))
+            type: string
+          - name: debut
+            label: Date de début
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: evenement
+            label: Évènement
+            type: string
+          - name: jours
+            label: Durée en jours (laisser vide pour le champion actuel)
+            type: number
+          - name: texte
+            label: Texte sous la photo
+            type: text
+          - name: photo
+            label: Autre photo (facultatif, sinon celle de la fiche)
+            type: image
+            options:
+              path: images
+          - name: photo_adresse
+            label: OU adresse d'une autre photo en ligne
+            type: string
+          - name: separateur
+            label: OU séparateur (ex. Titre vacant, Passage à la NCW) – laisser le reste vide
+            type: string
+      - name: masquer_dans_liste
+        label: Ne pas afficher dans l'Historique des Championnats
+        type: boolean
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+
+  - name: pages-zpw
+    label: ZPW – Pages (accueil, shows, résultats…)
+    icon: Folder01
+    type: collection
+    path: src/zpw
+    filename: "{primary}.md"
+    create:
+      label: Nouvelle page
+    view:
+      layout: tree
+      node: index.md
+      primary: title
+      search: [title]
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - *sections
+      - name: ordre
+        label: Position dans la liste de la rubrique (10, 20, 30…)
+        type: number
+      - name: masquer_dans_liste
+        label: Ne pas afficher dans la liste de la rubrique
+        type: boolean
+      - name: brouillon
+        label: Brouillon (ne pas publier)
+        type: boolean
+      - name: titre_onglet
+        label: Titre dans l'onglet du navigateur (facultatif)
+        type: string
+      - name: description
+        label: Description pour Google (facultatif)
+        type: text

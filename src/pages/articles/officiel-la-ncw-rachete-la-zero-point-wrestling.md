@@ -3,6 +3,9 @@ title: 'OFFICIEL : LA NCW RACHÈTE LA ZERO POINT WRESTLING'
 date: 2026-10-15T10:10
 image: /medias/images/achat.png
 ordre: 150
+federations:
+  - ncw
+  - zpw
 sections:
 - colonnes:
   - blocs:

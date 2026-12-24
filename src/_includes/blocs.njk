@@ -30,11 +30,11 @@
     </div>
 
   {% elif b._block == "liste" and b.type == "evenements" %}
-    {% set evts = collections.contenu | evenementsAVenir((b.nombre or 3) + 3) %}
+    {% set evts = collections.contenu | evenementsAVenir((b.nombre or 3) + 3, page.url) %}
     {% if evts.length %}
     <div class="evt-entete">
       <h2 class="evt-entete-titre">{{ b.titre or "Prochains évènements" }}</h2>
-      <a class="evt-entete-lien" href="/agenda/">Voir tout</a>
+      <a class="evt-entete-lien" href="{{ '/zpw/evenements/' if page.url.startsWith('/zpw/') else '/agenda/' }}">Voir tout</a>
     </div>
     <ul class="evt-grille evt-grille-accueil" data-max="{{ b.nombre or 3 }}">
       {% for e in evts %}{% include "carte-evenement.njk" %}{% endfor %}
@@ -43,7 +43,7 @@
     {% endif %}
   {% elif b._block == "liste" %}
     {% if b.type == "actualites" %}
-      {% set liste = collections.contenu | actualites(b.nombre or 4) %}
+      {% set liste = collections.contenu | actualites(b.nombre or 4, page.url) %}
     {% elif b.type == "sous-pages" %}
       {% set liste = collections.contenu | sousPages(page.url) %}
     {% else %}
@@ -54,11 +54,11 @@
       {% for p in liste %}
       <div class="carte">
         {% if b.images %}
-        <a class="carte-image" href="{{ p.url }}">
-          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}" loading="lazy">{% else %}<span class="carte-sans-image">{{ site.nom }}</span>{% endif %}
+        <a class="carte-image" href="{{ p | lienFed(page.url) }}">
+          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}" loading="lazy">{% else %}<span class="carte-sans-image">{{ "ZPW" if page.url.startsWith("/zpw/") else site.nom }}</span>{% endif %}
         </a>
         {% endif %}
-        <div class="carte-corps"><a href="{{ p.url }}">{{ p.data.title }}</a></div>
+        <div class="carte-corps"><a href="{{ p | lienFed(page.url) }}">{{ p.data.title }}</a></div>
       </div>
       {% endfor %}
     </div>

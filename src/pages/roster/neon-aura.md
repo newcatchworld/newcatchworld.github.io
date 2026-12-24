@@ -1,6 +1,10 @@
 ---
 title: Neon Aura
 genre: femme
+federations:
+  - ncw
+  - zpw
+photo_zpw_adresse: https://zpw2k.e-monsite.com/medias/images/dnh7iun-3e1abd81-7106-40e1-981d-52a4f5ac6f01.png?fx=r_625_681
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibhf9-19bc98b3-8126-41fd-b095-96188bd58dd1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmhmOS0xOWJjOThiMy04MTI2LTQxZmQtYjA5NS05NjE4OGJkNThkZDEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.QAVZvjKwlJLggbwRE_oFVn6ms3w6b0pdz1hJ6FR_54g
 presentation: >-
   <p>Neon Aura mélange l’héritage de la lucha libre avec une esthétique

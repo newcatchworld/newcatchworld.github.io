@@ -10,7 +10,7 @@
     {% set photos = [] %}
     {% if r.photo or r.photo_adresse %}{% set photos = [r.photo or r.photo_adresse] %}
     {% else %}
-      {% for nom in i.membres %}{% set f = collections.contenu | ficheParNom(nom) %}{% if f and f.data.photo %}{% set photos = (photos.push(f.data.photo), photos) %}{% endif %}{% endfor %}
+      {% for nom in i.membres %}{% set f = collections.contenu | ficheParNom(nom) %}{% if f and f.data.photo %}{% set photos = (photos.push(f | photoFed(page.url)), photos) %}{% endif %}{% endfor %}
     {% endif %}
     {% set lien = collections.contenu | ficheParNom(i.nomSeul) %}
     {% if not lien and i.membres.length == 1 %}{% set lien = collections.contenu | ficheParNom(i.membres[0]) %}{% endif %}
@@ -18,7 +18,7 @@
       <div class="regne-photo regne-photo-{{ photos.length or 0 }}">
         {% for ph in photos %}<img src="{{ ph }}" alt="" loading="lazy">{% else %}{% if vignette or ({ sections: sections } | premiereImage) %}<img class="regne-ceinture" src="{{ vignette or ({ sections: sections } | premiereImage) }}" alt="" loading="lazy">{% endif %}{% endfor %}
       </div>
-      <h3 class="regne-nom">{% if lien %}<a href="{{ lien.url }}">{{ r.champion }}</a>{% else %}{{ r.champion }}{% endif %}</h3>
+      <h3 class="regne-nom">{% if lien %}<a href="{{ lien | lienFed(page.url) }}">{{ r.champion }}</a>{% else %}{{ r.champion }}{% endif %}</h3>
       <p class="regne-dates">{{ i.debutFr }} - {{ i.finFr }}</p>
       <p class="regne-duree">{{ i.duree }}</p>
       {% if r.texte %}<p class="regne-texte">{{ r.texte }}</p>{% endif %}

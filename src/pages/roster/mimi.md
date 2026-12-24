@@ -1,6 +1,10 @@
 ---
 title: Mimi
 genre: femme
+federations:
+  - ncw
+  - zpw
+photo_zpw_adresse: https://zpw2k.e-monsite.com/medias/images/dnh7iun-f4a2d445-5f8e-4a43-92ff-cfa715cccab3.png?fx=r_625_681
 show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-130e02b3-aadd-45b2-ada3-b425f5285538.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0xMzBlMDJiMy1hYWRkLTQ1YjItYWRhMy1iNDI1ZjUyODU1MzgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.a37eyftjPYYV0ALRn-_3e3XC-t4v-4vHtYe37E_Mnbw
 prise_de_finition: Spin Headlock Elbow Drop / Eye of the Hurricane

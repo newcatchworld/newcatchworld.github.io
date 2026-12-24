@@ -5,7 +5,7 @@ layout: base.njk
   {% if photo or surnom or prise_de_finition or ville_origine or carriere or palmares or infos %}
   {% include "fiche.njk" %}
   {% else %}
-  {% if page.url != "/" %}
+  {% if page.url != "/" and page.url != "/zpw/" %}
   <div class="container"><h1 class="view-title">{{ title }}</h1></div>
   {% endif %}
   {% include "simple.njk" %}

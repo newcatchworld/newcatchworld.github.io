@@ -36,6 +36,31 @@ function dateKey(d) {
   return p ? `${p.y}-${pad(p.m)}-${pad(p.d)}T${pad(p.h ?? 0)}:${pad(p.mi ?? 0)}` : "";
 }
 
+// Deux fédérations sur le même site : la NCW à la racine, la ZPW dans /zpw/.
+// Le champ "federations" (ncw, zpw) des fiches, actualités et évènements dit où ils apparaissent ; vide = NCW.
+const estZpw = (url) => String(url || "").startsWith("/zpw/");
+function federations(data) {
+  const v = data?.federations, f = [];
+  if (typeof v === "string") { if (v) f.push(v); }
+  else for (let i = 0; i < (v?.length || 0); i++) f.push(String(v[i]));
+  return f.length ? f : ["ncw"];
+}
+const zpwSeul = (data) => { const f = federations(data); return f.includes("zpw") && !f.includes("ncw"); };
+const RUBRIQUES_ZPW = [["pages/roster/", "roster/"], ["pages/articles/", "articles/"], ["agenda/", "evenements/"]];
+// Adresse d'un contenu partagé dans la partie ZPW (null si ce type de contenu ne se partage pas)
+function adresseZpw(inputPath) {
+  const p = inputPath.replace(/\\/g, "/").replace(/^\.\//, "").replace(/^src\//, "");
+  for (const [de, vers] of RUBRIQUES_ZPW)
+    if (p.startsWith(de) && p.endsWith(".md") && !p.endsWith("/index.md")) return "/zpw/" + vers + p.slice(de.length).replace(/\.md$/, ".html");
+  return null;
+}
+// Adresse d'une page dans la partie ZPW, ou null si elle n'y est pas
+function urlZpw(p) {
+  if (estZpw(p.url)) return p.url;
+  return federations(p.data).includes("zpw") ? adresseZpw(p.inputPath) : null;
+}
+const dansRubriqueZpw = (rubrique) => (p) => { const u = urlZpw(p); return !!u && u.startsWith(rubrique) && u !== rubrique; };
+
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
 
@@ -54,15 +79,25 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/**/*.md").filter((p) => p.url && !p.inputPath.includes("/_"))
   );
 
+  // Contenus présents dans les deux fédérations : une 2e page est créée aux couleurs de la ZPW (src/zpw-partage.njk)
+  eleventyConfig.addCollection("partagesZpw", (api) =>
+    api.getFilteredByGlob(["src/pages/**/*.md", "src/agenda/*.md"]).filter((p) => p.url && !estZpw(p.url) && urlZpw(p))
+  );
+
+  // Lien et photo d'une fiche selon la fédération de la page affichée
+  eleventyConfig.addFilter("lienFed", (p, url) => (estZpw(url) && urlZpw(p)) || p.url);
+  eleventyConfig.addFilter("urlZpw", (p) => urlZpw(p));
+  eleventyConfig.addFilter("photoFed", (p, url) => (estZpw(url) && (p.data.photo_zpw || p.data.photo_zpw_adresse)) || p.data.photo);
+
   eleventyConfig.addGlobalData("eleventyComputed", {
     // image envoyée OU adresse d'une image en ligne
     image: (data) => data.image || data.image_adresse,
-    photo: (data) => data.photo || data.photo_adresse,
+    photo: (data) => data.photo || data.photo_adresse || data.photo_zpw || data.photo_zpw_adresse,
     vignette: (data) => data.vignette || data.vignette_adresse,
     permalink: (data) => {
       if (data.permalink !== undefined && !String(data.page.inputPath).endsWith(".md")) return data.permalink;
       if (String(data.page.inputPath).endsWith(".md")) {
-        const url = urlFromInput(data.page.inputPath);
+        const url = (zpwSeul(data) && adresseZpw(data.page.inputPath)) || urlFromInput(data.page.inputPath);
         return url.endsWith("/") ? url + "index.html" : url;
       }
       return data.permalink;
@@ -82,9 +117,9 @@ export default function (eleventyConfig) {
   );
 
   // Dernières actualités
-  eleventyConfig.addFilter("actualites", (collection, n) =>
+  eleventyConfig.addFilter("actualites", (collection, n, url) =>
     collection
-      .filter((p) => p.url.startsWith("/pages/articles/") && p.url !== "/pages/articles/" && !p.data.brouillon)
+      .filter(estZpw(url) ? dansRubriqueZpw("/zpw/articles/") : (p) => p.url.startsWith("/pages/articles/") && p.url !== "/pages/articles/" && !p.data.brouillon)
       .sort((a, b) => dateKey(b.data.date).localeCompare(dateKey(a.data.date)))
       .slice(0, n || 1000)
   );
@@ -127,9 +162,9 @@ export default function (eleventyConfig) {
     return i > 0 ? { nom: s.slice(0, i), ville: s.slice(i + 3) } : { nom: s, ville: "" };
   });
   // Superstars du roster (fiches de /pages/roster/, hors alumni), triées par nom
-  eleventyConfig.addFilter("superstars", (collection) =>
+  eleventyConfig.addFilter("superstars", (collection, url) =>
     collection
-      .filter((p) => p.url.startsWith("/pages/roster/") && !p.url.startsWith("/pages/roster/alumni/") && p.data.genre && !p.data.masquer_dans_liste)
+      .filter((p) => estZpw(url) ? dansRubriqueZpw("/zpw/roster/")(p) && p.data.genre && !p.data.masquer_dans_liste : p.url.startsWith("/pages/roster/") && !p.url.startsWith("/pages/roster/alumni/") && p.data.genre && !p.data.masquer_dans_liste)
       .sort((a, b) => a.data.title.trim().localeCompare(b.data.title.trim(), "fr", { sensitivity: "base" }))
   );
   eleventyConfig.addFilter("champions", (liste) =>
@@ -144,9 +179,9 @@ export default function (eleventyConfig) {
     return /[A-Z]/.test(c) ? c : "#";
   });
   // Pages de championnat (dossier championships), dans l'ordre choisi
-  eleventyConfig.addFilter("championnats", (collection) =>
+  eleventyConfig.addFilter("championnats", (collection, url) =>
     collection
-      .filter((p) => p.url.startsWith("/pages/championships/") && p.url !== "/pages/championships/" && !p.data.masquer_dans_liste)
+      .filter((p) => p.url.startsWith(estZpw(url) ? "/zpw/championships/" : "/pages/championships/") && !p.url.endsWith("/championships/") && !p.data.masquer_dans_liste)
       .sort((a, b) => (a.data.ordre ?? 999) - (b.data.ordre ?? 999))
   );
   // Première image trouvée dans les blocs d'une page
@@ -160,9 +195,9 @@ export default function (eleventyConfig) {
   });
   // Numéro de version du CSS : force les navigateurs à recharger le style après chaque publication
   eleventyConfig.addGlobalData("versionCss", () => Date.now().toString(36));
-  eleventyConfig.addFilter("evenementsAVenir", (collection, nombre) => {
+  eleventyConfig.addFilter("evenementsAVenir", (collection, nombre, url) => {
     const l = collection
-      .filter((p) => p.url.startsWith("/agenda/") && p.url !== "/agenda/" && !p.data.brouillon && !estPasse(p.data.date))
+      .filter((p) => (estZpw(url) ? dansRubriqueZpw("/zpw/evenements/")(p) : p.url.startsWith("/agenda/") && p.url !== "/agenda/") && !p.data.brouillon && !estPasse(p.data.date))
       .sort((a, b) => dateKey(a.data.date).localeCompare(dateKey(b.data.date)));
     return nombre ? l.slice(0, nombre) : l;
   });
@@ -220,6 +255,21 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("ficheParNom", (collection, nom) => {
     const n = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[“”"'’]/g, "").trim().toLowerCase();
     return (collection || []).find((p) => p.inputPath.replace(/\\/g, "/").includes("/roster/") && n(p.data.title) === n(nom));
+  });
+  // Champions actuels de la ZPW : le 1er règne de chaque championnat, s'il n'a pas de durée
+  eleventyConfig.addFilter("championsZpw", (collection) => {
+    const n = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[“”"'’]/g, "").trim().toLowerCase();
+    const res = [];
+    for (const t of collection.filter((p) => p.url.startsWith("/zpw/championships/") && !p.url.endsWith("/championships/")).sort((a, b) => (a.data.ordre ?? 999) - (b.data.ordre ?? 999))) {
+      const r = (t.data.regnes || [])[0];
+      if (!r || !r.champion || (r.jours !== undefined && r.jours !== null && r.jours !== "")) continue;
+      const equipe = String(r.champion).match(/\(([^)]*)\)/);
+      for (const nom of (equipe ? equipe[1] : r.champion).split(/\s*(?:&|,)\s*/).map(n)) {
+        const fiche = collection.find((p) => p.inputPath.replace(/\\/g, "/").includes("/roster/") && n(p.data.title) === nom);
+        if (fiche) res.push({ fiche, titre: t });
+      }
+    }
+    return res;
   });
   eleventyConfig.addFilter("isArray", (v) => Array.isArray(v));
   eleventyConfig.addFilter("dateIso", (d) => dateKey(d));

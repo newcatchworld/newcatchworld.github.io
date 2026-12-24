@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 {# Grille des championnats : image + nom, cliquables vers la page du titre #}
-{% set titres = collections.contenu | championnats %}
+{% set titres = collections.contenu | championnats(page.url) %}
 <div class="view">
   <div class="container">
     <h1 class="roster-titre">{{ title }}</h1>

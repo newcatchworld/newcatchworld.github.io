@@ -1,0 +1,15 @@
+---
+layout: base.njk
+---
+<div class="view">
+  <div class="container">
+    <h1 class="view-title">{{ title }}</h1>
+    {% set evts = collections.contenu | evenementsAVenir(null, page.url) %}
+    <ul class="evt-grille" id="agenda">
+      {% for e in evts %}{% include "carte-evenement.njk" %}{% endfor %}
+    </ul>
+    <p id="agenda-vide"{% if evts.length %} hidden{% endif %}>Aucun évènement à venir pour le moment.</p>
+  </div>
+{% if sections %}{% include "sections.njk" %}{% endif %}
+</div>
+<script src="/assets/js/evenements.js?v={{ versionCss }}"></script>

@@ -1,6 +1,10 @@
 ---
 title: Dexter
 genre: homme
+federations:
+  - ncw
+  - zpw
+photo_zpw_adresse: https://zpw2k.e-monsite.com/medias/images/dnh7iun-947a9480-bc07-4ec9-82a6-20a937faf0c9.png?fx=r_625_681
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-c96a9d76-4f61-4dad-96d1-d7414afdf53a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS1jOTZhOWQ3Ni00ZjYxLTRkYWQtOTZkMS1kNzQxNGFmZGY1M2EucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.G6ogelieG1rzGQ03cUA3eTZh3u0yEszhTk-1Lu9bI3Y
 prise_de_finition: Bull Hammer / Forearm Smash
 ville_origine: "-"
