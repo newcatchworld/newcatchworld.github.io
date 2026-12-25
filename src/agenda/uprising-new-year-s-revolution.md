@@ -8,9 +8,7 @@ diffusion:
   - twitch
   - kick
 lieu: LDLC Arena - Lyon
-adresse: |-
-  LDLC Arena
-  Lyon
+adresse: ""
 matchs: []
 blocs: []
 sections: []
