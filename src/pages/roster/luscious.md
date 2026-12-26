@@ -1,5 +1,6 @@
 ---
 title: Luscious
+federations: []
 genre: homme
 show: aftershock
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/ueezm.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_1535008.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWV6bS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.5o92HWn9ucygBA_U0yoe0GDnZF4YXX5ZWFFK5TaWg7A
@@ -12,7 +13,9 @@ presentation: >-
   division par équipes.</p>
 prise_de_finition: Crucifix Bomb / Guillotine Choke
 ville_origine: Transylvanie, Roumanie
-infos: []
+infos:
+  - titre: Age
+    valeur: 28 ans
 palmares: "Diamond Tag Team Champion : 1 Fois"
 carriere: 2026-...
 ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xkol-02b4655d-4bd5-4291-800f-5c8fc1fee229.png/v1/fill/w_1280,h_449/catch_attack___diamond_tag_team_championship_by_thetitorup_dl6xkol-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDQ5IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a29sLTAyYjQ2NTVkLTRiZDUtNDI5MS04MDBmLTVjOGZjMWZlZTIyOS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.50mLO6JlayBLrFNO6ly1HzYNn13q_YJZF0txfO4JD3g
