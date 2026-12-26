@@ -8,6 +8,8 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a
 photo_zpw_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u1koff.png/v1/fill/w_856,h_933/zpw_jason_duval_by_thetitorup_dnkqd27-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdTFrb2ZmLnBuZyIsIndpZHRoIjoiPD0xMjUxIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.rvH1bMS-slH9XelZ7U40PYjrqbKMm6TPJ35XMQ9Q_w8
 prise_de_finition: "-"
 ville_origine: "-"
+date_naissance: 1996-05-01
+naissance_approximative: false
 infos: []
 palmares: "-"
 carriere: 2026-...
