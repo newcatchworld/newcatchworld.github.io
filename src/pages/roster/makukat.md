@@ -1,5 +1,6 @@
 ---
 title: Makura
+federations: []
 genre: femme
 show: aftershock
 banniere: /medias/videoframe_4179972.png
@@ -10,6 +11,8 @@ ville_origine: "-"
 infos:
   - titre: Anciens Noms
     valeur: Makukat
+  - titre: Age
+    valeur: "30"
 palmares: "Women's Television Champion : 2 Fois"
 carriere: 2024-...
 twitch: https://www.twitch.tv/makura_176
