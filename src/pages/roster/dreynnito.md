@@ -33,6 +33,11 @@ sections:
               Catch Attack.</p>
             _block: texte
         espace: false
+  - titre: Finaliste du King of the Ring (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Dreynnito atteint la finale du tout premier King of the Ring de la NCW en battant Zack, Antho et Darkwike. Il s'incline en finale face à Granpita lors de Uprising du 1 Octobre.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

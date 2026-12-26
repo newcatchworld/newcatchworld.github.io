@@ -34,18 +34,16 @@ sections:
         espace: false
   - titre: Women's National Champion et Perte du titre (2026)
     colonnes:
-      - blocs:
-          - texte: >-
-              <p>Just Emy a dominé la division Women's National. Elle termine
-              l'histoire de Catch Attack avec un statut important : Dernière
-              Women's National Champion de Catch Attack Elle a notamment défendu
-              son titre avec succès contre Deci.</p>
+    - blocs:
+      - texte: '<p>Just Emy a dominé la division Women''s National. Elle termine l''histoire de Catch Attack avec un statut important : Dernière Women''s National Champion de Catch Attack Elle a notamment défendu son titre avec succès contre Deci.</p>
 
-              <p>Lors d'Ultimate Ascension 2026, Clara remporte le Women's
-              National Championship dans un Triple Ladder Match en battant Just
-              Emy et Riley Blackwell.</p>
-            _block: texte
-        espace: false
+          <p>Lors de Uprising du 10 Septembre, Just Emy bat Morgane Lovecraft et devient Women''s National Champion pour la 2e fois.</p>
+
+          <p>Lors d''Ultimate Ascension 2026, Clara remporte le Women''s National Championship dans un Triple Ladder Match en battant Just Emy et Riley Blackwell.</p>
+
+          <p>Just Emy cherche ensuite à reprendre son titre. Elle bat Clara lors de Uprising du 26 Novembre, mais Clara conserve le Women''s National Championship face à elle le 3 Décembre, puis la bat encore le 17 Décembre.</p>'
+        _block: texte
+      espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

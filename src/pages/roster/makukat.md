@@ -52,12 +52,28 @@ sections:
               dominantes de la fin d’année 2025.</p>
             _block: texte
         espace: false
+  - titre: Face-à-face avec Rhea Ripley (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de AfterShock du 21 Septembre, Makura provoque Rhea Ripley dans un face-à-face silencieux, avant de quitter le ring. Cinq jours plus tard, lors d'Invasion, le 26 Septembre, elle la bat en match simple.</p>
   - titre: Rivalité avec Yoko Yamamoto (2026-...)
     colonnes:
-      - blocs:
-          - texte: "<p>Lors de AfterShock du 28 Septembre, Makura est montée sur le ring pour se mettre tout les fans\_dans la poche. Après sa promesse de gagner son prochain affrontement, tout le monde attend désormais de voir si elle saura réaliser ses objectifs et prouver être une véritable adversaire dans son match pour le titre.</p>\n<p>Lors de AfterShock du 5 Octobre 2026, Yoko Yamamoto a décroché une victoire surprenante sur Makura tout en prenant une longueur d'avance sur sa rivale dans leur rivalité. La crise de Makura à l'extérieur du ring a fait clairement ressortir ses mauvaises intentions, car ses plans ont été déjoués par sa défaite. Lors de Ultimate Ascension 2026, Yoko Yamamoto a remporté la victoire sur Makura dans un No Holds Barred Match pour le Women's Television Championship dans un match très attendu. Les fans s'attendait à ce que ce match mette fin à leur rivalité, mais il est clair qu'aucune des deux n'est prête à enterrer la hache de guerre. Lors de AfterShock du 12 Octobre, Makura a demandé à Yoko de venir la confronter sur le ring et l'a défié au combat. La championne a accepté, ce qui signifie qu'elle affrontera officiellement Makura très prochainement à nouveau.</p>"
-            _block: texte
-        espace: false
+    - blocs:
+      - texte: '<p>Lors de AfterShock du 31 Août, Yoko Yamamoto prend la fuite et refuse d''affronter Makura. La semaine suivante, le 7 Septembre, Makura apparaît dans une vignette où elle place le collier de Yoko sur une poupée et déclare que Yoko ne peut pas lui échapper.</p>
+
+          <p>Lors de AfterShock du 28 Septembre, Makura est montée sur le ring pour se mettre tout les fans dans la poche. Après sa promesse de gagner son prochain affrontement, tout le monde attend désormais de voir si elle saura réaliser ses objectifs et prouver être une véritable adversaire dans son match pour le titre.</p>
+
+          <p>Lors de AfterShock du 5 Octobre 2026, Yoko Yamamoto a décroché une victoire surprenante sur Makura tout en prenant une longueur d''avance sur sa rivale dans leur rivalité. La crise de Makura à l''extérieur du ring a fait clairement ressortir ses mauvaises intentions, car ses plans ont été déjoués par sa défaite. Lors de Ultimate Ascension 2026, Yoko Yamamoto a remporté la victoire sur Makura dans un No Holds Barred Match pour le Women''s Television Championship dans un match très attendu. Les fans s''attendait à ce que ce match mette fin à leur rivalité, mais il est clair qu''aucune des deux n''est prête à enterrer la hache de guerre. Lors de AfterShock du 12 Octobre, Makura a demandé à Yoko de venir la confronter sur le ring et l''a défié au combat. La championne a accepté, ce qui signifie qu''elle affrontera officiellement Makura très prochainement à nouveau.</p>
+
+          <p>Lors de AfterShock du 19 Octobre, Makura s''approche du cou de Yoko dans les vestiaires, les crocs sortis. Yoko arrive sur le ring mordue et affaiblie : Makura la bat et devient Women''s Television Champion. La semaine suivante, le 26 Octobre, Yoko apparaît transformée et rejoint The Ministry. Les deux anciennes rivales font désormais équipe : lors de AfterShock du 9 Novembre, elles battent Calamity et Vivi Palette.</p>'
+        _block: texte
+      espace: false
+  - titre: Women's Television Champion (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Makura remporte le Women's Television Championship pour la 2e fois. Lors de AfterShock du 26 Octobre, elle conserve son titre face à Mimi et est vue aux côtés de The Ministry, que Yoko Yamamoto, transformée, rejoint le même soir. Lors de Shock Wave, le 14 Novembre, elle conserve son titre face à Cynthia Garcia et Ruin, puis face à Vivi Palette lors de Supreme Confrontation, le 28 Novembre.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

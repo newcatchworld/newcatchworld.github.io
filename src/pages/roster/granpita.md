@@ -58,6 +58,20 @@ sections:
               la fin d’année 2025.</p>
             _block: texte
         espace: false
+  - titre: NCW World Tag Team Champion avec Les Loubards et Perte du titre (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Uprising du 27 Août, Granpita et Rider battent The Blackout et remportent le NCW World Tag Team Championship, alors vacant, pour Les Loubards. Lors d''Invasion, le 26 Septembre, ils battent les Usos.</p>
+
+          <p>Lors de Shock Wave, le 14 Novembre, ils conservent leurs titres face à The Anarchists sur un double décompte à l''extérieur. Le 28 Novembre, à Supreme Confrontation, The Anarchists finissent par leur prendre les ceintures, après un règne de 93 jours.</p>'
+  - titre: King of the Ring et NCW World Champion (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Granpita devient le tout premier King of the Ring de la NCW en battant Dreynnito en finale lors de Uprising du 1 Octobre, après avoir battu Marcus Drake, Maetys et Dan dans le tournoi.</p>
+
+          <p>En décembre, il se tourne vers le NCW World Championship de Darth. Lors de Uprising du 10 Décembre, Granpita et Amber Weaver battent Darth et Yavanah. Lors d''Annihilation, le 19 Décembre, Granpita s''incline face à Darth dans un Ladder Match, mais il obtient une seconde chance : lors de Uprising du 24 Décembre, il bat Darth et devient NCW World Champion pour la première fois.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

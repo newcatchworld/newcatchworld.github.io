@@ -31,6 +31,11 @@ sections:
               grands matchs de sa jeune carrière dès ses débuts.</p>
             _block: texte
         espace: false
+  - titre: The Vanguard (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Phenom, Antho et Baldwin s'allient pour former The Vanguard. Ils disputent leur premier match en équipe lors de AfterShock du 9 Novembre et s'inclinent face à The Ministry et Godefroy.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

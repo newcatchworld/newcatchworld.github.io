@@ -21,7 +21,12 @@ infos: []
 palmares: "-"
 carriere: 2025-...
 historique: []
-sections: []
+sections:
+  - titre: The Nation (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de AfterShock du 14 Décembre, Blackstar affronte Dreynnito avec Shoot Hudson comme manager et s'incline. Ce rapprochement mène à son entrée dans The Nation, officialisée à Annihilation, le 19 Décembre, le soir où Aric Diamond et Shoot Hudson deviennent NCW World Tag Team Champions.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

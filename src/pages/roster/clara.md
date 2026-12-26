@@ -72,13 +72,12 @@ sections:
         espace: false
   - titre: Women's National Champion (2026-...)
     colonnes:
-      - blocs:
-          - texte: >-
-              <p>Lors d'Ultimate Ascension 2026, Clara remporte le Women's
-              National Championship dans un Triple Ladder Match en battant Just
-              Emy et Riley Blackwell.</p>
-            _block: texte
-        espace: false
+    - blocs:
+      - texte: '<p>Lors d''Ultimate Ascension 2026, Clara remporte le Women''s National Championship dans un Triple Ladder Match en battant Just Emy et Riley Blackwell.</p>
+
+          <p>Just Emy cherche ensuite à reprendre son titre. Elle bat Clara lors de Uprising du 26 Novembre, mais Clara conserve le Women''s National Championship face à elle le 3 Décembre, puis la bat encore le 17 Décembre.</p>'
+        _block: texte
+      espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

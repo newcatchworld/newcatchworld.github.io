@@ -17,7 +17,14 @@ infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Les Visiteurs, Diamond Tag Team Champion et Perte du titre (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Blood &amp; Honor, le 1 Mars 2026, Godefroy et Jacquouille battent Les Petits Gigolos (Duc Geosta et Kermitt) et deviennent les tout premiers Diamond Tag Team Champions. Lors de SummerBreak, le 1 Août, Les Petits Gigolos prennent leur revanche et remportent le titre. Les Visiteurs échouent à le récupérer lors de AfterShock du 17 Août.</p>
+
+          <p>Ils se relancent en battant The Acolytes lors de AfterShock du 14 Septembre. Lors de AfterShock du 21 Décembre, ils battent The Nation, tout juste devenus NCW World Tag Team Champions.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

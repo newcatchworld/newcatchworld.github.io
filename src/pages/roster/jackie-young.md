@@ -25,7 +25,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Jackie Young dispute son premier match à la NCW lors de Uprising du 19 Novembre et s'incline face à Yavanah. Lors d'Annihilation, le 19 Décembre, elle perd face à Natalia Suliega.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

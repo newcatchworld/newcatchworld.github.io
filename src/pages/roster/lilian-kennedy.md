@@ -20,7 +20,19 @@ biographie: >-
   Hope, montrant qu’elle n’hésite pas à attaquer avant même que la cloche ne
   sonne.</p>
 historique: []
-sections: []
+sections:
+  - titre: Crimson Veil et Rivalité avec The Obsession (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de Revolution, le 18 Juillet, Crimson Veil (Lilian Kennedy et Morgane Lovecraft) et The Obsession (Clara et Hope) se quittent sur un match nul. Avec Ruby, elles s'inclinent face au trio au complet lors de Uprising du 6 Août, avant de battre Hope et Naksyh la semaine suivante, le 13 Août. Lors de Uprising du 10 Décembre, elles se battent avec TYPE AV avant même la cloche et perdent le match.</p>
+  - titre: NCW Women's World Champion et Perte du titre (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Uprising du 8 Octobre, Lilian Kennedy bat Amber Weaver et devient NCW Women''s World Champion. Son premier règne dure 37 jours : lors de Shock Wave, le 14 Novembre, elle perd le titre face à Riley Blackwell. Elle le reprend cinq jours plus tard, lors de Uprising du 19 Novembre.</p>
+
+          <p>Lors de Supreme Confrontation, le 28 Novembre, elle bat Aphrodite dans un duel entre championnes. Lors d''Annihilation, le 19 Décembre, Lilian Kennedy perd le titre face à Yavanah, après un second règne de 30 jours.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

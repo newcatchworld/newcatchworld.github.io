@@ -25,7 +25,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Présente aux côtés de Jack Kincaid, Erica Fenwick dispute son premier match à la NCW lors de Uprising du 3 Décembre. Avec Deci et Riley Blackwell, elle s'incline face à Naksyh, Yavanah et Queen Hope.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

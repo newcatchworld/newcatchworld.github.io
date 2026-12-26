@@ -29,11 +29,20 @@ sections:
   - blocs:
     - _block: texte
       texte: '<p>Rider a connu une grosse montée en puissance. Il participe à l''Elimination Chamber masculin de Blood &amp; Honor 2026 après avoir gagné sa qualification contre Lotux. Après la Chamber, il obtient une opportunité contre Marlin : Ring World Championship, Marlin def. Rider Même avec cette défaite, il reste installé comme une superstar du haut de carte.</p>'
-- titre: National Champion (2026-...)
+- titre: National Champion et Perte du titre (2026)
   colonnes:
   - blocs:
     - _block: texte
-      texte: <p>Lors de Uprising du 8 Octobre, Rider bat Ananke dans un Ladder Match et devient National Champion.</p>
+      texte: '<p>Lors de Uprising du 8 Octobre, Rider bat Ananke dans un Ladder Match et devient National Champion.</p>
+
+        <p>Lors de Uprising du 12 Novembre, Ananke prend sa revanche et reprend le titre à Rider, après un règne de 35 jours. Rider tente ensuite de le récupérer face au nouveau champion, Dan, mais s''incline lors de Uprising du 10 Décembre puis du 17 Décembre.</p>'
+- titre: NCW World Tag Team Champion avec Les Loubards et Perte du titre (2026)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: '<p>Lors de Uprising du 27 Août, Granpita et Rider battent The Blackout et remportent le NCW World Tag Team Championship, alors vacant, pour Les Loubards. Lors d''Invasion, le 26 Septembre, ils battent les Usos.</p>
+
+        <p>Lors de Shock Wave, le 14 Novembre, ils conservent leurs titres face à The Anarchists sur un double décompte à l''extérieur. Le 28 Novembre, à Supreme Confrontation, The Anarchists finissent par leur prendre les ceintures, après un règne de 93 jours.</p>'
 biographie: |-
   <p>Avec son style suisse unique et sa tenue alpine, Rider est aussi coriace que charmant. Ses matchs sont un mélange d'élégance et de brutalité.</p>
   <p>- A remporté plusieurs victoires avec Sora Knight contre des équipes redoutables.</p>

@@ -10,11 +10,22 @@ ville_origine: Tokyo, Japon
 carriere: 2026-...
 palmares: 'Twitch Women''s Champion : 1 Fois'
 sections:
-- titre: Women's Television Champion et Rivalité avec Makura (2026-...)
+- titre: Women's Television Champion, Perte du titre et Rivalité avec Makura (2026-...)
   colonnes:
   - blocs:
     - _block: texte
-      texte: |-
-        <p>Lors de AfterShock du 28 Septembre, Makura est montée sur le ring pour se mettre tout les fans dans la poche. Après sa promesse de gagner son prochain affrontement, tout le monde attend désormais de voir si elle saura réaliser ses objectifs et prouver être une véritable adversaire dans son match pour le titre.</p>
-        <p>Lors de AfterShock du 5 Octobre 2026, Yoko Yamamoto a décroché une victoire surprenante sur Makura tout en prenant une longueur d'avance sur sa rivale dans leur rivalité. La crise de Makura à l'extérieur du ring a fait clairement ressortir ses mauvaises intentions, car ses plans ont été déjoués par sa défaite. Lors de Ultimate Ascension 2026, Yoko Yamamoto a remporté la victoire sur Makura dans un No Holds Barred Match pour le Women's Television Championship dans un match très attendu. Les fans s'attendait à ce que ce match mette fin à leur rivalité, mais il est clair qu'aucune des deux n'est prête à enterrer la hache de guerre. Lors de AfterShock du 12 Octobre, Makura a demandé à Yoko de venir la confronter sur le ring et l'a défié au combat. La championne a accepté, ce qui signifie qu'elle affrontera officiellement Makura très prochainement à nouveau.</p>
+      texte: '<p>Lors de AfterShock du 27 Juillet, Yoko Yamamoto bat Mimi, Emilie, Kerry Watts et Madison Payne dans un Ladder Match et remporte le titre, alors vacant, qui deviendra le Women''s Television Championship.</p>
+
+        <p>Lors de AfterShock du 31 Août, Yoko Yamamoto prend la fuite et refuse d''affronter Makura. La semaine suivante, le 7 Septembre, Makura apparaît dans une vignette où elle place le collier de Yoko sur une poupée et déclare que Yoko ne peut pas lui échapper.</p>
+
+        <p>Lors de AfterShock du 28 Septembre, Makura est montée sur le ring pour se mettre tout les fans dans la poche. Après sa promesse de gagner son prochain affrontement, tout le monde attend désormais de voir si elle saura réaliser ses objectifs et prouver être une véritable adversaire dans son match pour le titre.</p>
+
+        <p>Lors de AfterShock du 5 Octobre 2026, Yoko Yamamoto a décroché une victoire surprenante sur Makura tout en prenant une longueur d''avance sur sa rivale dans leur rivalité. La crise de Makura à l''extérieur du ring a fait clairement ressortir ses mauvaises intentions, car ses plans ont été déjoués par sa défaite. Lors de Ultimate Ascension 2026, Yoko Yamamoto a remporté la victoire sur Makura dans un No Holds Barred Match pour le Women''s Television Championship dans un match très attendu. Les fans s''attendait à ce que ce match mette fin à leur rivalité, mais il est clair qu''aucune des deux n''est prête à enterrer la hache de guerre. Lors de AfterShock du 12 Octobre, Makura a demandé à Yoko de venir la confronter sur le ring et l''a défié au combat. La championne a accepté, ce qui signifie qu''elle affrontera officiellement Makura très prochainement à nouveau.</p>
+
+        <p>Lors de AfterShock du 19 Octobre, Makura s''approche du cou de Yoko dans les vestiaires, les crocs sortis. Yoko arrive sur le ring mordue et affaiblie : Makura la bat et devient Women''s Television Champion. La semaine suivante, le 26 Octobre, Yoko apparaît transformée et rejoint The Ministry. Les deux anciennes rivales font désormais équipe : lors de AfterShock du 9 Novembre, elles battent Calamity et Vivi Palette.</p>'
+- titre: Transformation et The Ministry (2026-...)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: <p>Mordue par Makura le 19 Octobre, Yoko Yamamoto apparaît transformée lors de AfterShock du 26 Octobre et rejoint The Ministry. Elle fait ensuite équipe avec Makura, son ancienne rivale.</p>
 ---

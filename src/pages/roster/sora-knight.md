@@ -54,6 +54,11 @@ sections:
               confrontation directe.</p>
             _block: texte
         espace: false
+  - titre: Victoire à Shock Wave et Iron League (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de Shock Wave, le 14 Novembre, Sora Knight remporte le Parking Brawl Match face à Tom Vachon, Mr. Cobr4k, Dexter, Marcus Drake, Marlin, Terry Shockey et R32. Il lance ensuite parfaitement son Iron League en battant Ananke lors de Uprising du 10 Décembre, puis Terry Shockey à Annihilation, le 19 Décembre.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

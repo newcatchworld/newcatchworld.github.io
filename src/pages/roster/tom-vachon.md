@@ -17,7 +17,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Fin du poste de General Manager et Rivalité avec Marlin (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Uprising du 15 Octobre, Tom Vachon, General Manager d''Uprising, annonce qu''il devient catcheur et se retrouve face à Marlin. La semaine suivante, le 22 Octobre, Marlin le bat par soumission. Lors de Uprising du 5 Novembre, Tom Vachon prend sa revanche dans un Hell in a Cell Match 3 contre 3 : avec Terry Shockey et Darth, il bat Marlin, Marcus Drake et Dan.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

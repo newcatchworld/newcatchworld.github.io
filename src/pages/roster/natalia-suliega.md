@@ -15,7 +15,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Natalia Suliega et Mara Holloway réussissent leurs débuts lors de AfterShock du 30 Novembre en battant ensemble Aphrodite et Calamity.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

@@ -23,12 +23,21 @@ biographie: >-
   seulement respectée.</p>
 historique: []
 sections:
-  - titre: Débuts, et NCW Women's Champion (2026-...)
+  - titre: Débuts, NCW Women's Champion et Perte du titre (2026)
     colonnes:
-      - blocs:
-          - texte: "<p>Amber Weaver devient NCW Women's Champion lors de SummerBreak 2026 en battant Becca Kaplan. Les deux femmes se réaffrontent à Uprising le 13 août, où Amber Weaver conserve son \_titre. Lors de Revolution, le 6 septembre, elle conserve son titre face à Haze. Lors d'Invasion, Amber Weaver bat Sol Ruca.</p>"
-            _block: texte
-        espace: false
+    - blocs:
+      - texte: '<p>Amber Weaver devient NCW Women''s Champion lors de SummerBreak 2026 en battant Becca Kaplan. Les deux femmes se réaffrontent à Uprising le 13 août, où Amber Weaver conserve son  titre. Lors de Revolution, le 6 septembre, elle conserve son titre face à Haze. Lors d''Invasion, Amber Weaver bat Sol Ruca.</p>
+
+          <p>Lors de Uprising du 8 Octobre, Amber Weaver perd le titre face à Lilian Kennedy, après un règne de 67 jours. Elle ne parvient pas à le récupérer et s''incline encore face à Lilian Kennedy le 15 Octobre.</p>'
+        _block: texte
+      espace: false
+  - titre: Rivalité avec Yavanah (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Uprising du 6 Août, Amber Weaver bat Yavanah, venue accompagnée de Becca Kaplan. La semaine suivante, le 13 Août, Amber va plus loin : sur le parking, elle projette Yavanah du haut d''une ambulance. Yavanah disparaît alors des rings pendant plus de deux mois.</p>
+
+          <p>Elle fait son retour surprise lors de Uprising du 31 Octobre : après la victoire de Riley Blackwell sur Amber, elle apparaît sur la rampe d''entrée et attaque sa rivale pour se venger de l''ambulance. Lors de Uprising du 5 Novembre, l''équipe de Yavanah bat celle d''Amber dans un Hell in a Cell Match 3 contre 3. La semaine suivante, le 12 Novembre, Yavanah détourne l''attention d''Amber avec sa musique, puis tente de l''attaquer depuis le public pendant son match face à Lilian Kennedy, qui en profite pour gagner. Le 19 Novembre, Amber répond en attaquant Yavanah pendant son entrée, sans l''empêcher de battre Jackie Young. Yavanah bat ensuite Amber en un contre un le 26 Novembre. Le 10 Décembre, Amber Weaver répond en battant Yavanah et Darth avec Granpita. Lors de Uprising du 24 Décembre, les deux rivales s''affrontent dans un No Holds Barred Match : Yavanah s''impose et conserve le NCW Women''s World Championship.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

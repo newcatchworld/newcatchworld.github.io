@@ -51,6 +51,18 @@ sections:
               dans un Street Fight match ; El Jefe Mike bat Djow.</p>
             _block: texte
         espace: false
+  - titre: Television Champion (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de SummerBreak, le 2 Août, Djow bat Antho et devient Television Champion, un titre qui s''appelle encore Twitch Championship. Il s''installe comme un champion solide : il conserve son titre face à Dreynnito dans un No Holds Barred Match lors de AfterShock du 10 Août, face à Blackstar le 24 Août, face à Baldwin le 14 Septembre, puis face à Sundae et Shoot Hudson le 9 Novembre.</p>'
+  - titre: Rivalité avec Tyler Cole (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de AfterShock du 16 Novembre, Tyler Cole se retrouve face à face avec Djow après la défaite de ce dernier contre Zack. La semaine suivante, le 23 Novembre, Djow conserve le Television Championship face à lui, puis le bat encore le 30 Novembre et le 7 Décembre.</p>
+
+          <p>Lors de AfterShock du 14 Décembre, Djow vient de faire abandonner Baldwin quand Tyler Cole déclenche un piège avec la cage. Lors d''Annihilation, le 19 Décembre, Djow bat Tyler Cole et Zack dans un 3-Way Match et conserve son titre.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

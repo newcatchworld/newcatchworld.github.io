@@ -22,7 +22,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Madison Carter dispute son premier match à la NCW lors de AfterShock du 12 Octobre et s'incline face à Aphrodite, avant que Hiaraa ne les attaque toutes les deux. Elle obtient sa première victoire lors de AfterShock du 26 Octobre en battant Calamity, puis fait partie de l'équipe AfterShock victorieuse à Supreme Confrontation, le 28 Novembre.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

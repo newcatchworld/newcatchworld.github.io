@@ -34,4 +34,9 @@ sections:
         <p>John Rimbaud connaît une trajectoire riche en événements. Après avoir perdu les Ring Tag Team Championships à Catchfest, il se repositionne rapidement comme leader stratégique de La Résistance. Le 25 septembre et le 2 octobre à Uprising, il enchaîne les victoires sur Sundae, avant de subir plusieurs revers face à ce dernier.</p>
         <p>Le 24 novembre à AfterShock, Rimbaud bat Bonono dans un match marqué par une embuscade préméditée de Bonono avant la cloche. Malgré cette attaque, Rimbaud s’impose et prouve sa résilience. La rivalité entre La Résistance et The Anarchists devient l’un des piliers de Catch Attack, culminant à Supreme Confrontation 2025, où The Anarchists conservent les titres face à Rimbaud &amp; Pector El Polo.</p>
         <p>Malgré cette défaite, Rimbaud reste un pilier du main event par équipes et un stratège redouté dans les coulisses.</p>
+- titre: Fin de La Résistance et Rivalité avec Pector (2026)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: '<p>Lors de Revolution, le 18 Juillet, John Rimbaud et Pector battent Les Loubards (Granpita et R32) sous le nom de La Résistance. L''alliance vole en éclats lors de Uprising du 13 Août : après la victoire de Pector face à Ananke, John Rimbaud attaque les deux hommes. Il trahit ainsi son partenaire et met fin à La Résistance. Lors de Revolution, le 6 Septembre, les deux anciens champions par équipe s''affrontent, et Pector remporte le match.</p>'
 ---

@@ -24,7 +24,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Keylo réussit ses débuts lors de Uprising du 19 Novembre en battant The Killer Clowns avec Niles Pratt et Tom Vachon. Lors de Uprising du 17 Décembre, il fait équipe avec The Blackout, mais The Killer Clowns prennent leur revanche.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

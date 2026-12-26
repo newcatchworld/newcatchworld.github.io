@@ -21,7 +21,14 @@ biographie: >-
   imprévisible. Il ne parle pas beaucoup, mais ses actions dans le ring parlent
   pour lui.</p>
 historique: []
-sections: []
+sections:
+  - titre: National Champion et Perte du titre (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de SummerBreak, le 2 Août, Ananke bat Maetys et devient National Champion. Lors de Uprising du 13 Août, il s''incline face à Pector, puis John Rimbaud attaque les deux hommes après le match. Il conserve son titre face à Mr. Cobr4k lors de Uprising du 3 Septembre. Lors de Uprising du 8 Octobre, il perd le titre face à Rider dans un Ladder Match, après un règne de 67 jours.</p>
+
+          <p>Lors de Uprising du 12 Novembre, Ananke prend sa revanche sur Rider et devient National Champion pour la 2e fois. Ce second règne est très court : deux jours plus tard, à Shock Wave, il perd le titre face à Dan.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

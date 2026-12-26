@@ -29,6 +29,15 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Sundae affronte Phenom à SummerBreak en août 2026 pour le titre Diamond qui est vacant, et gagne le titre. À AfterShock le lendemain, un match revanche a lieu entre les deux hommes et Phenom remporte le Diamond Championship, écourtant le règne de Sundae à seulement 24 h. La semaine suivante, les deux hommes s'affrontent à nouveau dans un match où le titre n'est pas en jeu, mais dans un Iron Man Match de 15 minutes, remporté par Phenom.</p>
+- titre: Diamond Tag Team Champion, Perte du titre et Rivalité avec The Ministry (2026-...)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: '<p>Lors de SummerBreak, le 1 Août, Duc Geosta et Kermitt battent Les Visiteurs et remportent le Diamond Tag Team Championship pour Les Petits Gigolos. Ils conservent leurs titres face aux mêmes adversaires lors de AfterShock du 17 Août.</p>
+
+        <p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves et Luscious) fait ses débuts en battant Les Petits Gigolos et The Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine suivante, le 26 Octobre, Sundae fait semblant de tendre la main à Luscious avant de le gifler, mais Luscious remporte leur match.</p>
+
+        <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta et Sundae dans un Extreme Tag Team Match et remporte le Diamond Tag Team Championship, mettant fin à un règne de 105 jours. Lors de AfterShock du 7 Décembre, une bagarre éclate avant même la cloche et Les Petits Gigolos battent les champions. La semaine suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry conserve finalement ses titres face à Duc Geosta et Sundae à Annihilation, le 19 Décembre.</p>'
 biographie: |-
   <p>Il tire sa force et sa puissance de son saint slip, comme inscrit fièrement dessus. Sundae est imprévisible et hilarant, mais surtout redoutable dans ses techniques. Ses adversaires ne savent jamais à quoi s’attendre avec lui.</p>
   <p>- Impressionne dans des matchs hardcore et extrêmes.</p>

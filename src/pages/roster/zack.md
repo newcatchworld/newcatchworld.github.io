@@ -17,7 +17,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Course au Television Championship (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de AfterShock du 16 Novembre, Zack bat Djow, le Television Champion. Cette victoire le place parmi les prétendants au titre, mais il ne parvient pas à le remporter dans le 3-Way Match d'Annihilation, le 19 Décembre, face à Djow et Tyler Cole. Lors de AfterShock du 21 Décembre, il s'incline à nouveau face à Djow dans l'Iron League.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

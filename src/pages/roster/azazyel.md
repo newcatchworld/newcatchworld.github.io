@@ -67,6 +67,13 @@ sections:
               dominante de la fédération.</p>
             _block: texte
         espace: false
+  - titre: NCW World Tag Team Champion et Perte du titre (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Shock Wave, le 14 Novembre, The Anarchists et Les Loubards se neutralisent sur un double décompte à l''extérieur, ce qui permet aux Loubards de garder leurs titres. Les deux équipes se retrouvent le 28 Novembre à Supreme Confrontation : The Anarchists battent Granpita et Rider et remportent le NCW World Tag Team Championship pour la 4e fois.</p>
+
+          <p>Lors de Uprising du 17 Décembre, ils sont surpris par Maetys et Junior Palmer. Deux jours plus tard, à Annihilation, ils perdent leurs titres face à The Nation, après un règne de 21 jours. Ils se relancent lors de Uprising du 24 Décembre en battant The Killer Clowns dans un Tornado Tag Team Match.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

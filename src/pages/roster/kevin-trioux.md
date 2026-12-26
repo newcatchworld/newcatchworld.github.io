@@ -26,7 +26,12 @@ palmares: "-"
 carriere: 2026-...
 instagram: https://www.instagram.com/kevin_trioux_wolf/
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Kevin Trioux réussit ses débuts lors de AfterShock du 9 Novembre en battant Jason X. Lors de AfterShock du 7 Décembre, il crée la surprise dans l'Iron League en battant 0lys, le Diamond Champion.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

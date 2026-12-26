@@ -23,4 +23,10 @@ palmares: "-"
 carriere: 2026-...
 masquer_dans_liste: false
 brouillon: false
+sections:
+  - titre: Débuts avec Iron Dominion (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Grant Murphy et Yuri Bolek, qui forment Iron Dominion, réussissent leurs débuts lors de AfterShock du 16 Novembre. Avec Fraga Rousakis, ils battent The Acolytes et Dreynnito.</p>
 ---

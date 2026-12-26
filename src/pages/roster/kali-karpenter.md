@@ -18,7 +18,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Kali Karpenter dispute son premier match à la NCW lors de Uprising du 23 Juillet. Elle signe sa plus grande victoire lors de Uprising du 24 Décembre : avec Deci, elle bat TYPE AV, les NCW Women''s World Tag Team Champions.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

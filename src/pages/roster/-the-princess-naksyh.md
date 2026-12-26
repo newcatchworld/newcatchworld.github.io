@@ -25,7 +25,11 @@ sections:
   colonnes:
   - blocs:
     - _block: texte
-      texte: '<p>Naksyh commence 2026 en cherchant à monter dans la division féminine. Elle affronte notamment Becca Kaplan pour le Ring Women''s Championship mais échoue. Son évolution majeure arrive ensuite : elle rejoint Clara et Hope pour former The Obsession. Elle devient un élément important du trio, apportant un avantage numérique et renforçant leur domination.</p>'
+      texte: '<p>Naksyh commence 2026 en cherchant à monter dans la division féminine. Elle affronte notamment Becca Kaplan pour le Ring Women''s Championship mais échoue. Son évolution majeure arrive ensuite : elle rejoint Clara et Hope pour former The Obsession. Elle devient un élément important du trio, apportant un avantage numérique et renforçant leur domination.</p>
+
+        <p>Lors de Revolution, le 18 Juillet, Clara et Hope font match nul face à Crimson Veil. Lors de Uprising du 6 Août, le trio au complet bat Morgane Lovecraft, Lilian Kennedy et Ruby. Lors de Revolution, le 6 Septembre, The Obsession s''incline face à Becca Kaplan, Just Emy et Luna Snow.</p>
+
+        <p>Lors de Uprising du 31 Octobre, une nouvelle équipe se dresse face à The Obsession : TYPE AV (Kayleigh Von et Koyuki Arai), qui bat Clara et Hope. Lors de Shock Wave, le 14 Novembre, TYPE AV bat aussi Hope et Naksyh. Les deux équipes se retrouvent à Annihilation, le 19 Décembre, dans un Extreme Rules Tag Team Match pour les tout premiers NCW Women''s World Tag Team Championships, et Hope et Naksyh s''inclinent.</p>'
 biographie: |-
   <p>Technicienne redoutable et membre des Devil’s Warriors, Naksyh impressionne par sa précision et sa maîtrise technique. Elle forme un duo redoutable avec Dan. S’autoproclame "Princess" et adore le rose. Originaire de Belgique, elle est inséparable de son lapin Haru, qu’elle considère comme son petit prince.</p>
   <p>- Gagne en popularité grâce à son style distinct et son lapin Haru.</p>

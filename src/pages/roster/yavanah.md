@@ -60,8 +60,17 @@ sections:
         espace: false
   - titre: Retour et rivalité avec Amber Weaver (2026-...)
     colonnes:
-      - blocs: []
-        espace: true
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Uprising du 6 Août, Amber Weaver bat Yavanah, venue accompagnée de Becca Kaplan. La semaine suivante, le 13 Août, Amber va plus loin : sur le parking, elle projette Yavanah du haut d''une ambulance. Yavanah disparaît alors des rings pendant plus de deux mois.</p>
+
+          <p>Elle fait son retour surprise lors de Uprising du 31 Octobre : après la victoire de Riley Blackwell sur Amber, elle apparaît sur la rampe d''entrée et attaque sa rivale pour se venger de l''ambulance. Lors de Uprising du 5 Novembre, l''équipe de Yavanah bat celle d''Amber dans un Hell in a Cell Match 3 contre 3. La semaine suivante, le 12 Novembre, Yavanah détourne l''attention d''Amber avec sa musique, puis tente de l''attaquer depuis le public pendant son match face à Lilian Kennedy, qui en profite pour gagner. Le 19 Novembre, Amber répond en attaquant Yavanah pendant son entrée, sans l''empêcher de battre Jackie Young. Yavanah bat ensuite Amber en un contre un le 26 Novembre. Le 10 Décembre, Amber Weaver répond en battant Yavanah et Darth avec Granpita. Lors de Uprising du 24 Décembre, les deux rivales s''affrontent dans un No Holds Barred Match : Yavanah s''impose et conserve le NCW Women''s World Championship.</p>'
+      espace: true
+  - titre: NCW Women's World Champion (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors d'Annihilation, le 19 Décembre, Yavanah bat Lilian Kennedy et remporte le NCW Women's World Championship pour la 3e fois. Elle réussit sa première défense cinq jours plus tard, lors de Uprising du 24 Décembre, face à Amber Weaver.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

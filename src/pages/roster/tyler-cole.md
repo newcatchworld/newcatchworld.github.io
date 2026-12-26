@@ -23,7 +23,14 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts et Rivalité avec Djow (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de AfterShock du 16 Novembre, Tyler Cole se retrouve face à face avec Djow après la défaite de ce dernier contre Zack. La semaine suivante, le 23 Novembre, Djow conserve le Television Championship face à lui, puis le bat encore le 30 Novembre et le 7 Décembre.</p>
+
+          <p>Lors de AfterShock du 14 Décembre, Djow vient de faire abandonner Baldwin quand Tyler Cole déclenche un piège avec la cage. Lors d''Annihilation, le 19 Décembre, Djow bat Tyler Cole et Zack dans un 3-Way Match et conserve son titre.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

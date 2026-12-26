@@ -26,7 +26,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Von Walker fait des débuts remarqués lors de Uprising du 12 Novembre en battant Darth dans un No Disqualification Match, avec l'aide d'une intervention de Dan.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

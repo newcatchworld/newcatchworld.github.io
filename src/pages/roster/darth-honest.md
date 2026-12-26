@@ -68,10 +68,21 @@ sections:
         espace: false
   - titre: Rivalité avec Dan (2026-...)
     colonnes:
-      - blocs:
-          - texte: "<p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>\n<p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d'après-match, interrompue par Dan avant même qu'elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu'ils\_auront plus souvent l'occasion de s'affronter sur le ring.</p>"
-            _block: texte
-        espace: false
+    - blocs:
+      - texte: '<p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>
+
+          <p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d''après-match, interrompue par Dan avant même qu''elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu''ils auront plus souvent l''occasion de s''affronter sur le ring.</p>
+
+          <p>Lors de Uprising du 15 Octobre, Dan répond à l''Open Challenge de Darth et le bat. Darth prend sa revanche le 31 Octobre, puis les deux rivaux se retrouvent dans des équipes opposées le 5 Novembre, dans un Hell in a Cell Match 3 contre 3 remporté par l''équipe de Darth. Lors de Uprising du 12 Novembre, Dan intervient dans le No Disqualification Match entre Von Walker et Darth et coûte la victoire à son rival. La semaine suivante, le 19 Novembre, il le bat à nouveau.</p>'
+        _block: texte
+      espace: false
+  - titre: Mallette d'opportunité, NCW World Champion et Perte du titre (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de SummerBreak, le 1 Août, Darth passe tout près du NCW World Championship en s''inclinant face à Marlin dans un Hell in a Cell Match. Lors de Ultimate Ascension, le 10 Octobre, il décroche la mallette d''opportunité dans un 6-Man Ladder Match face à Dan, Maetys, Dreynnito, Boug Major et Darkwike.</p>
+
+          <p>Lors de Supreme Confrontation, le 28 Novembre, Darth encaisse sa mallette sur Pector, qui vient de battre 0lys, et devient NCW World Champion. Il conserve son titre face à Granpita dans un Ladder Match à Annihilation, le 19 Décembre, avant de le perdre face au même adversaire lors de Uprising du 24 Décembre, après un règne de 26 jours.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

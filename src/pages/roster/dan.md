@@ -110,10 +110,21 @@ sections:
         espace: false
   - titre: Rivalité avec Darth (2026-...)
     colonnes:
-      - blocs:
-          - texte: "<p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>\n<p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d'après-match, interrompue par Dan avant même qu'elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu'ils\_auront plus souvent l'occasion de s'affronter sur le ring.</p>"
-            _block: texte
-        espace: false
+    - blocs:
+      - texte: '<p>Lors de Uprising du 17 Septembre, Dan a proposé une poignée de main à Darth au début de leur match, avant de la retirer à la dernière minute, laissant son adversaire pantois. Avec ce geste, il est parvenu à perturber lourdement la concentration de son rival.</p>
+
+          <p>Lors de Uprising du 1 Octobre, Darth a célébré sa victoire avec une interview d''après-match, interrompue par Dan avant même qu''elle ne commence vraiment. La tension entre les deux Superstars est retombée malgré tout, avec une poignée de main respectueuse, sachant qu''ils auront plus souvent l''occasion de s''affronter sur le ring.</p>
+
+          <p>Lors de Uprising du 15 Octobre, Dan répond à l''Open Challenge de Darth et le bat. Darth prend sa revanche le 31 Octobre, puis les deux rivaux se retrouvent dans des équipes opposées le 5 Novembre, dans un Hell in a Cell Match 3 contre 3 remporté par l''équipe de Darth. Lors de Uprising du 12 Novembre, Dan intervient dans le No Disqualification Match entre Von Walker et Darth et coûte la victoire à son rival. La semaine suivante, le 19 Novembre, il le bat à nouveau.</p>'
+        _block: texte
+      espace: false
+  - titre: National Champion (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de Shock Wave, le 14 Novembre, Dan bat Ananke et devient National Champion pour la 3e fois.</p>
+
+          <p>Il conserve son titre deux fois face à Rider, lors de Uprising du 10 Décembre puis du 17 Décembre, et une fois face à Niles Pratt lors d''Annihilation, le 19 Décembre.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

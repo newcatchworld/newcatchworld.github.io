@@ -35,6 +35,11 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Antho trahit Dan en début d'année 2026 et effectue un heel turn. Les deux superstars s'affrontent lors de Battle Royale 2026 pour le Ring World Championship. Dan conserve son titre ; la rivalité s'arrête après ce match. Plus tard arrive la séparation des brands, Dan est envoyé à Uprising et Antho à AfterShock, cela confirme la séparation des Devil's Warriors.</p>
+- titre: The Vanguard (2026-...)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: <p>Phenom, Antho et Baldwin s'allient pour former The Vanguard. Ils disputent leur premier match en équipe lors de AfterShock du 9 Novembre et s'inclinent face à The Ministry et Godefroy.</p>
 - titre: Statistiques à Catchmania
   colonnes:
   - blocs:

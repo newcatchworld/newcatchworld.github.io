@@ -17,7 +17,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Laura Rossi dispute son premier match à la NCW lors de Uprising du 23 Juillet et s'incline face à Kitiana Baker.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

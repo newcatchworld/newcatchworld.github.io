@@ -40,6 +40,11 @@ sections:
               majeure de Catch Attack.</p>
             _block: texte
         espace: false
+  - titre: Course aux titres (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de SummerBreak, le 2 Août, Maetys s'incline face à Ananke pour le National Championship. Lors de Uprising du 5 Novembre, il remporte un Fatal 4-Way Match face à Ananke, Dan et Jack Kincaid et devient le challenger n°1 au NCW World Championship. Le 14 Novembre, à Shock Wave, il ne parvient pas à détrôner Pector.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

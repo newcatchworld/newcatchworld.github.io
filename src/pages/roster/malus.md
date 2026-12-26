@@ -20,7 +20,14 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts avec The Killer Clowns (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>The Killer Clowns arrivent à la NCW en novembre. Malus est le premier à se montrer, en battant Mr. Cobr4k lors de Uprising du 12 Novembre. Le trio composé de Malus, Mumpo et Hacksaw dispute son premier match la semaine suivante, le 19 Novembre, et s''incline face à Niles Pratt, Keylo et Tom Vachon.</p>
+
+          <p>Lors de Uprising du 17 Décembre, le trio obtient sa première victoire en battant The Blackout et Keylo. Lors de Uprising du 24 Décembre, Malus et Mumpo s''inclinent face à The Anarchists dans un Tornado Tag Team Match.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

@@ -30,7 +30,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Beverly Bush réussit ses débuts lors de AfterShock du 21 Décembre en battant Nina Drama.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

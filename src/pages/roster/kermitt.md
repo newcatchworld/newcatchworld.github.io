@@ -63,6 +63,15 @@ sections:
               Champions.</p>
             _block: texte
         espace: false
+  - titre: Diamond Tag Team Champion, Perte du titre et Rivalité avec The Ministry (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de SummerBreak, le 1 Août, Duc Geosta et Kermitt battent Les Visiteurs et remportent le Diamond Tag Team Championship pour Les Petits Gigolos. Ils conservent leurs titres face aux mêmes adversaires lors de AfterShock du 17 Août.</p>
+
+          <p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves et Luscious) fait ses débuts en battant Les Petits Gigolos et The Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine suivante, le 26 Octobre, Sundae fait semblant de tendre la main à Luscious avant de le gifler, mais Luscious remporte leur match.</p>
+
+          <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta et Sundae dans un Extreme Tag Team Match et remporte le Diamond Tag Team Championship, mettant fin à un règne de 105 jours. Lors de AfterShock du 7 Décembre, une bagarre éclate avant même la cloche et Les Petits Gigolos battent les champions. La semaine suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry conserve finalement ses titres face à Duc Geosta et Sundae à Annihilation, le 19 Décembre.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

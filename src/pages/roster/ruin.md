@@ -17,7 +17,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Ruin réussit ses débuts lors de AfterShock du 2 Novembre en battant Calamity et Lafraiseda avec Yoko Yamamoto. Lors de Shock Wave, le 14 Novembre, elle obtient déjà un match pour le Women's Television Championship, mais Makura conserve son titre face à elle et Cynthia Garcia.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

@@ -30,7 +30,12 @@ biographie: >-
   racontés. Et lorsqu'elle estime qu'une adversaire mérite son attention, il ne
   s'agit pas d'une menace : c'est un honneur avant la guerre.</p>
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Belle Ramsland réussit ses débuts lors de AfterShock du 2 Novembre en battant Nina Drama et Mimi avec Morgane. Lors de Supreme Confrontation, le 28 Novembre, elle fait partie de l'équipe AfterShock victorieuse. Lors d'Annihilation, le 19 Décembre, elle s'incline face à Aphrodite pour le Diamond Women's Championship, avant de faire équipe avec elle lors de AfterShock du 21 Décembre pour battre Madison Carter et Mimi.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

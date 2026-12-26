@@ -23,7 +23,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Salvador Ortiz dispute son premier match à la NCW lors de AfterShock du 7 Décembre et s'incline face à Baldwin.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

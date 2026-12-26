@@ -21,7 +21,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts et Finaliste du Queen of the Ring (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Calamity réussit ses débuts à la NCW lors de AfterShock du 27 Juillet en battant Makura et Laynie Luck avec Cynthia Garcia. Elle atteint ensuite la finale du tout premier Queen of the Ring en battant Mimi, Nina Drama et Lafraiseda, mais s'incline face à Hope lors de AfterShock du 28 Septembre.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

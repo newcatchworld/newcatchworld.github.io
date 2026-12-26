@@ -50,32 +50,19 @@ sections:
         espace: false
   - titre: Diamond Champion et perte du titre, Rivalité avec 0lys (2026-...)
     colonnes:
-      - blocs:
-          - texte: >-
-              <p>Phenom affronte Sundae à SummerBreak en août 2026 pour le titre
-              Diamond qui est vacant, et perd face à Sundae. À AfterShock le
-              lendemain, un match revanche a lieu entre les deux hommes et
-              Phenom remporte le Diamond Championship, écourtant le règne de
-              Sundae à seulement 24 h. La semaine suivante, les deux hommes
-              s'affrontent à nouveau dans un match où le titre n'est pas en jeu,
-              mais dans un Iron Man Match de 15 minutes, remporté par
-              Phenom.</p>
+    - blocs:
+      - texte: '<p>Phenom affronte Sundae à SummerBreak en août 2026 pour le titre Diamond qui est vacant, et perd face à Sundae. À AfterShock le lendemain, un match revanche a lieu entre les deux hommes et Phenom remporte le Diamond Championship, écourtant le règne de Sundae à seulement 24 h. La semaine suivante, les deux hommes s''affrontent à nouveau dans un match où le titre n''est pas en jeu, mais dans un Iron Man Match de 15 minutes, remporté par Phenom.</p>
 
-              <p>0lys remporte son premier titre mondial en répondant à l'Open
-              Challenge de Phenom pour le Diamond Championship le 21 septembre
-              2026 à AfterShock. La semaine suivante, le 28 Septembre, 0lys a
-              essayé de déconcentrer le challenger pendant son match face à
-              Godefroy en le provoquant et se moquant de lui depuis l'extérieur
-              du ring. Mais Phenom a trouvé la parade parfaite en jetant son
-              adversaire sur le champion. Ce dernier devra y réfléchir à deux
-              fois avant de se battre à la déloyale contre son adversaire pour
-              le titre. A AfterShock du 5 Octobre, 0lys et Phenom se sont mal
-              débrouillés et ont failli se saboter mutuellement en tant que
-              partenaires d'équipe. En tentant de s'utiliser l'un l'autre comme
-              marchepied vers la gloire, cela a mené à des engueulades entre les
-              rivaux, qui ont eu du mal contre The Acolytes.</p>
-            _block: texte
-        espace: false
+          <p>0lys remporte son premier titre mondial en répondant à l''Open Challenge de Phenom pour le Diamond Championship le 21 septembre 2026 à AfterShock. La semaine suivante, le 28 Septembre, 0lys a essayé de déconcentrer le challenger pendant son match face à Godefroy en le provoquant et se moquant de lui depuis l''extérieur du ring. Mais Phenom a trouvé la parade parfaite en jetant son adversaire sur le champion. Ce dernier devra y réfléchir à deux fois avant de se battre à la déloyale contre son adversaire pour le titre. A AfterShock du 5 Octobre, 0lys et Phenom se sont mal débrouillés et ont failli se saboter mutuellement en tant que partenaires d''équipe. En tentant de s''utiliser l''un l''autre comme marchepied vers la gloire, cela a mené à des engueulades entre les rivaux, qui ont eu du mal contre The Acolytes.</p>
+
+          <p>0lys confirme sa victoire en battant Phenom à Ultimate Ascension, le 10 Octobre, puis à AfterShock le 19 Octobre. Il le bat encore le 30 Novembre dans l''Iron League. Lors de AfterShock du 14 Décembre, 0lys conserve le Diamond Championship face à Phenom.</p>'
+        _block: texte
+      espace: false
+  - titre: The Vanguard (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Phenom, Antho et Baldwin s'allient pour former The Vanguard. Ils disputent leur premier match en équipe lors de AfterShock du 9 Novembre et s'inclinent face à The Ministry et Godefroy.</p>
   - titre: Statistiques à Catchmania
     colonnes:
       - blocs:

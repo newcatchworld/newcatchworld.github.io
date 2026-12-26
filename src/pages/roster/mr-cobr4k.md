@@ -21,5 +21,10 @@ sections:
       texte: |-
         <p>Mr. Cobr4k se fait connaître du public de Catch Attack dès Catchfest 2025, où il participe au Fatal 4-Way Showcase Match remporté par Rider. Malgré la défaite, son style agressif et imprévisible le place rapidement comme un compétiteur dangereux du midcard.</p>
         <p>Il participe ensuite à plusieurs matchs majeurs, notamment au 4v4 Elimination Tag Team Match à Supreme Confrontation 2025, faisant partie de l’équipe de Nitroz, Duc Geosta et Phenom. Bien que son équipe s’incline face à celle de Tito, Mr. Cobr4k démontre une endurance et une combativité remarquées.</p>
+- titre: Rivalité avec Marcus Drake (2026)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: <p>Lors de Uprising du 24 Septembre, Mr. Cobr4k est l'arbitre spécial du match entre Marcus Drake et Terry Shockey. Il refuse d'abord de compter le tombé et attaque Marcus Drake, avant d'être expulsé par un arbitre officiel ; Marcus Drake finit par gagner. Leur match prévu lors de Uprising du 31 Octobre est annulé à la suite d'une attaque de Terry Shockey.</p>
 date_naissance: '1988-06-17'
 ---

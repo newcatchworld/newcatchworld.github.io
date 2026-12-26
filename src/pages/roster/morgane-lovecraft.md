@@ -15,4 +15,15 @@ infos:
 biographie: |-
   <p>Originaire d’Albanie, Morgane Lovecraft impose une présence sombre et dominante. Son style intense et sa personnalité intimidante la rendent redoutable en un contre un. Elle aime briser mentalement ses adversaires.<br/>
   Elle a remporté plusieurs confrontations directes contre Clara dans leur rivalité explosive, notamment à Uprising, consolidant son statut de menace sérieuse dans la division féminine.</p>
+sections:
+  - titre: Crimson Veil et Rivalité avec The Obsession (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de Revolution, le 18 Juillet, Crimson Veil (Lilian Kennedy et Morgane Lovecraft) et The Obsession (Clara et Hope) se quittent sur un match nul. Avec Ruby, elles s'inclinent face au trio au complet lors de Uprising du 6 Août, avant de battre Hope et Naksyh la semaine suivante, le 13 Août. Lors de Uprising du 10 Décembre, elles se battent avec TYPE AV avant même la cloche et perdent le match.</p>
+  - titre: Women's National Champion et Perte du titre (2026)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de SummerBreak, le 2 Août, Morgane Lovecraft bat Kelly Valentine et devient Women's National Champion. Elle perd le titre face à Just Emy lors de Uprising du 10 Septembre, après un règne de 39 jours.</p>
 ---

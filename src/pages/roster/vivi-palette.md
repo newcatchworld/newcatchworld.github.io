@@ -25,7 +25,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Vivi Palette dispute son premier match à la NCW lors de AfterShock du 9 Novembre. Lors de AfterShock du 23 Novembre, elle crée la surprise en battant Hiaraa. Lors de Supreme Confrontation, le 28 Novembre, elle s'incline face à Makura pour le Women's Television Championship.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

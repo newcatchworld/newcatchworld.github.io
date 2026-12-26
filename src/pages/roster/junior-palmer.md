@@ -20,7 +20,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Junior Palmer crée la surprise pour ses débuts lors de Uprising du 17 Décembre : avec Maetys, il bat The Anarchists, alors NCW World Tag Team Champions.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

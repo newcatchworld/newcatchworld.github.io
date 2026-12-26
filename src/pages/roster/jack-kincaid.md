@@ -26,7 +26,12 @@ infos:
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Jack Kincaid réussit ses débuts lors de Uprising du 22 Octobre en battant Dan. Accompagné par Erica Fenwick, il s''impose ensuite dans l''Iron League : il bat Terry Shockey lors de Uprising du 17 Décembre, puis de nouveau Dan lors de Uprising du 24 Décembre.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

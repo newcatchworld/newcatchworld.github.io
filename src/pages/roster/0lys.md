@@ -47,23 +47,19 @@ sections:
         espace: false
   - titre: Diamond Champion (2026-...)
     colonnes:
-      - blocs:
-          - texte: >-
-              <p>0lys remporte son premier titre mondial en répondant à l'Open
-              Challenge de Phenom pour le Diamond Championship le 21 Septembre
-              2026 à AfterShock. La semaine suivante, le 28 Septembre, 0lys a
-              essayé de déconcentrer le challenger pendant son match face à
-              Godefroy en le provoquant et se moquant de lui depuis l'extérieur
-              du ring. Mais Phenom a trouvé la parade parfaite en jetant son
-              adversaire sur le champion. Ce dernier devra y réfléchir à deux
-              fois avant de se battre à la déloyale contre son adversaire pour
-              le titre. A AfterShock du 5 Octobre, 0lys et Phenom se sont mal
-              débrouillés et ont failli se saboter mutuellement en tant que
-              partenaires d'équipe. En tentant de s'utiliser l'un l'autre comme
-              marchepied vers la gloire, cela a mené à des engueulades entre les
-              rivaux, qui ont eu du mal contre The Acolytes.</p>
-            _block: texte
-        espace: false
+    - blocs:
+      - texte: '<p>0lys remporte son premier titre mondial en répondant à l''Open Challenge de Phenom pour le Diamond Championship le 21 Septembre 2026 à AfterShock. La semaine suivante, le 28 Septembre, 0lys a essayé de déconcentrer le challenger pendant son match face à Godefroy en le provoquant et se moquant de lui depuis l''extérieur du ring. Mais Phenom a trouvé la parade parfaite en jetant son adversaire sur le champion. Ce dernier devra y réfléchir à deux fois avant de se battre à la déloyale contre son adversaire pour le titre. A AfterShock du 5 Octobre, 0lys et Phenom se sont mal débrouillés et ont failli se saboter mutuellement en tant que partenaires d''équipe. En tentant de s''utiliser l''un l''autre comme marchepied vers la gloire, cela a mené à des engueulades entre les rivaux, qui ont eu du mal contre The Acolytes.</p>
+
+          <p>0lys confirme sa victoire en battant Phenom à Ultimate Ascension, le 10 Octobre, puis à AfterShock le 19 Octobre. Il le bat encore le 30 Novembre dans l''Iron League. Lors de AfterShock du 14 Décembre, 0lys conserve le Diamond Championship face à Phenom.</p>'
+        _block: texte
+      espace: false
+  - titre: Rivalité avec Fraga Rousakis (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de AfterShock du 26 Octobre, Fraga Rousakis apparaît pour la première fois à la NCW et attaque violemment 0lys, qui vient de perdre face à Baldwin. La semaine suivante, le 2 Novembre, il interrompt 0lys et cherche à le provoquer. Les deux hommes se font face, sans en venir au match.</p>
+
+          <p>Lors de Shock Wave, le 14 Novembre, Fraga Rousakis bat 0lys par décompte à l''extérieur, ce qui permet à 0lys de garder le Diamond Championship. Fraga le bat une deuxième fois à Annihilation, le 19 Décembre, dans l''Iron League. Deux jours plus tard, lors de AfterShock du 21 Décembre, 0lys a le dernier mot et conserve son titre face à lui.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

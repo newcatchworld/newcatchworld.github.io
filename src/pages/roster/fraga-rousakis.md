@@ -18,7 +18,14 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: Débuts et Rivalité avec 0lys (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: '<p>Lors de AfterShock du 26 Octobre, Fraga Rousakis apparaît pour la première fois à la NCW et attaque violemment 0lys, qui vient de perdre face à Baldwin. La semaine suivante, le 2 Novembre, il interrompt 0lys et cherche à le provoquer. Les deux hommes se font face, sans en venir au match.</p>
+
+          <p>Lors de Shock Wave, le 14 Novembre, Fraga Rousakis bat 0lys par décompte à l''extérieur, ce qui permet à 0lys de garder le Diamond Championship. Fraga le bat une deuxième fois à Annihilation, le 19 Décembre, dans l''Iron League. Deux jours plus tard, lors de AfterShock du 21 Décembre, 0lys a le dernier mot et conserve son titre face à lui.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

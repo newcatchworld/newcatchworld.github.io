@@ -21,7 +21,12 @@ infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
-sections: []
+sections:
+  - titre: The Blackout (2026-...)
+    colonnes:
+    - blocs:
+      - _block: texte
+        texte: <p>Lors de Uprising du 27 Août, Marcus Drake et Niles Pratt, réunis sous le nom de The Blackout, s'inclinent face aux Loubards (Granpita et Rider) pour le NCW World Tag Team Championship, alors vacant. Ils refont équipe avec Keylo lors de Uprising du 17 Décembre, mais perdent face à The Killer Clowns.</p>
 masquer_dans_liste: false
 brouillon: false
 ---
