@@ -420,6 +420,11 @@ content:
         label: Ville d'origine
         type: string
         default: "-"
+      - name: date_naissance
+        label: Date de naissance (seul l'âge s'affiche, il augmente tout seul ; jour inconnu = mettre une date approximative)
+        type: date
+        options:
+          format: yyyy-MM-dd
       - name: infos
         label: Autres infos (taille, poids, manager…)
         type: object

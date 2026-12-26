@@ -12,11 +12,10 @@ presentation: >-
 surnom: The Champ
 prise_de_finition: Pedigree
 ville_origine: ""
+date_naissance: '1987-03-30'
 infos:
   - titre: Pays Natal
     valeur: Belgique
-  - titre: Age
-    valeur: 39 Ans
 palmares: |-
   National Champion : 2 Fois
   NCW World Champion : 1 Fois

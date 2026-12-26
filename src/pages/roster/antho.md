@@ -6,6 +6,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a
 prise_de_finition: Crowning Glory
 carriere: 2024-..
 palmares: 'Twitch Champion : 1 Fois'
+date_naissance: '1997-12-23'
 infos:
 - titre: Pays Natal
   valeur: Belgique

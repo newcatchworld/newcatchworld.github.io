@@ -157,6 +157,14 @@ export default function (eleventyConfig) {
     return p && p.h !== null ? `${pad(p.h)}:${pad(p.mi)}` : "";
   });
   // "LDLC Arena - Lyon" -> { nom: "LDLC Arena", ville: "Lyon" }
+  // Âge du jour à partir de la date de naissance ; il se met à jour seul grâce à la reconstruction de chaque nuit
+  eleventyConfig.addFilter("age", (naissance) => {
+    const n = parseDate(naissance);
+    if (!n) return null;
+    const j = parseDate(aujourdhui());
+    const a = j.y - n.y - (j.m < n.m || (j.m === n.m && j.d < n.d) ? 1 : 0);
+    return a >= 0 ? a : null;
+  });
   eleventyConfig.addFilter("lieuVille", (l) => {
     const s = String(l || ""), i = s.lastIndexOf(" - ");
     return i > 0 ? { nom: s.slice(0, i), ville: s.slice(i + 3) } : { nom: s, ville: "" };
