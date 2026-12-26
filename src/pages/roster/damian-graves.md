@@ -28,7 +28,7 @@ sections:
     colonnes:
     - blocs:
       - _block: texte
-        texte: '<p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves et Luscious) fait ses débuts en battant Les Petits Gigolos et The Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine suivante, le 26 Octobre, Sundae fait semblant de tendre la main à Luscious avant de le gifler, mais Luscious remporte leur match. Le même soir, Yoko Yamamoto, transformée après la morsure de Makura, rejoint The Ministry.</p>
+        texte: '<p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves et Luscious) fait ses débuts en battant Les Petits Gigolos et The Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine suivante, le 26 Octobre, Sundae fait semblant de tendre la main à Luscious avant de le gifler, mais Luscious remporte leur match. Le même soir, Yoko Yamamoto, transformée après la morsure de Makura, rejoint The Ministry, dont Makura fait aussi partie.</p>
 
           <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta et Sundae dans un Extreme Tag Team Match et remporte le Diamond Tag Team Championship, mettant fin à un règne de 105 jours. Lors de AfterShock du 7 Décembre, une bagarre éclate avant même la cloche et Les Petits Gigolos battent les champions. La semaine suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry conserve finalement ses titres face à Duc Geosta et Sundae à Annihilation, le 19 Décembre.</p>'
 masquer_dans_liste: false

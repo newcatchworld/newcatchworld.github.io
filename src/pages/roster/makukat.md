@@ -5,6 +5,7 @@ contrat_fin: '2028-03-01'
 federations: []
 genre: femme
 show: aftershock
+clan: The Ministry
 banniere: /medias/videoframe_4179972.png
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibp89-28c4d74c-e4d6-4cd7-b3ef-1d703d05d81c.png/v1/fill/w_856,h_933,q_70,strp/makura_women_s_television_champion_by_thetitorup_dnibp89-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYnA4OS0yOGM0ZDc0Yy1lNGQ2LTRjZDctYjNlZi0xZDcwM2QwNWQ4MWMucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.B0ST8A923erFmyU5Rhoep4p8CuXKGjBI6tAEUPmfZzk
 surnom: The Iron Woman
@@ -69,11 +70,11 @@ sections:
           <p>Lors de AfterShock du 19 Octobre, Makura s''approche du cou de Yoko dans les vestiaires, les crocs sortis. Yoko arrive sur le ring mordue et affaiblie : Makura la bat et devient Women''s Television Champion. La semaine suivante, le 26 Octobre, Yoko apparaît transformée et rejoint The Ministry. Les deux anciennes rivales font désormais équipe : lors de AfterShock du 9 Novembre, elles battent Calamity et Vivi Palette.</p>'
         _block: texte
       espace: false
-  - titre: Women's Television Champion (2026-...)
+  - titre: Women's Television Champion et The Ministry (2026-...)
     colonnes:
     - blocs:
       - _block: texte
-        texte: <p>Makura remporte le Women's Television Championship pour la 2e fois. Lors de AfterShock du 26 Octobre, elle conserve son titre face à Mimi et est vue aux côtés de The Ministry, que Yoko Yamamoto, transformée, rejoint le même soir. Lors de Shock Wave, le 14 Novembre, elle conserve son titre face à Cynthia Garcia et Ruin, puis face à Vivi Palette lors de Supreme Confrontation, le 28 Novembre.</p>
+        texte: <p>Makura remporte le Women's Television Championship pour la 2e fois. Lors de AfterShock du 26 Octobre, elle conserve son titre face à Mimi et s'affiche avec The Ministry, le clan de Damian Graves et Luscious dont elle est membre. Yoko Yamamoto, transformée, les rejoint le même soir. Lors de Shock Wave, le 14 Novembre, elle conserve son titre face à Cynthia Garcia et Ruin, puis face à Vivi Palette lors de Supreme Confrontation, le 28 Novembre.</p>
 masquer_dans_liste: false
 brouillon: false
 ---
