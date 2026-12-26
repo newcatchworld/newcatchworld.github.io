@@ -14,6 +14,7 @@ palmares: |-
   Diamond Tag Team Champion : 1 Fois
   Twitch Champion : 1 Fois
 carriere: 2025-...
+instagram: https://www.instagram.com/geosta80/
 biographie: >-
   <p>Duc Geosta vient d’un duché en France, une région légendaire appelée
   "Aéroval", réputée pour ses falaises et ses vents puissants, où il a grandi en
