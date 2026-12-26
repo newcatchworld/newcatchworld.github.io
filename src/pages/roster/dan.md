@@ -1,5 +1,6 @@
 ---
 title: Dan
+federations: []
 genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uegmp.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_3936076.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWdtcC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.YJVAYnjGQ49lSoQyoF493fObFhN55WmO_4p9Reg-F30
@@ -14,6 +15,8 @@ ville_origine: ""
 infos:
   - titre: Pays Natal
     valeur: Belgique
+  - titre: Age
+    valeur: 39 Ans
 palmares: |-
   National Champion : 2 Fois
   NCW World Champion : 1 Fois
