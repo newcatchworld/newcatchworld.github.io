@@ -15,6 +15,7 @@ presentation: >-
   occasion de démontrer qu’elle peut évoluer à un niveau supérieur.</p>
 prise_de_finition: Butterfly DDT
 ville_origine: New-York
+date_naissance: '1999-07-27'
 infos: []
 palmares: "-"
 carriere: 2026-...

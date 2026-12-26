@@ -10,6 +10,7 @@ presentation: >-
   ses adversaires que par le résultat lui-même.</p>
 prise_de_finition: Fisherman Neckbreaker
 ville_origine: Norwich, Angleterre
+date_naissance: '2002-10-13'
 infos: []
 palmares: "-"
 carriere: 2026-...

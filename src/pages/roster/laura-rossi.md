@@ -10,6 +10,7 @@ presentation: >-
   mais pour forcer les autres femmes du roster à reconnaître sa valeur.</p>
 prise_de_finition: Rack Attack 2.0 / Rack Attack
 ville_origine: France
+date_naissance: '1998-07-11'
 infos: []
 palmares: "-"
 carriere: 2026-...

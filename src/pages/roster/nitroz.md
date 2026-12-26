@@ -34,4 +34,5 @@ biographie: |-
   <p>- A formé une équipe redoutable avec Rider, obtenant plusieurs victoires notables.</p>
   <p>- A participé à des rivalités contre Nitro Fury et La Révolte, avec des matchs spectaculaires.</p>
   <p>- S’est distingué par son agilité et son dynamisme dans des matchs par équipe.</p>
+date_naissance: '1995-04-14'
 ---

@@ -11,6 +11,7 @@ presentation: >-
   nom.</p>
 prise_de_finition: "-"
 ville_origine: Boston, Massachusetts
+date_naissance: '1992-11-28'
 infos: []
 palmares: "-"
 carriere: 2026-...

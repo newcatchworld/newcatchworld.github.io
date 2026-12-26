@@ -9,6 +9,7 @@ presentation: >-
   dans un état pire que celui dans lequel il l’a trouvé.</p>
 prise_de_finition: Cross Rhodes
 ville_origine: Blackpool, Angleterre
+date_naissance: '1990-09-14'
 infos: []
 palmares: "-"
 carriere: 2026-...

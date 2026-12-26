@@ -33,4 +33,5 @@ biographie: |-
   <p>Passionnée par la victoire, Mimi est une perfectionniste qui excelle dans chaque match. Son triomphe au Women’s Intercontinental Title montre qu'elle est une force avec laquelle il faut compter. Platineuse de jeux vidéo sur PlayStation, Mimi adore Tomb Raider, Life is Strange, et ses chats Gribouille et Boubou, qu’elle mentionne souvent avec fierté.</p>
   <p>- Devient la première Twitch Women's Champion à Winter is Coming.</p>
   <p>- Perte rapide du momentum après quelques défaites stratégiques.</p>
+date_naissance: '2001-02-18'
 ---

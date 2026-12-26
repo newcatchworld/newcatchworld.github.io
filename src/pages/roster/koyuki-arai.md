@@ -15,6 +15,7 @@ presentation: >-
   solo.</p>
 prise_de_finition: Tombstone Piledriver / Elevated Boston Crab
 ville_origine: Osaka, Japon
+date_naissance: '2002-03-15'
 infos:
   - titre: Taille
     valeur: 1,65 cm

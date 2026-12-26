@@ -13,6 +13,7 @@ presentation: >-
   rapproché de plusieurs membres de The Nation.</p>
 prise_de_finition: Claymore
 ville_origine: Bâton-Rouge, Louisiane
+date_naissance: '2000-09-23'
 infos:
   - titre: Taille
     valeur: 1,82 cm

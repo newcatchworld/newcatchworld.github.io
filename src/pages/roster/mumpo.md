@@ -10,6 +10,7 @@ presentation: >-
   contrôler du trio.</p>
 prise_de_finition: Whoopie Cushion
 ville_origine: Omaha, Nebraska
+date_naissance: '1989-12-03'
 infos:
   - titre: Taille
     valeur: 1,90 cm

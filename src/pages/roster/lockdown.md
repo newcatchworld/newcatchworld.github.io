@@ -17,4 +17,5 @@ biographie: |-
   <p>Lockdown ne parle jamais de son passé. Lorsqu’on lui demande d’où il vient, il donne toujours la même réponse : Sin City. Les nombreuses rumeurs entourant son histoire ne semblent d’ailleurs pas l’intéresser.</p>
   <p>Massif, violent et particulièrement difficile à arrêter une fois lancé, Lockdown traite chaque combat comme une punition à infliger plutôt que comme une compétition à gagner. Sa tenue orange et sa peinture de guerre entretiennent volontairement l’image d’un homme que l’on aurait préféré garder enfermé.</p>
   <p>À la NCW, il a trouvé en Jason X quelqu’un d’aussi marginal que lui. Ensemble, ils forment The Acolytes : Jason apporte l’imprévisibilité, Lockdown apporte la destruction. Et pour Lockdown, chaque adversaire n’est qu’une nouvelle condamnation à exécuter.</p>
+date_naissance: '1992-11-09'
 ---

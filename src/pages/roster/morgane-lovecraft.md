@@ -6,6 +6,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a
 prise_de_finition: Riptide
 carriere: 2026-...
 palmares: 'Women''s National Champion : 1 Fois'
+date_naissance: '1999-10-24'
 infos:
 - titre: Pays Natal
   valeur: Albanie

@@ -14,6 +14,7 @@ presentation: >-
   extrêmement sérieuse.</p>
 prise_de_finition: Snap DDT / Litasault
 ville_origine: Providence, Rhode Island
+date_naissance: '2000-07-29'
 infos:
   - titre: Taille
     valeur: 1,70 cm

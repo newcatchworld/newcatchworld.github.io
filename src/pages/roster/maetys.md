@@ -5,6 +5,7 @@ show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-cbe21f17-2477-4d97-88e1-44f0dec2f4ee.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS1jYmUyMWYxNy0yNDc3LTRkOTctODhlMS00NGYwZGVjMmY0ZWUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.GBvkPQNU3fE3iFOJ3AA7gZ8bpnyLDErIj84RpM8WHuI
 prise_de_finition: Willow's Bell / Fairy Tale Ending
 ville_origine: "-"
+date_naissance: '1996-04-05'
 infos: []
 palmares: "Ring Tag Team Champion : 1 Fois"
 carriere: 2024-...

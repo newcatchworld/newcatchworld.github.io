@@ -14,6 +14,7 @@ presentation: >-
   a déjà montré qu’il était capable de créer de grosses surprises.</p>
 prise_de_finition: The Stomp
 ville_origine: "-"
+date_naissance: '1995-06-04'
 infos:
   - titre: Taille
     valeur: 185 cm

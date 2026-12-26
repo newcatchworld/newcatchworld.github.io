@@ -28,4 +28,5 @@ sections:
       - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
       - 2025 |  | 1
       - '**TOTAL** | **0** | **1** | **0** | **0** | **0**'
+date_naissance: '1988-06-17'
 ---

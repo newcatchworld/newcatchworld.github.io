@@ -11,6 +11,7 @@ presentation: >-
   rester sous les projecteurs.</p>
 prise_de_finition: Psycho Trap
 ville_origine: New-York, États-Unis
+date_naissance: '2001-11-06'
 infos: []
 palmares: "-"
 carriere: 2026-...

@@ -9,6 +9,7 @@ presentation: >-
   semble prendre autant de plaisir à faire peur qu’à gagner.</p>
 prise_de_finition: Spinning Back Elbow / Omega Driver
 ville_origine: Le Côté Obscur
+date_naissance: '1993-08-21'
 infos:
   - titre: Taille
     valeur: 1,79 cm

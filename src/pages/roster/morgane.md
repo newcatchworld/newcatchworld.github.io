@@ -10,6 +10,7 @@ presentation: >-
   propre parcours et refuse d’être définie par les histoires des autres.</p>
 prise_de_finition: Michinoku Driver / Viper Bomb
 ville_origine: "-"
+date_naissance: '1997-03-08'
 infos: []
 palmares: "-"
 carriere: 2026-...

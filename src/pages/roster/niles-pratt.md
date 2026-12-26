@@ -14,6 +14,7 @@ presentation: >-
   en véritable ascension au sein de la NCW.</p>
 prise_de_finition: Rolling Thunder Stunner
 ville_origine: Black Forest, Australie
+date_naissance: '1987-02-16'
 infos: []
 palmares: "-"
 carriere: 2026-...

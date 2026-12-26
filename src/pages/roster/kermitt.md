@@ -11,6 +11,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a
 surnom: The Amphibious Menace
 prise_de_finition: Vertebreaker / Chokeslam
 ville_origine: "-"
+date_naissance: '1993-01-16'
 infos: []
 palmares: |-
   Diamond Tag Team Champion : 1 Fois

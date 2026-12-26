@@ -7,6 +7,7 @@ prise_de_finition: Shining Wizard
 carriere: 2024-...
 palmares: 'Ring Women''s Champion : 2 Fois'
 twitch: https://www.twitch.tv/princessnaxyh
+date_naissance: '1996-09-22'
 infos:
 - titre: Pays Natal
   valeur: Belgique

@@ -15,6 +15,7 @@ presentation: >-
   féminine par équipes.</p>
 prise_de_finition: Wheelbarrow Stunner / Steiner Screwdriver
 ville_origine: Hamilton, Ontario
+date_naissance: '2001-08-07'
 infos:
   - titre: Taille
     valeur: 1,55 cm
