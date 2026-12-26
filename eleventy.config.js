@@ -1,5 +1,6 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { ironLeague } from "./lib/iron-league.js";
+import { calculer, resume } from "./lib/statistiques.js";
 
 // URL d'une page à partir de son fichier : src/pages/roster/jason-x.md -> /pages/roster/jason-x.html
 function urlFromInput(inputPath) {
@@ -200,6 +201,25 @@ export default function (eleventyConfig) {
           if (b._block === "images")
             for (const i of b.liste || []) if (i.image || i.adresse) return i.image || i.adresse;
     return "";
+  });
+  // Statistiques des fiches (lib/statistiques.js), recalculées à chaque construction : la NCW et la ZPW ont chacune les leurs
+  let calculs = {};
+  eleventyConfig.on("eleventy.before", () => { calculs = {}; });
+  eleventyConfig.addFilter("statsFiche", (nom, url) => {
+    const fed = estZpw(url) ? "zpw" : "ncw";
+    calculs[fed] ??= fed === "zpw"
+      ? calculer({ resultats: ["src/zpw"], titres: ["src/zpw/championships"], urlTitres: "/zpw/championships/" })
+      : calculer({ resultats: ["src/pages"], titres: ["src/pages/championships"], urlTitres: "/pages/championships/" });
+    return resume(calculs[fed], nom, aujourdhui());
+  });
+  // Contrat : semaines restantes jusqu'à la date de fin
+  eleventyConfig.addFilter("contrat", (fin) => {
+    const f = dateKey(fin).slice(0, 10);
+    if (!f) return null;
+    const jours = Math.round((Date.parse(f) - Date.parse(aujourdhui())) / 864e5);
+    if (jours < 0) return { texte: "Expiré", etat: "expire" };
+    const s = Math.ceil(jours / 7);
+    return { texte: s < 1 ? "Dernier jour" : `${s} semaine${s > 1 ? "s" : ""}`, etat: s <= 8 ? "court" : "ok" };
   });
   // Numéro de version du CSS : force les navigateurs à recharger le style après chaque publication
   eleventyConfig.addGlobalData("versionCss", () => Date.now().toString(36));

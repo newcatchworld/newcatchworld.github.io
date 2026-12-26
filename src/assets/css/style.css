@@ -244,8 +244,9 @@ address { color: #ddd; margin-top: 1rem; }
 .fiche-ceinture img { max-width: 100%; height: auto; }
 .fiche-contenu { flex: 1; min-width: 0; }
 .fiche-onglets { list-style: none; padding: 0; margin: 0 0 24px; border-bottom: 1px solid #444; display: flex; gap: 24px; }
-.fiche-onglets li { font-size: 1.35rem; font-weight: 700; color: #fff; padding: 0 0 8px; position: relative; }
-.fiche-onglets li.actif::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--accent); border-radius: 2px; }
+.fiche-onglets button { background: none; border: 0; cursor: pointer; font-size: 1.35rem; font-weight: 700; color: #9a9a9a; padding: 0 0 8px; position: relative; white-space: nowrap; }
+.fiche-onglets button:hover, .fiche-onglets button[aria-selected=true] { color: #fff; }
+.fiche-onglets button[aria-selected=true]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--accent); border-radius: 2px; }
 .fiche-presentation { text-align: center; color: #ccc; font-size: 1.3rem; font-weight: 600; line-height: 1.6; }
 .fiche-presentation:empty { display: none; }
 .fiche-presentation p { margin: 0 0 1rem; }
@@ -258,7 +259,7 @@ address { color: #ddd; margin-top: 1rem; }
   .fiche { flex-direction: column; gap: 30px; }
   .fiche-carte { flex: none; width: 100%; max-width: 380px; margin: 0 auto; }
 }
-.fiche-nom, .fiche-onglets li, .fiche-presentation, .fiche-infos, .fiche-nom-grand { font-family: var(--police-titres); }
+.fiche-nom, .fiche-onglets button, .fiche-presentation, .fiche-infos, .fiche-nom-grand { font-family: var(--police-titres); }
 .fiche-infos strong { font-weight: 700; color: #ddd; }
 .fiche-carte-bas:not(:has(li, img)) { display: none; }
 .fiche-bio { text-align: center; color: #ddd; font-size: 1.1rem; line-height: 1.6; max-width: 900px; margin: 0 auto; }
@@ -501,3 +502,72 @@ address { color: #ddd; margin-top: 1rem; }
 .zpw .fiche-presentation, .zpw .fiche-infos { font-family: var(--police-texte); }
 .zpw .fiche-onglets { border-color: #888; }
 .zpw h1, .zpw h2, .zpw h3, .zpw .fiche-nom-grand { font-weight: 400; }
+
+/* ---------- Fiches : tuiles, bilan par année et accomplissements ---------- */
+.tuiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0 0 24px; font-family: var(--police-titres); }
+.fiche-tuiles { margin: 26px 0 34px; }
+.tuile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 86px; padding: 14px 10px; text-align: center;
+  background: linear-gradient(to bottom, #15171c, #0a0b0e); border: 1px solid #2b2e35; border-radius: 10px; position: relative; overflow: hidden; }
+.tuile::before { content: ""; position: absolute; top: 0; left: 20%; right: 20%; height: 2px; background: linear-gradient(to right, transparent, var(--accent), transparent); }
+.tuile dd { margin: 0; color: #fff; font-size: clamp(1.15rem, 1.9vw, 1.75rem); font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+.tuile .entier { white-space: nowrap; }
+.tuile dt { color: #a3a7b0; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.t-vert dd, .c-vert { color: #2ecc71; } .t-rouge dd, .c-rouge { color: #ff5a5a; } .t-gris dd, .c-gris { color: #a3a7b0; }
+.t-bleu dd { color: #4db8ff; } .t-or dd { color: #f5c518; } .t-violet dd { color: #c58bff; }
+.cadre { background: #0d0e11; border: 1px solid #2b2e35; border-radius: 10px; padding: 20px; margin: 0 0 24px; font-family: var(--police-titres); color: #ddd; }
+.cadre-or { border-color: #5a4a12; background: #100e07; } .cadre-violet { border-color: #46305c; background: #0e0a12; }
+#main .cadre-titre, .cadre-titre { font-size: 1.05rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #f5c518; margin: 0 0 14px; text-align: left; }
+.cadre-violet .cadre-titre { color: #c58bff; }
+.bilan-defile { overflow-x: auto; }
+.bilan { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.bilan th, .bilan td { padding: 11px 10px; text-align: center; border-bottom: 1px solid #24262c; font-size: 1.05rem; }
+.bilan td { font-weight: 700; }
+.bilan thead th { color: #a3a7b0; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; }
+.bilan tbody th, .bilan tfoot th { color: #fff; font-weight: 800; }
+.bilan .en-cours { background: rgba(255,255,255,.05); }
+.bilan .en-cours th { box-shadow: inset 3px 0 0 var(--accent); }
+.bilan tfoot th, .bilan tfoot td { border-bottom: 0; border-top: 2px solid #3a3d45; }
+.bilan-ratio { white-space: nowrap; }
+.fiche-contenu { container-type: inline-size; align-self: stretch; }
+.ratio-barre { display: inline-block; vertical-align: middle; width: 90px; height: 6px; border-radius: 3px; background: #2b2e35; margin-right: 10px; overflow: hidden; }
+.ratio-barre span { display: block; height: 100%; background: #2ecc71; }
+.forme { display: flex; align-items: center; gap: 6px; margin: 18px 0 0; }
+.forme span { color: #a3a7b0; font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-right: 6px; }
+.forme b { width: 28px; height: 28px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-size: .9rem; color: #fff; background: #555a64; }
+.forme .f-V { background: #1d7f46; } .forme .f-D { background: #b03030; }
+.fiche-titres { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.titre-ligne { display: flex; align-items: center; gap: 18px; padding: 12px 16px; border: 1px solid #2e2a1a; border-radius: 8px; background: rgba(255,255,255,.03); }
+.cadre-violet .titre-ligne { border-color: #33263f; }
+.titre-ligne.actuel { border-color: #a88414; background: rgba(245,197,24,.09); }
+.ligne-ceinture { flex: 0 0 130px; display: block; }
+.ligne-ceinture img { display: block; width: 100%; height: 60px; object-fit: contain; }
+.titre-texte { flex: 1; min-width: 0; }
+.titre-texte h3 { font-size: 1.05rem; font-weight: 800; text-transform: uppercase; margin: 0 0 4px; color: #fff; }
+.titre-texte h3 a { color: #fff; text-decoration: none; } .titre-texte h3 a:hover { color: var(--accent-clair); }
+.titre-texte p { margin: 0; color: #b4b7be; font-size: .9rem; line-height: 1.5; }
+.titre-texte p strong { color: #f5c518; }
+.titre-texte p > * + *::before { content: "·"; margin: 0 6px 0 2px; color: #777; font-weight: 400; }
+.titre-badges { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.titre-badges b { font-size: .74rem; font-weight: 700; padding: 3px 9px; border-radius: 5px; background: #23262d; color: #cfd2d8; white-space: nowrap; }
+.titre-badges .badge-or { background: #5a4508; color: #ffd84a; text-transform: uppercase; }
+.fiche-vide { text-align: center; color: #b4b7be; font-family: var(--police-titres); padding: 20px 0; }
+.zpw .tuile, .zpw .cadre { background: #141414; }
+.zpw .fiche-onglets button { font-weight: 400; color: #ccc; } .zpw .fiche-onglets button[aria-selected=true] { color: #fff; }
+.zpw .titre-texte h3, .zpw .cadre-titre { font-weight: 400; }
+@media (max-width: 767px) {
+  .tuiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .tuile { min-height: 74px; }
+  .fiche-onglets { gap: 16px; justify-content: space-between; }
+  .fiche-onglets button { font-size: 1rem; }
+}
+/* colonne de droite étroite (téléphone, petite fenêtre) */
+@container (max-width: 620px) {
+  .tuiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .cadre { padding: 14px; }
+  .bilan th, .bilan td { padding: 10px 4px; font-size: .95rem; }
+  .bilan thead th { font-size: .62rem; letter-spacing: .02em; }
+  .ratio-barre { display: none; }
+  .titre-ligne { flex-wrap: wrap; gap: 10px 14px; padding: 12px; }
+  .ligne-ceinture { flex-basis: 96px; }
+  .titre-badges { flex-direction: row; flex-wrap: wrap; width: 100%; }
+}

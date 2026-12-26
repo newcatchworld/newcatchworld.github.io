@@ -18,6 +18,10 @@
 {% set infosFiche = (infosFiche.push(["Âge", texteAge]), infosFiche) %}
 {% endif %}
 
+{% set st = title | statsFiche(page.url) %}
+{% set finContrat = contrat_fin | contrat %}
+{% set leClan = "" if clan == "-" else (clan or st.clan) %}
+{% set aDesTitres = st.regnes.length or st.trophees.length %}
 {% set grandeImage = banniere or banniere_adresse %}
 {% if grandeImage %}
 <div class="fiche-hero">
@@ -29,6 +33,19 @@
   <div class="container"><h1 class="fiche-nom-grand">{{ title }}</h1></div>
 </div>
 {% endif %}
+
+<div class="container">
+  <dl class="tuiles fiche-tuiles" aria-label="Bilan {{ st.annee }}">
+    <div class="tuile t-vert"><dd>{{ st.actuelle.v }}</dd><dt>Victoires {{ st.annee }}</dt></div>
+    <div class="tuile t-rouge"><dd>{{ st.actuelle.d }}</dd><dt>Défaites {{ st.annee }}</dt></div>
+    <div class="tuile t-gris"><dd>{{ st.actuelle.n }}</dd><dt>Nuls {{ st.annee }}</dt></div>
+    <div class="tuile"><dd>{{ st.actuelle.ratioTexte }}</dd><dt>Ratio {{ st.annee }}</dt></div>
+    <div class="tuile t-bleu"><dd>{{ "Femme" if genre == "femme" else "Homme" }}</dd><dt>Genre</dt></div>
+    <div class="tuile t-or"><dd>{{ leClan or "–" }}</dd><dt>Clan</dt></div>
+    <div class="tuile{% if finContrat %}{{ " t-vert" if finContrat.etat == "ok" else " t-rouge" }}{% endif %}"><dd>{{ finContrat.texte if finContrat else "–" }}</dd><dt>Contrat restant</dt></div>
+    <div class="tuile"><dd>{{ st.dynamique }}</dd><dt>Dynamique</dt></div>
+  </dl>
+</div>
 
 <div class="container fiche">
   <aside class="fiche-carte">
@@ -48,17 +65,109 @@
   </aside>
 
   <div class="fiche-contenu">
-    <ul class="fiche-onglets"><li class="actif">Bio</li></ul>
+    <div class="fiche-onglets" role="tablist">
+      <button type="button" role="tab" id="onglet-statistiques" aria-controls="statistiques" aria-selected="true">Statistiques</button>
+      <button type="button" role="tab" id="onglet-accomplissements" aria-controls="accomplissements" aria-selected="false">Accomplissements</button>
+      <button type="button" role="tab" id="onglet-bio" aria-controls="bio" aria-selected="false">Bio</button>
+    </div>
+
+    <section class="fiche-panneau" id="statistiques" role="tabpanel" aria-labelledby="onglet-statistiques">
+      <dl class="tuiles">
+        <div class="tuile t-vert"><dd class="entier">{{ st.carriere.v }}-{{ st.carriere.d }}-{{ st.carriere.n }}</dd><dt>Carrière V-D-N</dt></div>
+        <div class="tuile"><dd>{{ st.carriere.ratioTexte }}</dd><dt>Ratio carrière</dt></div>
+        <div class="tuile t-or"><dd>{{ st.carriere.matchs }}</dd><dt>Matchs</dt></div>
+        <div class="tuile t-bleu"><dd>{{ st.serie }}</dd><dt>Série en cours</dt></div>
+      </dl>
+      <div class="cadre">
+        <h2 class="cadre-titre">Bilan par année</h2>
+        <div class="bilan-defile">
+        <table class="bilan">
+          <thead><tr><th scope="col">Année</th><th scope="col">Matchs</th><th scope="col">Victoires</th><th scope="col">Défaites</th><th scope="col">Nuls</th><th scope="col">Ratio</th></tr></thead>
+          <tbody>
+            {% for a in st.parAnnee %}
+            <tr{% if a.annee == st.annee %} class="en-cours"{% endif %}><th scope="row">{{ a.annee }}</th><td>{{ a.matchs }}</td><td class="c-vert">{{ a.v }}</td><td class="c-rouge">{{ a.d }}</td><td class="c-gris">{{ a.n }}</td>
+              <td class="bilan-ratio"><span class="ratio-barre"><span style="width: {{ a.ratio }}%"></span></span>{{ a.ratioTexte }}</td></tr>
+            {% endfor %}
+          </tbody>
+          <tfoot><tr><th scope="row">Total</th><td>{{ st.carriere.matchs }}</td><td class="c-vert">{{ st.carriere.v }}</td><td class="c-rouge">{{ st.carriere.d }}</td><td class="c-gris">{{ st.carriere.n }}</td>
+            <td class="bilan-ratio"><span class="ratio-barre"><span style="width: {{ st.carriere.ratio }}%"></span></span>{{ st.carriere.ratioTexte }}</td></tr></tfoot>
+        </table>
+        </div>
+        {% if st.forme.length %}<p class="forme"><span>{{ "5 derniers matchs" if st.forme.length == 5 else "Derniers matchs" }}</span>{% for r in st.forme %}<b class="f-{{ r }}">{{ r }}</b>{% endfor %}</p>{% endif %}
+      </div>
+    </section>
+
+    <section class="fiche-panneau" id="accomplissements" role="tabpanel" aria-labelledby="onglet-accomplissements">
+      <dl class="tuiles">
+        <div class="tuile t-or"><dd>{{ st.regnes.length }}</dd><dt>Règnes</dt></div>
+        <div class="tuile t-or"><dd>{{ st.rumbles }}</dd><dt>Battle Royale</dt></div>
+        <div class="tuile t-vert"><dd>{{ st.mallettes }}</dd><dt>Mallettes</dt></div>
+        <div class="tuile t-violet"><dd>{{ st.tournois }}</dd><dt>Tournois</dt></div>
+      </dl>
+      {% if st.regnes.length %}
+      <div class="cadre cadre-or">
+        <h2 class="cadre-titre">Règnes de champion</h2>
+        <ul class="fiche-titres">
+          {% for r in st.regnes %}{% set i = r.brut | infosRegne %}
+          <li class="titre-ligne{% if r.actuel %} actuel{% endif %}">
+            <a class="ligne-ceinture" href="{{ r.url }}">{% if r.image %}<img src="{{ r.image }}" alt="" loading="lazy">{% endif %}</a>
+            <div class="titre-texte">
+              <h3><a href="{{ r.url }}">{{ r.titre }}</a></h3>
+              <p><strong>Règne n°{{ r.numero }}</strong> <span>{{ i.debutFr }} → {{ i.finFr }}</span>{% if r.evenement %} <span>{{ r.evenement }}</span>{% endif %}{% if r.equipe %} <span>{{ r.equipe }}</span>{% endif %}</p>
+            </div>
+            <div class="titre-badges">{% if r.actuel %}<b class="badge-or">Actuel</b>{% endif %}<b>{{ i.duree }}</b><b>{{ r.defenses }} défense{% if r.defenses > 1 %}s{% endif %}</b></div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% if st.trophees.length %}
+      <div class="cadre cadre-violet">
+        <h2 class="cadre-titre">Autres accomplissements</h2>
+        <ul class="fiche-titres">
+          {% for t in st.trophees %}
+          <li class="titre-ligne"><div class="titre-texte"><h3>{{ t.nom }}</h3><p><span>{{ t.date | dateLongue }}</span> <span>{{ t.show }}</span></p></div></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% if not aDesTitres %}<p class="fiche-vide">Aucun accomplissement pour le moment.</p>{% endif %}
+    </section>
+
+    <section class="fiche-panneau" id="bio" role="tabpanel" aria-labelledby="onglet-bio">
     <div class="fiche-presentation">{% if presentation %}{{ presentation | safe }}{% endif %}</div>
     {% if biographie %}<div class="fiche-bio">{{ biographie | safe }}</div>{% endif %}
     <div class="fiche-infos">
       {% for i in infosFiche %}<p><strong>{{ i[0] | upper }}{% if i[0] %}:{% endif %}</strong> {{ i[1] }}</p>{% endfor %}
-      {% if palmares %}<p><strong>PALMARÈS:</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}
+      {% if palmares and not aDesTitres %}<p><strong>PALMARÈS:</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}
       {% if carriere %}<p><strong>CARRIÈRE:</strong> {{ carriere }}</p>{% endif %}
     </div>
     <div class="fiche-suite">
       {% include "simple-suite.njk" %}
       {% include "sections.njk" %}
     </div>
+    </section>
   </div>
 </div>
+<script>
+  (function () {
+    var onglets = Array.prototype.slice.call(document.querySelectorAll('.fiche-onglets [role=tab]'));
+    function ouvrir(o) {
+      onglets.forEach(function (x) {
+        var actif = x === o;
+        x.setAttribute('aria-selected', actif); x.tabIndex = actif ? 0 : -1;
+        document.getElementById(x.getAttribute('aria-controls')).hidden = !actif;
+      });
+    }
+    onglets.forEach(function (o, i) {
+      o.addEventListener('click', function () { ouvrir(o); history.replaceState(null, '', '#' + o.getAttribute('aria-controls')); });
+      o.addEventListener('keydown', function (e) {
+        var pas = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (pas) { var n = onglets[(i + pas + onglets.length) % onglets.length]; ouvrir(n); n.focus(); }
+      });
+    });
+    function duLien() { return onglets.filter(function (o) { return '#' + o.getAttribute('aria-controls') === location.hash; })[0]; }
+    window.addEventListener('hashchange', function () { if (duLien()) ouvrir(duLien()); });
+    ouvrir(duLien() || onglets[0]);
+  })();
+</script>

@@ -53,7 +53,7 @@ sections:
         <p> </p>
         <p><strong>UPRISING : FALLING FIRE - 27/08/2026</strong></p>
         <p>- <strong>Extreme Rules Match :</strong> Dan def. Darth</p>
-        <p>- <strong>NCW Tag Team Championship :</strong> Les Loubards (Granpita &amp; Rider) vs The Blackout</p>
+        <p>- <strong>NCW Tag Team Championship :</strong> Les Loubards (Granpita &amp; Rider) def. The Blackout</p>
         <p>- <strong>Fatal 4-Way Match :</strong> Ananke def. Excess Ritalin, Dexter &amp; R32</p>
         <p>- “Hollywood” Tito def. Maetys</p>
         <p>- Mr. Cobr4k def. Sora Knight</p>

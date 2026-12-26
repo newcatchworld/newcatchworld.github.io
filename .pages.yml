@@ -447,6 +447,14 @@ content:
         label: Palmarès (un titre par ligne)
         type: text
         default: "-"
+      - name: contrat_fin
+        label: Date de fin de contrat (les semaines restantes se calculent toutes seules)
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: clan
+        label: Clan / équipe (vide = trouvé automatiquement dans les résultats ; - = aucun)
+        type: string
       - name: carriere
         label: Carrière
         type: string

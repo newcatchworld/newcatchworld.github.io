@@ -80,6 +80,8 @@ La fiche s'affiche avec le nom en grand en haut, une carte à gauche (photo, nom
 
 **Nouvelle actualité** : titre, date, image de vignette, puis le **Contenu** : ajoutez un bloc Texte (et des blocs Image(s) ou Tableau si besoin). Elle apparaît automatiquement en tête de l'accueil.
 
+**Statistiques et accomplissements des fiches** : tout est calculé automatiquement à partir des pages de résultats et des pages de championnats, rien n'est à saisir dans la fiche. Pour qu'un match compte, écrivez `X def. Y` ou `Match nul entre X et Y`, sous une ligne avec le nom du show et la date (ex. `UPRISING - 24/12/2026`). Mettez `(c)` après le champion en titre et, pour une équipe, ses membres entre parenthèses. Seule la **Date de fin de contrat** se remplit dans la fiche : les semaines restantes se calculent ensuite toutes seules.
+
 **Nouvel évènement** : nom, date et heure, affiche, lieu, adresse et, si vous voulez, une présentation.
 
 **Modèles de texte** : dans n'importe quelle zone de texte, tapez **/** puis choisissez un modèle :
