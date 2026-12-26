@@ -36,4 +36,5 @@ sections:
         <p>- Perd contre Hiaraa lors du PPV Revolution pour le Ring Women's Title.</p>
         <p>- Victoire historique sur Hiaraa pour devenir Ring Women's Champion le 26 décembre à Catch Attack.</p>
 biographie: <p>Fan numéro 1 de Mylène Farmer, Deci puise son inspiration dans la musique de son idole pour affronter tous ses défis sur le ring. Avec une passion inébranlable pour l'art et la performance, elle est prête à briller, accompagnée désormais par Mylène elle-même.</p>
+date_naissance: '1996-02-27'
 ---

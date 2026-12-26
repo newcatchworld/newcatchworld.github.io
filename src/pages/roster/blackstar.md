@@ -12,6 +12,7 @@ presentation: >-
   permettre d’exploiter pleinement son potentiel.</p>
 prise_de_finition: Standing Shiranui / Dragon Twist Cutter
 ville_origine: Paris, France
+date_naissance: '1999-07-28'
 infos: []
 palmares: "-"
 carriere: 2025-...

@@ -6,6 +6,7 @@ banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e77
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dniboon-55e2e8e4-dec2-44ee-b2de-0c5c803db805.png/v1/fill/w_856,h_933,q_70,strp/djow_television_champion_by_thetitorup_dniboon-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYm9vbi01NWUyZThlNC1kZWMyLTQ0ZWUtYjJkZS0wYzVjODAzZGI4MDUucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.koRU6zgGPKN62JpBZbCh_jOA4oHIc0MAcrSwPR9yL9Y
 prise_de_finition: Spin Hadlock Elbow Drop / Eye of the Hurricane
 ville_origine: "-"
+date_naissance: '1997-10-05'
 infos: []
 palmares: "-"
 carriere: 2025-...

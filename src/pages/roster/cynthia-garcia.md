@@ -13,4 +13,5 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Cynthia Garcia effectue ses débuts du côté d'AfterShock dans un match de qualification pour l'Elimination Chamber Féminin le 23 Février 2026, elle remporte sa place en battant Laynie Luck. Lors de Blood &amp; Honor, elle ne remporte pas l'Elimination Chamber match.</p>
+date_naissance: '2000-06-13'
 ---

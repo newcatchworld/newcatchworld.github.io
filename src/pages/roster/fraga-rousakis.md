@@ -11,6 +11,7 @@ presentation: >-
   de respecter la hiérarchie établie.</p>
 prise_de_finition: Spear
 ville_origine: Bucarest, Roumanie
+date_naissance: '1986-02-08'
 infos: []
 palmares: "-"
 carriere: 2026-...

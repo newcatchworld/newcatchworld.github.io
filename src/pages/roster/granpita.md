@@ -6,6 +6,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a
 surnom: The Unbreakable Titan / Le Batman
 prise_de_finition: Tombstone Piledriver
 ville_origine: "-"
+date_naissance: '1990-09-19'
 infos: []
 palmares: |-
   NCW World Champion : 1 Fois

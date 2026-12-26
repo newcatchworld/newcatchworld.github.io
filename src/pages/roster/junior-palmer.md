@@ -13,6 +13,7 @@ presentation: >-
   l’aider à devenir un élément important du futur de la NCW.</p>
 prise_de_finition: Sharpshooter / Yes Lock
 ville_origine: Miami, Floride
+date_naissance: '2002-07-21'
 infos: []
 palmares: "-"
 carriere: 2026-...

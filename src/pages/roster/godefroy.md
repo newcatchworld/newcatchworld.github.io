@@ -10,6 +10,7 @@ presentation: >-
   souvent très éloignée de celle du reste du roster.</p>
 prise_de_finition: Perfect-Plex / Fisherman Suplex
 ville_origine: "-"
+date_naissance: '1993-07-12'
 infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
 carriere: 2026-...

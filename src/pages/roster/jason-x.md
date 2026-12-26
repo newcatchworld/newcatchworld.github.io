@@ -17,4 +17,5 @@ biographie: |-
   <p>Jason X a passé une grande partie de sa carrière à combattre dans des circuits underground, où son visage peint et son comportement imprévisible lui ont rapidement valu une réputation peu enviable.</p>
   <p>Solitaire et provocateur, Jason considère le catch comme un moyen d'exprimer toute la violence qu'il garde habituellement sous contrôle. Son maquillage n'est ni un masque ni un personnage : c'est sa peinture de guerre.</p>
   <p>Son arrivée à la NCW lui a finalement donné un allié en Lockdown. Ensemble, ils forment The Acolytes, deux marginaux qui ne cherchent ni l'admiration du public ni le respect du vestiaire. Leur philosophie est simple : si la NCW refuse de leur faire une place, ils la prendront par la force.</p>
+date_naissance: '1998-10-30'
 ---

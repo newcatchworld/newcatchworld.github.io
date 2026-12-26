@@ -17,6 +17,7 @@ presentation: >-
   féminine de la ZPW.</p>
 prise_de_finition: Pedigree / Avalanche Swinging Neckbreaker
 ville_origine: Londres, Angleterre
+date_naissance: '2004-03-17'
 infos:
   - titre: Taille
     valeur: 1,65 cm

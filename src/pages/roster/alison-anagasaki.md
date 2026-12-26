@@ -16,6 +16,7 @@ presentation: >-
   compétitrice qui déteste perdre le contrôle d’une situation.</p>
 prise_de_finition: Butterfly Lift Twisting Cutter / Corkscrew Shooting Star Press
 ville_origine: Japon
+date_naissance: '2003-06-12'
 infos:
   - titre: ""
     valeur: 1,67 m

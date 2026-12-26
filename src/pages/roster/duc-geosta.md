@@ -33,4 +33,5 @@ sections:
       - 2025 | 0 | 1 | 0
       - '**TOTAL** | **0** | **1** | **0**'
 biographie: '<p>Duc Geosta vient d’un duché en France, une région légendaire appelée "Aéroval", réputée pour ses falaises et ses vents puissants, où il a grandi en étudiant les arts du vol et de la lutte aérienne. Inspiré par les oiseaux et les légendes de ducs volants, il a perfectionné son style spectaculaire en Europe avant de signer avec Catch Attack. Il affirme être guidé par une quête céleste : apporter la grâce et la victoire aux cieux de Catch Attack, défiant les champions terrestres pour prouver sa suprématie.</p>'
+date_naissance: '1997-06-07'
 ---

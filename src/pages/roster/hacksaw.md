@@ -9,6 +9,7 @@ presentation: >-
   moins à divertir qu’à installer le chaos partout où le trio passe.</p>
 prise_de_finition: Prettiest Moonsault Ever / Corkscrew Aphrodite Bomb
 ville_origine: The Bottomless Pit
+date_naissance: '1991-10-27'
 infos:
   - titre: Taille
     valeur: 1,76 cm

@@ -6,6 +6,7 @@ banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e77
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8j63-52819b85-8d0d-4266-8e9f-44ddc5d11f57.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGo2My01MjgxOWI4NS04ZDBkLTQyNjYtOGU5Zi00NGRkYzVkMTFmNTcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.HasWHLMZIxq8pHKuPlSUPXNyUmXU01qs4ujvMkFWEPo
 prise_de_finition: Psycho Trap
 ville_origine: "-"
+date_naissance: '1994-05-15'
 infos: []
 palmares: "National Champion : 2 Fois"
 carriere: 2026-...

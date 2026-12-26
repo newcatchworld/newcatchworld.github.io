@@ -14,6 +14,7 @@ presentation: >-
   dans l’ombre de son partenaire.</p>
 prise_de_finition: Fallaway Slam / Avalanche Powerslam
 ville_origine: Le Cap, Afrique du Sud
+date_naissance: '2003-10-03'
 infos:
   - titre: Taille
     valeur: 1,65 cm

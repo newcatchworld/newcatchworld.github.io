@@ -17,6 +17,7 @@ presentation: >-
   supplémentaire qu’il appartient au sommet.</p>
 prise_de_finition: The Stomp
 ville_origine: Las Vegas, Nevada, États-Unis
+date_naissance: '1994-05-14'
 infos:
   - titre: Taille
     valeur: 1,87 cm

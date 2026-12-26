@@ -12,4 +12,5 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Emilie fait ses débuts officiels lors de Supreme Confrontation 2025 dans le 3v3 Hell in a Cell Match, remportant immédiatement un match de prestige aux côtés de Deci et Just Emy. Son intégration rapide au haut niveau se poursuit avec sa participation au Women’s Gauntlet Match à Uprising Armageddon, confirmant son statut de nouvelle venue à fort potentiel dans la division féminine.</p>
+date_naissance: '1998-04-16'
 ---

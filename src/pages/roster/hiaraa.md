@@ -6,6 +6,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a
 surnom: The Skyblade
 prise_de_finition: Over The Moon 'Sault / Koji Clutch
 ville_origine: "-"
+date_naissance: '1997-06-19'
 infos: []
 palmares: |-
   Diamond Women's Champion : 2 Fois

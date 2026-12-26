@@ -11,6 +11,7 @@ presentation: >-
   résultats totalement inattendus.</p>
 prise_de_finition: Boogeybomb
 ville_origine: "-"
+date_naissance: '1993-02-11'
 infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
 carriere: 2026-...

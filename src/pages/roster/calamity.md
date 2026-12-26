@@ -14,6 +14,7 @@ presentation: >-
   intéressant.</p>
 prise_de_finition: Hoedown / Shining Wizard
 ville_origine: Houston, Texas, États-Unis
+date_naissance: '2002-04-06'
 infos: []
 palmares: "-"
 carriere: 2026-...

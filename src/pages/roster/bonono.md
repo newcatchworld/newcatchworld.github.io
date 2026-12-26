@@ -6,6 +6,7 @@ banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e77
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-5a463a40-8619-4bd6-84e1-9079b8b40a16.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS01YTQ2M2E0MC04NjE5LTRiZDYtODRlMS05MDc5YjhiNDBhMTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xoWZ1VeyZrf40AV0cKJNy35kbo3-Tn8QG-R7oGF1YWM
 prise_de_finition: Sweet Shin Music / Butterfly DDT
 ville_origine: "-"
+date_naissance: '1991-10-11'
 infos: []
 palmares: "Ring Tag Team Champion : 4 Fois"
 carriere: 2024-...

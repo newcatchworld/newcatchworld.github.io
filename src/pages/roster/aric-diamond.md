@@ -5,6 +5,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a
 surnom: Unbreakable
 prise_de_finition: Trick Shot
 ville_origine: Long Beach, Californie
+date_naissance: '1998-08-26'
 infos:
   - titre: Taille
     valeur: 1,78 cm

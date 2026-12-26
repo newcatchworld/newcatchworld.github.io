@@ -19,6 +19,7 @@ presentation: >-
   incontournable du catch féminin philippin.</p>
 prise_de_finition: Chick Kick / Stratusfaction
 ville_origine: Manille, Phillipines
+date_naissance: '2002-02-09'
 infos:
   - titre: Taille
     valeur: 1,64 m

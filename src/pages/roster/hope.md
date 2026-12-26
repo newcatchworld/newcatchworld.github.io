@@ -14,4 +14,5 @@ sections:
     - _block: texte
       texte: <p>Hope devient la toute première Queen of the Ring de la NCW en battant Calamity en finale lors d'AfterShock du 28 Septembre 2026, après avoir battue Luna Snow, Just Emy et Becca Kaplan dans le tournoi. Elle obtient donc par cette victoire un match de championnat à Annihilation en décembre face à la NCW Women's Champion. </p>
 biographie: <p>Originaire de New York, Hope mélange énergie explosive et ténacité. Sous ses airs déterminés se cache une compétitrice féroce prête à tout pour s’imposer. Son intensité augmente à mesure que la pression monte.</p>
+date_naissance: '2000-12-08'
 ---

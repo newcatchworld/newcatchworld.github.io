@@ -14,6 +14,7 @@ presentation: >-
   place.</p>
 prise_de_finition: Sit-Out Piledriver / Rotating Piledriver
 ville_origine: New-York
+date_naissance: '1995-04-24'
 infos:
   - titre: Taille
     valeur: 1,79 cm

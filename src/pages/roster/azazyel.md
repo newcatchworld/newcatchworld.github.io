@@ -6,6 +6,7 @@ banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e77
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-1b38bd87-3f31-498c-9474-a64cf7fb9084.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS0xYjM4YmQ4Ny0zZjMxLTQ5OGMtOTQ3NC1hNjRjZjdmYjkwODQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.rDpq_3_-MvmwZdrQi4xF61rOObXidlwwRRu_Gu3zLhE
 prise_de_finition: Bear Hug
 ville_origine: "-"
+date_naissance: '1988-01-19'
 infos: []
 palmares: "Ring Tag Team Champion : 4 Fois"
 carriere: 2024-...

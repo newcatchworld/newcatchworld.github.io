@@ -17,6 +17,7 @@ presentation: >-
   à ignorer.</p>
 prise_de_finition: Sky High
 ville_origine: Pennsylvanie, États-Unis
+date_naissance: '1991-11-04'
 infos: []
 palmares: "-"
 carriere: 2026-...

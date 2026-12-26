@@ -6,6 +6,7 @@ banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e77
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmven1m-cdaa53db-658b-4c8b-ab45-1eb9f67d8bf5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12ZW4xbS1jZGFhNTNkYi02NThiLTRjOGItYWI0NS0xZWI5ZjY3ZDhiZjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.aaKOoGI_6q2gYjsiHq45mw-3WAPQD-99MJkFcUDH6Eo
 prise_de_finition: "-"
 ville_origine: "-"
+date_naissance: '1992-03-18'
 infos: []
 palmares: "Twitch Champion : 1 Fois"
 carriere: 2025-...

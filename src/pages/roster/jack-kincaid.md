@@ -15,6 +15,7 @@ presentation: >-
   prouver qu’il mérite une place parmi les plus grands noms de la NCW.</p>
 prise_de_finition: Burning Hammer
 ville_origine: Hamilton, Ontario
+date_naissance: '1990-09-06'
 infos:
   - titre: Taille
     valeur: 1,88 cm

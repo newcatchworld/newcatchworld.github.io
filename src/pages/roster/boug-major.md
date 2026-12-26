@@ -20,4 +20,5 @@ sections:
         <p>Boug Major fait ses débuts en 2025 avec une gimmick de dur à cuire, imposant et prêt à tout pour se faire un nom. Il attire immédiatement l’attention grâce à sa présence physique et son attitude agressive, se présentant comme une menace pour n’importe quel adversaire dès son arrivée.</p>
         <p>Son premier grand moment se déroule à Catchmania, où il affronte Antho dans ce qui devait être son match de révélation. Malgré une belle performance, Boug Major subit une défaite face à Antho, qui prouve ce soir-là être un adversaire trop expérimenté pour lui. Cette défaite, bien qu’amère, sert de catalyseur à Boug Major pour adopter un style encore plus brutal et déterminé, montrant qu’il ne reculera devant rien pour s’imposer dans la fédération.</p>
 biographie: <p>Brute imposante, mesurant 1m80. Passionné par les jeux Sniper Elite et Ace Combat, il combine une précision redoutable et une puissance brute sur le ring.</p>
+date_naissance: '1992-08-18'
 ---
