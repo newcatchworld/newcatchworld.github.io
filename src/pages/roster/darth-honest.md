@@ -1,12 +1,14 @@
 ---
 title: Darth
+federations: []
 genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uegsx.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_4728769.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWdzeC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.OqViMCFX9O5Z3JH_sCZosEwmGcwgu3Hkw47bUambXsI
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-7de6a686-51ed-4704-b27c-8760d5457aa3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy03ZGU2YTY4Ni01MWVkLTQ3MDQtYjI3Yy04NzYwZDU0NTdhYTMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qn-dluj24cmguvC0Ta-taMccY_sp3MVznHmbgm26GDo
 prise_de_finition: Samoan Driver / Diving Moonsault
 ville_origine: "-"
-date_naissance: '1989-11-09'
+date_naissance: 1998-03-07
+naissance_approximative: false
 infos: []
 palmares: |-
   NCW World Champion : 1 Fois
