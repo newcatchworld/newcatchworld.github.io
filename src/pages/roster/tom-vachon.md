@@ -1,5 +1,7 @@
 ---
 title: Tom Vachon
+contrat_debut: '2026-07-14'
+contrat_fin: '2028-03-01'
 genre: homme
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/ue5ur.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdWU1dXIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.mQ5BmiumjSr7ocxh15JM0x0J-3aGMqQnvghrDqP9SHo

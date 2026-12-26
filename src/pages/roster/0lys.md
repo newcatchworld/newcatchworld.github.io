@@ -1,5 +1,7 @@
 ---
 title: 0lys
+contrat_debut: '2026-07-14'
+contrat_fin: '2028-03-01'
 genre: homme
 show: aftershock
 banniere: /medias/videoframe_2331306.png

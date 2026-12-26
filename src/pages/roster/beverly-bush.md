@@ -1,5 +1,7 @@
 ---
 title: Beverly Bush
+contrat_debut: '2026-12-19'
+contrat_fin: '2028-03-01'
 federations:
   - ncw
   - zpw

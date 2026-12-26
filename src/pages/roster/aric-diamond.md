@@ -1,5 +1,7 @@
 ---
 title: Aric Diamond
+contrat_debut: '2026-08-31'
+contrat_fin: '2028-03-01'
 genre: homme
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uo1cg.png/v1/fill/w_856,h_933,q_70,strp/aric_diamond_ncw_world_tag_team_champion_by_thetitorup_dnjkbx6-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvdS8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvdW8xY2cucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.ZU-cWLwkXThO2gWWofkGvJfMMz7802cf6bRlcm8ff_U
 surnom: Unbreakable

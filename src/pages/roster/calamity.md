@@ -1,5 +1,7 @@
 ---
 title: Calamity
+contrat_debut: '2026-07-14'
+contrat_fin: '2028-03-01'
 genre: femme
 federations:
   - ncw

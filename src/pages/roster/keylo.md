@@ -1,5 +1,7 @@
 ---
 title: Keylo
+contrat_debut: '2026-10-10'
+contrat_fin: '2028-03-01'
 genre: homme
 federations:
   - ncw

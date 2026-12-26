@@ -1,5 +1,7 @@
 ---
 title: Just Emy
+contrat_debut: '2026-07-14'
+contrat_fin: '2028-03-01'
 genre: femme
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8k35-dd3075bc-806b-4a0b-8a22-c0f9af741321.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGszNS1kZDMwNzViYy04MDZiLTRhMGItOGEyMi1jMGY5YWY3NDEzMjEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.u1xtOHeGPmO2Ao5gAPJ5O2Y9E1UGCCeaMvAMxmyS-GQ

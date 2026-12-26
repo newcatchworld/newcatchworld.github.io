@@ -1,5 +1,7 @@
 ---
 title: Grant Murphy
+contrat_debut: '2026-10-14'
+contrat_fin: '2028-03-01'
 genre: homme
 federations:
   - ncw

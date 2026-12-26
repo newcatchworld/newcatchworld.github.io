@@ -1,5 +1,7 @@
 ---
 title: Kevin Trioux
+contrat_debut: '2026-11-08'
+contrat_fin: '2028-03-01'
 genre: homme
 federations:
   - ncw

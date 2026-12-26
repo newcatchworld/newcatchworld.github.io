@@ -1,5 +1,7 @@
 ---
 title: Von Walker
+contrat_debut: '2026-08-31'
+contrat_fin: '2028-03-01'
 federations:
   - ncw
   - zpw

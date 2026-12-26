@@ -1,5 +1,7 @@
 ---
 title: Neon Aura
+contrat_debut: '2026-11-03'
+contrat_fin: '2028-03-01'
 genre: femme
 federations:
   - ncw

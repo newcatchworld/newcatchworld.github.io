@@ -36,10 +36,10 @@
 
 <div class="container">
   <dl class="tuiles fiche-tuiles" aria-label="Bilan {{ st.annee }}">
-    <div class="tuile t-vert"><dd>{{ st.actuelle.v }}</dd><dt>Victoires {{ st.annee }}</dt></div>
-    <div class="tuile t-rouge"><dd>{{ st.actuelle.d }}</dd><dt>Défaites {{ st.annee }}</dt></div>
-    <div class="tuile t-gris"><dd>{{ st.actuelle.n }}</dd><dt>Nuls {{ st.annee }}</dt></div>
-    <div class="tuile"><dd>{{ st.actuelle.ratioTexte }}</dd><dt>Ratio {{ st.annee }}</dt></div>
+    <div class="tuile t-vert"><dd>{{ st.actuelle.v }}</dd><dt>Victoires {{ st.ere }} {{ st.annee }}</dt></div>
+    <div class="tuile t-rouge"><dd>{{ st.actuelle.d }}</dd><dt>Défaites {{ st.ere }} {{ st.annee }}</dt></div>
+    <div class="tuile t-gris"><dd>{{ st.actuelle.n }}</dd><dt>Nuls {{ st.ere }} {{ st.annee }}</dt></div>
+    <div class="tuile"><dd>{{ st.actuelle.ratioTexte }}</dd><dt>Ratio {{ st.ere }} {{ st.annee }}</dt></div>
     <div class="tuile t-bleu"><dd>{{ "Femme" if genre == "femme" else "Homme" }}</dd><dt>Genre</dt></div>
     <div class="tuile t-or"><dd>{{ leClan or "–" }}</dd><dt>Clan</dt></div>
     <div class="tuile{% if finContrat %}{{ " t-vert" if finContrat.etat == "ok" else " t-rouge" }}{% endif %}"><dd>{{ finContrat.texte if finContrat else "–" }}</dd><dt>Contrat restant</dt></div>
@@ -73,9 +73,12 @@
 
     <section class="fiche-panneau" id="statistiques" role="tabpanel" aria-labelledby="onglet-statistiques">
       <dl class="tuiles">
-        <div class="tuile t-vert"><dd class="entier">{{ st.carriere.v }}-{{ st.carriere.d }}-{{ st.carriere.n }}</dd><dt>Carrière V-D-N</dt></div>
-        <div class="tuile"><dd>{{ st.carriere.ratioTexte }}</dd><dt>Ratio carrière</dt></div>
-        <div class="tuile t-or"><dd>{{ st.carriere.matchs }}</dd><dt>Matchs</dt></div>
+        {% for e in st.eres %}
+        <div class="tuile{% if loop.first %} t-vert{% endif %}"><dd class="entier">{{ e.v }}-{{ e.d }}-{{ e.n }}</dd><dt>{{ e.nom }}</dt></div>
+        {% endfor %}
+        {% if st.eres.length > 1 %}<div class="tuile t-or"><dd class="entier">{{ st.carriere.v }}-{{ st.carriere.d }}-{{ st.carriere.n }}</dd><dt>Carrière</dt></div>
+        {% else %}<div class="tuile"><dd>{{ st.carriere.ratioTexte }}</dd><dt>Ratio carrière</dt></div>
+        <div class="tuile t-or"><dd>{{ st.carriere.matchs }}</dd><dt>Matchs</dt></div>{% endif %}
         <div class="tuile t-bleu"><dd>{{ st.serie }}</dd><dt>Série en cours</dt></div>
       </dl>
       <div class="cadre">
@@ -83,13 +86,22 @@
         <div class="bilan-defile">
         <table class="bilan">
           <thead><tr><th scope="col">Année</th><th scope="col">Matchs</th><th scope="col">Victoires</th><th scope="col">Défaites</th><th scope="col">Nuls</th><th scope="col">Ratio</th></tr></thead>
+          {% for e in st.eres %}
           <tbody>
-            {% for a in st.parAnnee %}
-            <tr{% if a.annee == st.annee %} class="en-cours"{% endif %}><th scope="row">{{ a.annee }}</th><td>{{ a.matchs }}</td><td class="c-vert">{{ a.v }}</td><td class="c-rouge">{{ a.d }}</td><td class="c-gris">{{ a.n }}</td>
+            {% if st.eres.length > 1 %}<tr class="ere"><th colspan="6" scope="rowgroup">Ère {{ e.nom }}</th></tr>{% endif %}
+            {% for a in e.annees %}
+            <tr{% if e.nom == st.ere and a.annee == st.annee %} class="en-cours"{% endif %}><th scope="row">{{ a.annee }}</th><td>{{ a.matchs }}</td><td class="c-vert">{{ a.v }}</td><td class="c-rouge">{{ a.d }}</td><td class="c-gris">{{ a.n }}</td>
               <td class="bilan-ratio"><span class="ratio-barre"><span style="width: {{ a.ratio }}%"></span></span>{{ a.ratioTexte }}</td></tr>
+            {% else %}
+            <tr><td colspan="6" class="c-gris">Aucun match</td></tr>
             {% endfor %}
+            {% if st.eres.length > 1 and e.annees.length > 1 %}
+            <tr class="sous-total"><th scope="row">Total</th><td>{{ e.matchs }}</td><td class="c-vert">{{ e.v }}</td><td class="c-rouge">{{ e.d }}</td><td class="c-gris">{{ e.n }}</td>
+              <td class="bilan-ratio"><span class="ratio-barre"><span style="width: {{ e.ratio }}%"></span></span>{{ e.ratioTexte }}</td></tr>
+            {% endif %}
           </tbody>
-          <tfoot><tr><th scope="row">Total</th><td>{{ st.carriere.matchs }}</td><td class="c-vert">{{ st.carriere.v }}</td><td class="c-rouge">{{ st.carriere.d }}</td><td class="c-gris">{{ st.carriere.n }}</td>
+          {% endfor %}
+          <tfoot><tr><th scope="row">{{ "Carrière" if st.eres.length > 1 else "Total" }}</th><td>{{ st.carriere.matchs }}</td><td class="c-vert">{{ st.carriere.v }}</td><td class="c-rouge">{{ st.carriere.d }}</td><td class="c-gris">{{ st.carriere.n }}</td>
             <td class="bilan-ratio"><span class="ratio-barre"><span style="width: {{ st.carriere.ratio }}%"></span></span>{{ st.carriere.ratioTexte }}</td></tr></tfoot>
         </table>
         </div>
@@ -140,6 +152,7 @@
     <div class="fiche-infos">
       {% for i in infosFiche %}<p><strong>{{ i[0] | upper }}{% if i[0] %}:{% endif %}</strong> {{ i[1] }}</p>{% endfor %}
       {% if palmares and not aDesTitres %}<p><strong>PALMARÈS:</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}
+      {% if contrat_fin %}<p><strong>CONTRAT:</strong> {% if contrat_debut %}du {{ contrat_debut | dateLongue }} au {{ contrat_fin | dateLongue }}{% else %}jusqu'au {{ contrat_fin | dateLongue }}{% endif %}</p>{% endif %}
       {% if carriere %}<p><strong>CARRIÈRE:</strong> {{ carriere }}</p>{% endif %}
     </div>
     <div class="fiche-suite">

@@ -210,7 +210,7 @@ export default function (eleventyConfig) {
     calculs[fed] ??= fed === "zpw"
       ? calculer({ resultats: ["src/zpw"], titres: ["src/zpw/championships"], urlTitres: "/zpw/championships/" })
       : calculer({ resultats: ["src/pages"], titres: ["src/pages/championships"], urlTitres: "/pages/championships/" });
-    return resume(calculs[fed], nom, aujourdhui());
+    return resume(calculs[fed], nom, aujourdhui(), fed === "zpw" ? [{ nom: "ZPW", debut: "0000", fin: "9999" }] : undefined);
   });
   // Contrat : semaines restantes jusqu'à la date de fin
   eleventyConfig.addFilter("contrat", (fin) => {

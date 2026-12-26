@@ -1,5 +1,7 @@
 ---
 title: Naksyh
+contrat_debut: '2026-07-14'
+contrat_fin: '2028-03-01'
 genre: femme
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8ke6-22b6f04b-a43d-40af-aab2-670944fa66b8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGtlNi0yMmI2ZjA0Yi1hNDNkLTQwYWYtYWFiMi02NzA5NDRmYTY2YjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.5i0pabK6PQiOst2KWSiNdXBvyiAZptdsdlSL4sEdhEc

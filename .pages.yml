@@ -447,6 +447,11 @@ content:
         label: Palmarès (un titre par ligne)
         type: text
         default: "-"
+      - name: contrat_debut
+        label: Date de signature du contrat
+        type: date
+        options:
+          format: yyyy-MM-dd
       - name: contrat_fin
         label: Date de fin de contrat (les semaines restantes se calculent toutes seules)
         type: date

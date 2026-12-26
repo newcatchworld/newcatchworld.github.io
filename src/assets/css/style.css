@@ -527,6 +527,8 @@ address { color: #ddd; margin-top: 1rem; }
 .bilan .en-cours { background: rgba(255,255,255,.05); }
 .bilan .en-cours th { box-shadow: inset 3px 0 0 var(--accent); }
 .bilan tfoot th, .bilan tfoot td { border-bottom: 0; border-top: 2px solid #3a3d45; }
+.bilan tbody .ere th { text-align: left; color: var(--accent-clair); background: #17181c; font-size: .82rem; letter-spacing: .1em; text-transform: uppercase; padding: 9px 12px; }
+.bilan .sous-total th, .bilan .sous-total td { background: rgba(255,255,255,.03); font-size: .95rem; }
 .bilan-ratio { white-space: nowrap; }
 .fiche-contenu { container-type: inline-size; align-self: stretch; }
 .ratio-barre { display: inline-block; vertical-align: middle; width: 90px; height: 6px; border-radius: 3px; background: #2b2e35; margin-right: 10px; overflow: hidden; }
@@ -564,7 +566,7 @@ address { color: #ddd; margin-top: 1rem; }
 @container (max-width: 620px) {
   .tuiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .cadre { padding: 14px; }
-  .bilan th, .bilan td { padding: 10px 4px; font-size: .95rem; }
+  .bilan th, .bilan td { padding: 10px 2px; font-size: .92rem; }
   .bilan thead th { font-size: .62rem; letter-spacing: .02em; }
   .ratio-barre { display: none; }
   .titre-ligne { flex-wrap: wrap; gap: 10px 14px; padding: 12px; }
