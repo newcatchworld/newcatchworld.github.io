@@ -61,16 +61,6 @@ sections:
               devenir les tout premiers Diamond Tag Team Champions.</p>
             _block: texte
         espace: false
-  - titre: STATISTIQUES
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - ANNÉE | VICTOIRES | DÉFAITES | NUL
-              - 2025 | 0 | 1 | 0
-              - "**TOTAL** | **0** | **1** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

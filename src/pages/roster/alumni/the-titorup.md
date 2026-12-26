@@ -26,14 +26,4 @@ sections:
         <p>Tito connaît une ascension fulgurante après Catchfest ou il se renomme en "Hollywood" Tito et parodiant Hulk Hogan. En octobre 2025, il s’impose face à Sundae à Glory Storm, marquant un premier tournant dans sa carrière. Il devient ensuite l’un des visages les plus populaires du roster en remportant le Triple Threat de Clash of Champions (Nuit 1) face à Sora Knight et Rider.</p>
         <p>À Supreme Confrontation, Tito est choisi comme leader de son équipe dans le 4v4 Elimination Tag Match, affrontant notamment Duc Geosta et Phenom. Après une première finale conclue par un double décompte, le match est relancé et Tito bat Geosta pour offrir la victoire à son équipe (Maetys, Djow et Baldwin), établissant définitivement son statut de leader et de star montante.</p>
         <p>Tito a complètement changé de dimension en 2026. Avec la création de la nWo aux côtés de DG et Stephanie McMahon, il devient beaucoup plus arrogant et manipulateur. Moment majeur : Vainqueur du Men's Elimination Chamber à Blood &amp; Honor 2026 Il gagne sa place pour affronter le champion mondial. Sa rivalité contre Marlin débute, mais Tito commence à perdre le soutien du public après avoir refusé un défi direct du champion.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 2 | 2 | 5 | 5 | 1
-      - 2025 | 2 | 3 | 1 | 1
-      - '**TOTAL** | **4** | **5** | **6** | **6** | **1**'
 ---

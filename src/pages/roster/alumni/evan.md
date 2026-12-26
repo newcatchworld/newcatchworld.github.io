@@ -7,14 +7,5 @@ carriere: 2025-...
 palmares: '-'
 ordre: 110
 biographie: <p>Evan prétend venir d’Égypte, se présentant comme un gardien ancien, peut-être lié à des légendes pharaoniques ou des malédictions, avec une voix profonde et un ton énigmatique. Son masque symbolise un secret qu’il ne dévoilera jamais, renforçant son mystère.</p>
-sections:
-- titre: STATISTIQUES
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2025 | 0 | 0 | 0 | 1 | 0
-      - '**TOTAL** | **0** | **0** | **0** | **1** | **0**'
+sections: []
 ---

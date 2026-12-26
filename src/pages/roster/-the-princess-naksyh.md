@@ -26,16 +26,6 @@ sections:
   - blocs:
     - _block: texte
       texte: '<p>Naksyh commence 2026 en cherchant à monter dans la division féminine. Elle affronte notamment Becca Kaplan pour le Ring Women''s Championship mais échoue. Son évolution majeure arrive ensuite : elle rejoint Clara et Hope pour former The Obsession. Elle devient un élément important du trio, apportant un avantage numérique et renforçant leur domination.</p>'
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 0 | 3 | 1 | 0 | 0
-      - 2025 | 1 | 6 | 1 | 3 | 0
-      - '**TOTAL** | **1** | **9** | **2** | **3** | **0**'
 biographie: |-
   <p>Technicienne redoutable et membre des Devil’s Warriors, Naksyh impressionne par sa précision et sa maîtrise technique. Elle forme un duo redoutable avec Dan. S’autoproclame "Princess" et adore le rose. Originaire de Belgique, elle est inséparable de son lapin Haru, qu’elle considère comme son petit prince.</p>
   <p>- Gagne en popularité grâce à son style distinct et son lapin Haru.</p>

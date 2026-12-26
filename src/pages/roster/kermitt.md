@@ -63,17 +63,6 @@ sections:
               Champions.</p>
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - ANNÉE | VICTOIRES | DÉFAITES | NUL
-              - 2024 | 3 | 2 | 0
-              - 2025 | 1 | 4
-              - "**TOTAL** | **4** | **6** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

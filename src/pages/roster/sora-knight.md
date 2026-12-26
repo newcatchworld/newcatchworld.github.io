@@ -54,19 +54,6 @@ sections:
               confrontation directe.</p>
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
-                NUL
-              - 2024 | 0 | 1 | 0 | 2 | 0
-              - 2025 | 1 | 1 | 2
-              - "**TOTAL** | **1** | **2** | **2** | **2** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

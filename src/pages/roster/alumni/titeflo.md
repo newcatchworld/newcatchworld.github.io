@@ -7,14 +7,5 @@ carriere: 2025-...
 palmares: '-'
 ordre: 100
 biographie: <p>Originaire du nord de la France, Titeflo est une catcheuse technique redoutable de 1m65. Elle maîtrise les prises et soumissions avec une précision chirurgicale, ce qui fait d'elle une adversaire difficile à contrer. Toujours fière de ses racines, elle glisse souvent des expressions ch'tis dans ses promos, ce qui amuse autant qu’intimide ses adversaires. Avec une énergie explosive et une détermination sans faille, elle est prête à marquer l’histoire de Catch Attack.</p>
-sections:
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2025 | 1 | 2 | 1 | 1
-      - '**TOTAL** | **1** | **2** | **1** | **1** | **0**'
+sections: []
 ---

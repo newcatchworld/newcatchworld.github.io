@@ -17,14 +17,4 @@ sections:
       texte: |-
         <p>Micheline s’impose comme une compétitrice imprévisible dès Catchfest, où elle bat Mimi. Elle forme ensuite avec Deci l’équipe The Assassins, et les deux femmes deviennent rapidement des figures centrales de la division par équipes féminine. Micheline joue également un rôle clé dans les rivalités impliquant Clara, Yavanah et Just Emy, multipliant les interventions décisives et les attaques en traître.</p>
         <p>Malgré l’absence de titre à son actif, Micheline s’est forgée une réputation de manipulatrice stratégique et demeure l’une des figures les plus influentes du vestiaire féminin.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 3 | 3 | 3 | 1 | 0
-      - 2025 |  | 2 | 2 | 3
-      - '**TOTAL** | **3** | **5** | **5** | **4** | **0**'
 ---

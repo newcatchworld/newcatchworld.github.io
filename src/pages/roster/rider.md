@@ -34,16 +34,6 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Lors de Uprising du 8 Octobre, Rider bat Ananke dans un Ladder Match et devient National Champion.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 0 | 1 | 1 | 1 | 0
-      - 2025 |  | 2 | 3 | 1
-      - '**TOTAL** | **0** | **3** | **4** | **2** | **0**'
 biographie: |-
   <p>Avec son style suisse unique et sa tenue alpine, Rider est aussi coriace que charmant. Ses matchs sont un mélange d'élégance et de brutalité.</p>
   <p>- A remporté plusieurs victoires avec Sora Knight contre des équipes redoutables.</p>

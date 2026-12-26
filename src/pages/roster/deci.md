@@ -16,27 +16,19 @@ palmares: |-
   Ring Women's Champion : 2 Fois
   Women's National Champion : 1 Fois
 sections:
+- titre: Débuts et Ring Women's Champion (2024)
+  colonnes:
+  - blocs:
+    - _block: texte
+      texte: |-
+        <p>- Remporte un Gauntlet Match pour devenir challengeuse au Ring Women's Title à Revolution.</p>
+        <p>- Perd contre Hiaraa lors du PPV Revolution pour le Ring Women's Title.</p>
+        <p>- Victoire historique sur Hiaraa pour devenir Ring Women's Champion le 26 décembre à Catch Attack.</p>
 - titre: The Assassins et Rivalité avec The Dream Team (2025)
   colonnes:
   - blocs:
     - _block: texte
       texte: <p>Présente dès les premières semaines, Deci adopte rapidement une attitude agressive et calculatrice. Après plusieurs confrontations avec Clara, elle participe à de nombreuses rivalités féminines marquantes. Elle fait partie de l’équipe opposée à Clara lors du 3v3 Hell in a Cell Match de Supreme Confrontation 2025, où son équipe (avec Emilie et Just Emy) s’impose, consolidant sa réputation de compétitrice dangereuse dans les grands rendez-vous.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 4 | 5 | 0 | 1 | 0
-      - 2025 |  | 1 | 1 | 2
-      - '**TOTAL** | **4** | **6** | **1** | **3** | **0**'
-    - _block: texte
-      texte: |-
-        <p> </p>
-        <p>- Remporte un Gauntlet Match pour devenir challengeuse au Ring Women's Title à Revolution.</p>
-        <p>- Perd contre Hiaraa lors du PPV Revolution pour le Ring Women's Title.</p>
-        <p>- Victoire historique sur Hiaraa pour devenir Ring Women's Champion le 26 décembre à Catch Attack.</p>
 biographie: <p>Fan numéro 1 de Mylène Farmer, Deci puise son inspiration dans la musique de son idole pour affronter tous ses défis sur le ring. Avec une passion inébranlable pour l'art et la performance, elle est prête à briller, accompagnée désormais par Mylène elle-même.</p>
 date_naissance: '1996-02-27'
 ---

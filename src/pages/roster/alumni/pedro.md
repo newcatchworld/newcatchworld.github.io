@@ -6,14 +6,5 @@ carriere: 2025-...
 palmares: '-'
 ordre: 70
 biographie: '<p>Pedro et Robert sont les mystérieux et imposants gardes du corps de Makukat. Toujours vêtus de hauts bleus assortis, ils la suivent partout et assurent sa sécurité avec un sérieux absolu. Peu bavards, ils imposent leur présence par leur simple posture et regard intimidant. Bien que leur passé soit flou, une chose est sûre : s’attaquer à Makukat, c’est s’attirer les foudres de Pedro et Robert. Ils forment le duo The Enforcers dans la division par équipes.</p>'
-sections:
-- titre: STATISTIQUES
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2025 | 1 | 0 | 0 | 0 | 0
-      - '**TOTAL** | **1** | **0** | **0** | **0** | **0**'
+sections: []
 ---

@@ -36,19 +36,6 @@ sections:
               dominants de l’année.</p>
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
-                NUL
-              - 2024 | 5 | 2 | 0 | 2 | 0
-              - 2025 | 3 | 3 | 3 | 2
-              - "**TOTAL** | **8** | **5** | **3** | **4** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

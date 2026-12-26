@@ -46,19 +46,6 @@ sections:
               Emy et Riley Blackwell.</p>
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
-                NUL
-              - 2024 | 2 | 4 | 1 | 3 | 0
-              - 2025 | 3 | 0 | 3 | 2 | 0
-              - "**TOTAL** | **5** | **4** | **4** | **5** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

@@ -66,19 +66,6 @@ sections:
               pour le titre à Ultimate Ascension.</p>
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
-                NUL
-              - 2024 | 1 | 1 | 2 | 2 | 0
-              - 2025 | 2 | 3 | 4 | 1
-              - "**TOTAL** | **3** | **4** | **6** | **3** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

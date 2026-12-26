@@ -40,19 +40,6 @@ sections:
               majeure de Catch Attack.</p>
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
-                NUL
-              - 2024 | 0 | 4 | 3 | 4 | 0
-              - 2025 |  | 2 | 2 | 4
-              - "**TOTAL** | **0** | **6** | **5** | **8** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---

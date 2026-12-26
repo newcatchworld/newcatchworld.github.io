@@ -21,16 +21,6 @@ sections:
       texte: |-
         <p>Mimi se fait remarquer dès les premiers shows de Catch Attack par sa combativité et sa popularité naturelle auprès du public. Membre fondatrice de The Dream Team avec Clara, elle dispute de nombreux matchs majeurs, notamment contre The Assassins et dans les grands matchs d’équipes de l’automne 2025.</p>
         <p>Elle participe à plusieurs matchs pour le Women’s National Championship et au Gauntlet Survivor Match d’Armageddon, démontrant une constance et une endurance qui font d’elle l’une des valeurs sûres de la division féminine.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 2 | 5 | 1 | 3 | 0
-      - 2025 |  | 5 | 1
-      - '**TOTAL** | **2** | **10** | **2** | **3** | **0**'
 biographie: |-
   <p>Passionnée par la victoire, Mimi est une perfectionniste qui excelle dans chaque match. Son triomphe au Women’s Intercontinental Title montre qu'elle est une force avec laquelle il faut compter. Platineuse de jeux vidéo sur PlayStation, Mimi adore Tomb Raider, Life is Strange, et ses chats Gribouille et Boubou, qu’elle mentionne souvent avec fierté.</p>
   <p>- Devient la première Twitch Women's Champion à Winter is Coming.</p>

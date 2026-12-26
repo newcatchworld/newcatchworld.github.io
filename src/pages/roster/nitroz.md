@@ -21,16 +21,6 @@ sections:
       texte: |-
         <p>Nitroz est présent dès les premières grandes rivalités de Catch Attack, notamment lorsqu’il affronte Granpita à Glory Storm 2024, match qui sert longtemps de référence à son parcours. En 2025, il continue de monter en puissance à travers ses rivalités avec Sora Knight, Dreynnito et Maetys.</p>
         <p>Il participe au Men’s Gauntlet Match à Uprising: Armageddon, mais est éliminé par Marlin dans une rencontre marquée par une intensité extrême. Nitroz est ensuite sélectionné dans l’équipe menée par Duc Geosta lors de Supreme Confrontation 2025, mais son équipe s’incline face à celle de Tito.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 0 | 1 | 1 | 3 | 0
-      - 2025 |  | 1 | 3 | 1
-      - '**TOTAL** | **0** | **2** | **4** | **4** | **0**'
 biographie: |-
   <p>Explosif et rapide, Nitroz est un voltigeur qui utilise sa vitesse pour déstabiliser ses adversaires. Toujours spectaculaire, il est un favori des fans.</p>
   <p>- A formé une équipe redoutable avec Rider, obtenant plusieurs victoires notables.</p>

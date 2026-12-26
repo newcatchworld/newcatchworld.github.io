@@ -29,16 +29,6 @@ sections:
   - blocs:
     - _block: texte
       texte: <p>Sundae affronte Phenom à SummerBreak en août 2026 pour le titre Diamond qui est vacant, et gagne le titre. À AfterShock le lendemain, un match revanche a lieu entre les deux hommes et Phenom remporte le Diamond Championship, écourtant le règne de Sundae à seulement 24 h. La semaine suivante, les deux hommes s'affrontent à nouveau dans un match où le titre n'est pas en jeu, mais dans un Iron Man Match de 15 minutes, remporté par Phenom.</p>
-- titre: Statistiques
-  colonnes:
-  - blocs:
-    - _block: tableau
-      entete: true
-      lignes:
-      - ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG | NUL
-      - 2024 | 3 | 1 | 5 | 4 | 1
-      - 2025 | 5 |  |  | 1
-      - '**TOTAL** | **8** | **1** | **5** | **5** | **1**'
 biographie: |-
   <p>Il tire sa force et sa puissance de son saint slip, comme inscrit fièrement dessus. Sundae est imprévisible et hilarant, mais surtout redoutable dans ses techniques. Ses adversaires ne savent jamais à quoi s’attendre avec lui.</p>
   <p>- Impressionne dans des matchs hardcore et extrêmes.</p>

@@ -58,19 +58,6 @@ sections:
           - texte: "<p>Lors de AfterShock du 28 Septembre, Makura est montée sur le ring pour se mettre tout les fans\_dans la poche. Après sa promesse de gagner son prochain affrontement, tout le monde attend désormais de voir si elle saura réaliser ses objectifs et prouver être une véritable adversaire dans son match pour le titre.</p>\n<p>Lors de AfterShock du 5 Octobre 2026, Yoko Yamamoto a décroché une victoire surprenante sur Makura tout en prenant une longueur d'avance sur sa rivale dans leur rivalité. La crise de Makura à l'extérieur du ring a fait clairement ressortir ses mauvaises intentions, car ses plans ont été déjoués par sa défaite. Lors de Ultimate Ascension 2026, Yoko Yamamoto a remporté la victoire sur Makura dans un No Holds Barred Match pour le Women's Television Championship dans un match très attendu. Les fans s'attendait à ce que ce match mette fin à leur rivalité, mais il est clair qu'aucune des deux n'est prête à enterrer la hache de guerre. Lors de AfterShock du 12 Octobre, Makura a demandé à Yoko de venir la confronter sur le ring et l'a défié au combat. La championne a accepté, ce qui signifie qu'elle affrontera officiellement Makura très prochainement à nouveau.</p>"
             _block: texte
         espace: false
-  - titre: Statistiques
-    colonnes:
-      - blocs:
-          - entete: true
-            lignes:
-              - >-
-                ANNÉE | VICTOIRES | DÉFAITES | VICTOIRES TAG | DÉFAITES TAG |
-                NUL
-              - 2024 | 0 | 4 | 1 | 1 | 0
-              - 2025 | 1 | 1 | 1 | 3
-              - "**TOTAL** | **1** | **5** | **2** | **4** | **0**"
-            _block: tableau
-        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
