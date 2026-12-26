@@ -12,7 +12,11 @@
 {% if ville_origine %}{% set infosFiche = (infosFiche.push(["Ville d'origine", ville_origine]), infosFiche) %}{% endif %}
 {% for i in infos %}{% if i.titre or i.valeur %}{% set infosFiche = (infosFiche.push([i.titre, i.valeur]), infosFiche) %}{% endif %}{% endfor %}
 {% set ageFiche = date_naissance | age %}
-{% if ageFiche %}{% set infosFiche = (infosFiche.push(["Âge", ageFiche + " ans"]), infosFiche) %}{% endif %}
+{% if ageFiche %}
+{% set texteAge = ageFiche + " ans" %}
+{% if not naissance_approximative %}{% set texteAge = texteAge + " (" + (date_naissance | dateLongue) + ")" %}{% endif %}
+{% set infosFiche = (infosFiche.push(["Âge", texteAge]), infosFiche) %}
+{% endif %}
 
 {% set grandeImage = banniere or banniere_adresse %}
 {% if grandeImage %}

@@ -8,7 +8,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a
 surnom: The Iron Woman
 prise_de_finition: Butterfly DDT / Double Underhook DDT
 ville_origine: "-"
-date_naissance: '1996-12-26'
+date_naissance: '1996-10-31'
 infos:
   - titre: Anciens Noms
     valeur: Makukat

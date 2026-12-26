@@ -12,7 +12,7 @@ presentation: >-
   que dangereuse.</p>
 prise_de_finition: "-"
 ville_origine: Le côté obscur
-date_naissance: '1985-12-26'
+date_naissance: '1985-11-02'
 infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
 carriere: 2026-...

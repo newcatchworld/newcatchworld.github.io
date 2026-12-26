@@ -13,7 +13,7 @@ presentation: >-
   division par équipes.</p>
 prise_de_finition: Crucifix Bomb / Guillotine Choke
 ville_origine: Transylvanie, Roumanie
-date_naissance: '1998-12-26'
+date_naissance: '1998-02-13'
 infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
 carriere: 2026-...

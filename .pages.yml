@@ -421,10 +421,14 @@ content:
         type: string
         default: "-"
       - name: date_naissance
-        label: Date de naissance (seul l'âge s'affiche, il augmente tout seul ; jour inconnu = mettre une date approximative)
+        label: Date de naissance (affichée à côté de l'âge, qui augmente tout seul)
         type: date
         options:
           format: yyyy-MM-dd
+      - name: naissance_approximative
+        label: Date de naissance approximative (seul l'âge s'affiche, sans la date)
+        type: boolean
+        default: false
       - name: infos
         label: Autres infos (taille, poids, manager…)
         type: object
