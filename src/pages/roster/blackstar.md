@@ -1,5 +1,6 @@
 ---
 title: Blackstar
+federations: []
 genre: homme
 show: aftershock
 banniere: /medias/videoframe_674387.png
@@ -12,7 +13,8 @@ presentation: >-
   permettre d’exploiter pleinement son potentiel.</p>
 prise_de_finition: Standing Shiranui / Dragon Twist Cutter
 ville_origine: Paris, France
-date_naissance: '1999-07-28'
+date_naissance: 2003-02-03
+naissance_approximative: false
 infos: []
 palmares: "-"
 carriere: 2025-...
