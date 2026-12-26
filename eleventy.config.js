@@ -1,5 +1,6 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { ironLeague } from "./lib/iron-league.js";
+import { lignesProfil } from "./lib/profil.js";
 import { calculer, resume } from "./lib/statistiques.js";
 
 // URL d'une page à partir de son fichier : src/pages/roster/jason-x.md -> /pages/roster/jason-x.html
@@ -212,6 +213,8 @@ export default function (eleventyConfig) {
       : calculer({ resultats: ["src/pages"], titres: ["src/pages/championships"], urlTitres: "/pages/championships/" });
     return resume(calculs[fed], nom, aujourdhui(), fed === "zpw" ? [{ nom: "ZPW", debut: "0000", fin: "9999" }] : undefined);
   });
+  // Onglet Bio : lignes du tableau « Infos du profil » (lib/profil.js)
+  eleventyConfig.addFilter("lignesProfil", (d) => lignesProfil(d));
   // Contrat : semaines restantes jusqu'à la date de fin
   eleventyConfig.addFilter("contrat", (fin) => {
     const f = dateKey(fin).slice(0, 10);

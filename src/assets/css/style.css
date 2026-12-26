@@ -573,3 +573,24 @@ address { color: #ddd; margin-top: 1rem; }
   .ligne-ceinture { flex-basis: 96px; }
   .titre-badges { flex-direction: row; flex-wrap: wrap; width: 100%; }
 }
+
+/* ---------- Fiches : tableau d'infos de l'onglet Bio ---------- */
+.profil { border: 1px solid #2b2e35; border-radius: 14px; overflow: hidden; background: #0d0e11; margin: 28px 0 34px; font-family: var(--police-titres); }
+#main .profil-titre, .profil-titre { margin: 0; padding: 13px 22px; background: #191b20; color: #c3c6cd; font-size: .85rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; text-align: left; }
+.profil dl { margin: 0; }
+.profil dl > div { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 13px 22px; border-top: 1px solid #24262c; }
+.profil dt { flex: none; color: #a3a7b0; font-weight: 400; font-size: 1rem; }
+.profil dd { margin: 0; display: flex; align-items: center; justify-content: flex-end; gap: 10px; color: #fff; font-weight: 700; font-size: 1.05rem; line-height: 1.45; text-align: right; overflow-wrap: anywhere; }
+.profil dd img { flex: none; width: 28px; height: auto; border: 1px solid #3a3d45; }
+.zpw .profil { background: #141414; } .zpw .profil-titre { font-weight: 400; background: #1f1f1f; }
+@container (max-width: 620px) {
+  .profil dl > div { gap: 14px; padding: 12px 14px; }
+  .profil dt, .profil dd { font-size: .95rem; }
+  .profil-titre { padding: 12px 14px; }
+}
+@container (max-width: 620px) {
+  .fiche-onglets { gap: 14px; justify-content: space-between; }
+  .fiche-onglets button { font-size: 1.05rem; }
+  .zpw .fiche-onglets button { font-size: .84rem; }
+}
+@container (max-width: 360px) { .zpw .fiche-onglets button { font-size: .74rem; } }

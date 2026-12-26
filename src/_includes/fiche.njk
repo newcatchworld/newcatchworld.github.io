@@ -6,18 +6,9 @@
   ["x", "X", '<path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/>'],
   ["tiktok", "TikTok", '<path fill="currentColor" d="M16.6 2h-3.3v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .9.1V9.2a6.2 6.2 0 1 0 5.2 6.1V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.6 4.6 0 0 1-4.4-4.7"/>']
 ] %}
-{% set infosFiche = [] %}
-{% if surnom %}{% set infosFiche = (infosFiche.push(["Surnom", surnom]), infosFiche) %}{% endif %}
-{% if prise_de_finition %}{% set infosFiche = (infosFiche.push(["Prise de finition", prise_de_finition]), infosFiche) %}{% endif %}
-{% if ville_origine %}{% set infosFiche = (infosFiche.push(["Ville d'origine", ville_origine]), infosFiche) %}{% endif %}
-{% for i in infos %}{% if i.titre or i.valeur %}{% set infosFiche = (infosFiche.push([i.titre, i.valeur]), infosFiche) %}{% endif %}{% endfor %}
 {% set ageFiche = date_naissance | age %}
-{% if ageFiche %}
-{% set texteAge = ageFiche + " ans" %}
-{% if not naissance_approximative %}{% set texteAge = texteAge + " (" + (date_naissance | dateLongue) + ")" %}{% endif %}
-{% set infosFiche = (infosFiche.push(["Âge", texteAge]), infosFiche) %}
-{% endif %}
-
+{% set texteAge = "" %}
+{% if ageFiche %}{% set texteAge = (ageFiche + " ans") if naissance_approximative else ((date_naissance | dateLongue) + " (" + ageFiche + " ans)") %}{% endif %}
 {% set st = title | statsFiche(page.url) %}
 {% set finContrat = contrat_fin | contrat %}
 {% set leClan = "" if clan == "-" else (clan or st.clan) %}
@@ -40,7 +31,7 @@
     <div class="tuile t-rouge"><dd>{{ st.actuelle.d }}</dd><dt>Défaites {{ st.ere }} {{ st.annee }}</dt></div>
     <div class="tuile t-gris"><dd>{{ st.actuelle.n }}</dd><dt>Nuls {{ st.ere }} {{ st.annee }}</dt></div>
     <div class="tuile"><dd>{{ st.actuelle.ratioTexte }}</dd><dt>Ratio {{ st.ere }} {{ st.annee }}</dt></div>
-    <div class="tuile t-bleu"><dd>{{ "Femme" if genre == "femme" else "Homme" }}</dd><dt>Genre</dt></div>
+    <div class="tuile t-bleu"><dd>{{ "Femme" if genre == "femme" else ("Homme" if genre == "homme" else "–") }}</dd><dt>Genre</dt></div>
     <div class="tuile t-or"><dd>{{ leClan or "–" }}</dd><dt>Clan</dt></div>
     <div class="tuile{% if finContrat %}{{ " t-vert" if finContrat.etat == "ok" else " t-rouge" }}{% endif %}"><dd>{{ finContrat.texte if finContrat else "–" }}</dd><dt>Contrat restant</dt></div>
     <div class="tuile"><dd>{{ st.dynamique }}</dd><dt>Dynamique</dt></div>
@@ -149,12 +140,19 @@
     <section class="fiche-panneau" id="bio" role="tabpanel" aria-labelledby="onglet-bio">
     <div class="fiche-presentation">{% if presentation %}{{ presentation | safe }}{% endif %}</div>
     {% if biographie %}<div class="fiche-bio">{{ biographie | safe }}</div>{% endif %}
-    <div class="fiche-infos">
-      {% for i in infosFiche %}<p><strong>{{ i[0] | upper }}{% if i[0] %}:{% endif %}</strong> {{ i[1] }}</p>{% endfor %}
-      {% if palmares and not aDesTitres %}<p><strong>PALMARÈS:</strong> {% for l in palmares | lignes %}{% if not loop.first %}<br>{% endif %}{{ l }}{% endfor %}</p>{% endif %}
-      {% if contrat_fin %}<p><strong>CONTRAT:</strong> {% if contrat_debut %}du {{ contrat_debut | dateLongue }} au {{ contrat_fin | dateLongue }}{% else %}jusqu'au {{ contrat_fin | dateLongue }}{% endif %}</p>{% endif %}
-      {% if carriere %}<p><strong>CARRIÈRE:</strong> {{ carriere }}</p>{% endif %}
+    {% set texteContrat = "" %}
+    {% if contrat_fin %}{% set texteContrat = ("Du " + (contrat_debut | dateLongue) + " au " if contrat_debut else "Jusqu'au ") + (contrat_fin | dateLongue) %}{% endif %}
+    {% set profil = { genre: genre, naissance: texteAge, sansDate: naissance_approximative, nationalite: nationalite, lieu_naissance: lieu_naissance, ville_origine: ville_origine, infos: infos, prise_de_finition: prise_de_finition, surnom: surnom, carriere: carriere, contrat: texteContrat, palmares: ("" if aDesTitres else palmares) } | lignesProfil %}
+    {% if profil.length %}
+    <div class="profil">
+      <h2 class="profil-titre">Infos du profil</h2>
+      <dl>
+        {% for l in profil %}
+        <div><dt>{{ l.titre }}</dt><dd>{% if l.drapeau %}<img src="https://flagcdn.com/w40/{{ l.drapeau }}.png" srcset="https://flagcdn.com/w80/{{ l.drapeau }}.png 2x" width="28" alt="" loading="lazy">{% endif %}<span>{% for x in l.valeur | lignes %}{% if not loop.first %}<br>{% endif %}{{ x }}{% endfor %}</span></dd></div>
+        {% endfor %}
+      </dl>
     </div>
+    {% endif %}
     <div class="fiche-suite">
       {% include "simple-suite.njk" %}
       {% include "sections.njk" %}

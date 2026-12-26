@@ -416,8 +416,14 @@ content:
         label: Prise de finition
         type: string
         default: "-"
+      - name: nationalite
+        label: Nationalité (le nom du pays, ex. Belgique ; le drapeau s'ajoute tout seul)
+        type: string
+      - name: lieu_naissance
+        label: Lieu de naissance (ex. Liège, Belgique ; facultatif)
+        type: string
       - name: ville_origine
-        label: Ville d'origine
+        label: Ville d'origine (annoncée sur le ring)
         type: string
         default: "-"
       - name: date_naissance
