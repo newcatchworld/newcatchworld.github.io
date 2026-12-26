@@ -10,9 +10,7 @@ prise_de_finition: "-"
 ville_origine: "-"
 date_naissance: 2000-11-20
 naissance_approximative: false
-infos:
-  - titre: Age
-    valeur: 26 Ans
+infos: []
 palmares: "-"
 carriere: 2026-...
 historique: []
