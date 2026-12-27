@@ -1,5 +1,6 @@
 ---
 title: Résultats | Battle Royale
+resultats_tableaux: true
 sections:
 - titre: BATTLE ROYALE 2026 - 1/02/2026
   colonnes:

@@ -1,5 +1,6 @@
 ---
 title: Résultats | Supreme Confrontation
+resultats_tableaux: true
 sections:
 - titre: SUPREME CONFRONTATION - 30/11/2024
   colonnes:

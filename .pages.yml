@@ -645,6 +645,53 @@ content:
           - name: theme
             label: Theme song
             type: string
+      - name: ppv_infos
+        label: "PPV, PLE ou évènement spécial : tableau d'infos (laisser vide pour les autres pages ; une ligne vide n'est pas affichée)"
+        type: object
+        fields:
+          - name: type
+            label: "Type d'évènement (Pay-Per-View, Premium Live Event, Évènement spécial…)"
+            type: string
+          - name: date
+            label: "Date"
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: date_fin
+            label: "Dernier jour (seulement si le show dure plusieurs jours)"
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: pays
+            label: "Pays (le drapeau s'affiche tout seul)"
+            type: string
+          - name: ville
+            label: "Ville"
+            type: string
+          - name: salle
+            label: "Salle"
+            type: string
+          - name: serie
+            label: "Série (ex. NCW Annihilation)"
+            type: string
+          - name: serie_lien
+            label: "Lien de la série (facultatif)"
+            type: string
+          - name: diffusion
+            label: "Diffusion (Twitch, YouTube, Kick…)"
+            type: string
+          - name: duree
+            label: "Durée"
+            type: string
+          - name: theme
+            label: "Theme song"
+            type: string
+          - name: main_event
+            label: "Main event (vide = dernier match du tableau ; « - » = ne pas afficher)"
+            type: string
+      - name: resultats_tableaux
+        label: Page récapitulative de PPV (afficher les listes de résultats en tableaux)
+        type: boolean
       - *sections
       - name: ordre
         label: Position dans la liste de la rubrique (10, 20, 30…)
@@ -897,6 +944,53 @@ content:
         label: Titre
         type: string
         required: true
+      - name: ppv_infos
+        label: "PPV, PLE ou évènement spécial : tableau d'infos (laisser vide pour les autres pages ; une ligne vide n'est pas affichée)"
+        type: object
+        fields:
+          - name: type
+            label: "Type d'évènement (Pay-Per-View, Premium Live Event, Évènement spécial…)"
+            type: string
+          - name: date
+            label: "Date"
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: date_fin
+            label: "Dernier jour (seulement si le show dure plusieurs jours)"
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: pays
+            label: "Pays (le drapeau s'affiche tout seul)"
+            type: string
+          - name: ville
+            label: "Ville"
+            type: string
+          - name: salle
+            label: "Salle"
+            type: string
+          - name: serie
+            label: "Série (ex. NCW Annihilation)"
+            type: string
+          - name: serie_lien
+            label: "Lien de la série (facultatif)"
+            type: string
+          - name: diffusion
+            label: "Diffusion (Twitch, YouTube, Kick…)"
+            type: string
+          - name: duree
+            label: "Durée"
+            type: string
+          - name: theme
+            label: "Theme song"
+            type: string
+          - name: main_event
+            label: "Main event (vide = dernier match du tableau ; « - » = ne pas afficher)"
+            type: string
+      - name: resultats_tableaux
+        label: Page récapitulative de PPV (afficher les listes de résultats en tableaux)
+        type: boolean
       - *sections
       - name: ordre
         label: Position dans la liste de la rubrique (10, 20, 30…)

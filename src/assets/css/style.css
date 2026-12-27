@@ -611,3 +611,19 @@ address { color: #ddd; margin-top: 1rem; }
   #main .resultats-soiree h2 { font-size: 1.25rem; }
   .resultats-soiree ul { padding-left: 20px; }
 }
+
+/* ---------- Pages des PPV et PLE : tableau d'infos et tableau des résultats ---------- */
+.page-ppv iframe { display: block; width: 100%; max-width: 640px; height: auto; aspect-ratio: 16 / 9; margin: 0 auto; }
+.profil dd a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.profil dd a:hover { color: var(--accent-clair); }
+#main .resultats-tableau .profil-titre { font-size: 1rem; padding: 15px 22px; }
+.resultats-show .resultats-tableau dl > div:first-child { border-top: 1px solid #24262c; }
+.resultats-tableau dt { flex: 1 1 42%; display: flex; align-items: center; gap: 14px; line-height: 1.45; }
+.resultats-tableau dd { flex: 1 1 58%; }
+.resultats-tableau dd span, .resultats-tableau dt span { min-width: 0; }
+.resultats-numero { flex: none; min-width: 2.1em; padding: 2px 9px; border-radius: 999px; background: #24262c; color: #fff; font-size: .85rem; font-weight: 700; text-align: center; }
+@container (max-width: 620px) {
+  .resultats-tableau dl > div { flex-direction: column; align-items: stretch; gap: 7px; }
+  .resultats-tableau dt, .resultats-tableau dd { flex: none; }
+  .resultats-tableau dd { justify-content: flex-start; text-align: left; }
+}

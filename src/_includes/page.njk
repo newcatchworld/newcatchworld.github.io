@@ -9,7 +9,7 @@ layout: base.njk
   <div class="container"><h1 class="view-title">{{ title }}</h1></div>
   {% endif %}
   {% include "simple.njk" %}
-  {% if (show_infos | infosShow).length %}{% include "resultats.njk" %}{% else %}{% include "sections.njk" %}{% endif %}
+  {% if (show_infos | infosShow).length %}{% include "resultats.njk" %}{% elif (ppv_infos | infosPpv(sections)).length or resultats_tableaux %}{% include "ppv.njk" %}{% else %}{% include "sections.njk" %}{% endif %}
   {% if regnes and regnes.length %}<div class="container">{% include "regnes.njk" %}</div>{% endif %}
   {% endif %}
 </div>

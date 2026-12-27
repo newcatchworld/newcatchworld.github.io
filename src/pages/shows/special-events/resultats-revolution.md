@@ -1,5 +1,6 @@
 ---
 title: Résultats | Special Events
+resultats_tableaux: true
 sections:
 - titre: INVASION - 26/09/2026
   colonnes:

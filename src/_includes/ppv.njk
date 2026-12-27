@@ -1,0 +1,44 @@
+{# Page d'un PPV, d'un PLE ou d'un évènement spécial : logo ou vidéo, tableau d'infos, tableau des résultats (voir lib/ppv.js) #}
+{% import "blocs.njk" as blocs with context %}
+{% macro resultats(lignes, titre) %}
+<div class="profil resultats-tableau">
+  {% if titre %}<h2 class="profil-titre">{{ titre }}</h2>{% endif %}
+  <dl>
+    {% for l in lignes %}
+    <div><dt>{% if l.n %}<span class="resultats-numero">{{ l.n }}</span>{% endif %}<span>{{ (l.stipulation | safe) if l.html else (l.stipulation | cellule | safe) }}</span></dt><dd><span>{{ (l.match | safe) if l.html else (l.match | cellule | safe) }}</span></dd></div>
+    {% endfor %}
+  </dl>
+</div>
+{% endmacro %}
+{% set infos_ppv = ppv_infos | infosPpv(sections) %}
+{% macro tableauInfos(lignes) %}
+<div class="profil">
+  <dl>
+    {% for l in lignes %}
+    <div><dt>{{ l.nom }}</dt><dd>{% if l.drapeau %}<img src="https://flagcdn.com/w40/{{ l.drapeau }}.png" alt="" width="28" loading="lazy">{% endif %}{% if l.lien %}<a href="{{ l.lien }}">{{ l.valeur }}</a>{% else %}<span>{{ l.valeur }}</span>{% endif %}</dd></div>
+    {% endfor %}
+  </dl>
+</div>
+{% endmacro %}
+<div class="container">
+  <div class="resultats-show page-ppv">
+    {% if infos_ppv.length and not sections.length %}{{ tableauInfos(infos_ppv) }}{% endif %}
+    {% for s in sections %}
+      {% set premiere = loop.first %}
+      {% set titre = s.titre %}
+      {% for c in s.colonnes %}{% for b in c.blocs %}
+        {% if b._block == "tableau" %}
+          {{ resultats(b | lignesTableau, titre or b.titre) }}{% set titre = "" %}
+        {% elif b._block == "texte" and resultats_tableaux %}
+          {% set t = b.texte | lignesTexte %}
+          {% if t.lignes.length %}{{ resultats(t.lignes, titre) }}{% set titre = "" %}{% endif %}
+          {% if t.reste %}<div class="col-text">{{ t.reste | safe }}</div>{% endif %}
+        {% else %}
+          {% if titre %}<h2 class="row-title">{{ titre }}</h2>{% set titre = "" %}{% endif %}
+          {{ blocs.afficher([b], collections, page, site) }}
+        {% endif %}
+      {% endfor %}{% endfor %}
+      {% if premiere and infos_ppv.length %}{{ tableauInfos(infos_ppv) }}{% endif %}
+    {% endfor %}
+  </div>
+</div>

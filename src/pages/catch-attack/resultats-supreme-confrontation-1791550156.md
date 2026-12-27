@@ -1,5 +1,6 @@
 ---
 title: Résultats | Catch Attack Supreme Confrontation
+resultats_tableaux: true
 ordre: 60
 sections:
 - titre: SUPREME CONFRONTATION - 30/11/2024

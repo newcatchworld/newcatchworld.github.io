@@ -1,5 +1,6 @@
 ---
 title: Résultats | Catchmania
+resultats_tableaux: true
 sections:
 - titre: CATCHMANIA - 1/05/2025
   colonnes:

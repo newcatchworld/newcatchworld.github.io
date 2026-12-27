@@ -156,7 +156,7 @@ sections:
   - blocs:
     - _block: texte
       texte: |-
-        <p><strong>CATCHFEST - 11/09/2025</strong></p>
+        <p><strong>CATCHFEST - 20/09/2025</strong></p>
         <p>- <strong>Twitch Championship :</strong> Duc Geosta def. Granpita (c) *****</p>
         <p>- Micheline def. Mimi ***</p>
         <p>- <strong>Fatal 4-Way Showcase Match :</strong> Rider def. Mr. Cobr4k, R32, Excess Ritalin ****</p>

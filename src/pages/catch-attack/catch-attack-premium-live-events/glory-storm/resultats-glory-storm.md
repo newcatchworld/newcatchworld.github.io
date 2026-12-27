@@ -1,5 +1,6 @@
 ---
 title: Résultats | Glory Storm
+resultats_tableaux: true
 sections:
 - titre: GLORY STORM 2025 - 11/10/2025
   colonnes:
@@ -15,7 +16,7 @@ sections:
         <p>- "Hollywood" Tito def. Sundae ***</p>
         <p>- <strong>National Championship :</strong> Dan (c) def. Darth **</p>
         <p>- <strong>Ring World Championship :</strong> Rider def. John Rimbaud (c) ****,5</p>
-- titre: GLORY STORM 2024 - 01/11/2024
+- titre: GLORY STORM 2024 - 02/11/2024
   colonnes:
   - blocs:
     - _block: texte

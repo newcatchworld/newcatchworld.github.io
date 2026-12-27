@@ -1,5 +1,6 @@
 ---
 title: Résultats | Ultimate Ascension
+resultats_tableaux: true
 sections:
 - titre: ULTIMATE ASCENSION 2024 - 05/10/2024
   colonnes:

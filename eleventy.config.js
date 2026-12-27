@@ -1,6 +1,7 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { ironLeague } from "./lib/iron-league.js";
 import { lignesProfil } from "./lib/profil.js";
+import { infosPpv, lignesTableau, lignesTexte } from "./lib/ppv.js";
 import { infosShow, shows } from "./lib/resultats.js";
 import { calculer, resume } from "./lib/statistiques.js";
 
@@ -219,6 +220,10 @@ export default function (eleventyConfig) {
   // Pages de résultats : infos du show et listes de matchs (lib/resultats.js)
   eleventyConfig.addFilter("infosShow", (i) => infosShow(i));
   eleventyConfig.addFilter("shows", (html) => shows(html));
+  // Pages des PPV et PLE : tableau d'infos et tableau des résultats (lib/ppv.js)
+  eleventyConfig.addFilter("infosPpv", (i, sections) => infosPpv(i, sections));
+  eleventyConfig.addFilter("lignesTableau", (b) => lignesTableau(b));
+  eleventyConfig.addFilter("lignesTexte", (html) => { const r = lignesTexte(html); r.lignes.forEach((l) => (l.html = true)); return r; });
   // Contrat : semaines restantes jusqu'à la date de fin
   eleventyConfig.addFilter("contrat", (fin) => {
     const f = dateKey(fin).slice(0, 10);
@@ -314,7 +319,7 @@ export default function (eleventyConfig) {
   );
   eleventyConfig.addFilter("contenuTexte", (data) => {
     const sections = data.sections;
-    let t = [data.prise_de_finition, data.ville_origine, data.carriere, data.palmares, data.biographie, data.contenu, data.lieu]
+    let t = [data.prise_de_finition, data.ville_origine, data.carriere, data.palmares, data.biographie, data.contenu, data.lieu, data.ppv_infos?.salle, data.ppv_infos?.ville, data.ppv_infos?.pays, data.ppv_infos?.theme]
       .concat((data.blocs || []).map((b) => (b.texte || "") + " " + (b.html || "") + " " + (b.lignes || []).join(" ")))
       .concat((data.historique || []).map((h) => (h.titre || "") + " " + (h.texte || ""))).filter(Boolean).join(" ");
     for (const s of sections || []) {

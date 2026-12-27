@@ -1,5 +1,6 @@
 ---
 title: Résultats | Blood & Honor
+resultats_tableaux: true
 sections:
 - titre: BLOOD & HONOR 2026 - 01/03/2026
   colonnes:

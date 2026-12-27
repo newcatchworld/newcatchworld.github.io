@@ -1,7 +1,8 @@
 ---
 title: Résultats | Catchfest
+resultats_tableaux: true
 sections:
-- titre: CATCHFEST 2025 - 11/09/2025
+- titre: CATCHFEST 2025 - 20/09/2025
   colonnes:
   - blocs:
     - _block: texte
