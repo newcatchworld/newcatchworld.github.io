@@ -1,7 +1,6 @@
 ---
 title: Sora Knight
-contrat_debut: '2026-07-14'
-contrat_fin: '2028-03-01'
+federations: []
 genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uefih.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_2240215.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWZpaC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.DY4XeINo8qsTMoUoZlkrZ0utj_NSTP9kmZDGbrH6EtE
@@ -11,10 +10,14 @@ presentation: >-
   épée imaginaire dans une main et une stratégie bien rodée dans l’autre, il
   combat pour l’honneur et la gloire de son royaume.</p>
 surnom: The Celestial Warrior
-prise_de_finition: Dragon Sleeper
+prise_de_finition: RKO
+nationalite: France
 ville_origine: "-"
+naissance_approximative: false
 infos: []
 palmares: "NCW World Champion : 1 Fois"
+contrat_debut: 2026-07-14
+contrat_fin: 2028-03-01
 carriere: 2024-...
 biographie: <p></p>
 historique: []
@@ -56,9 +59,15 @@ sections:
         espace: false
   - titre: Victoire à Shock Wave et Iron League (2026-...)
     colonnes:
-    - blocs:
-      - _block: texte
-        texte: <p>Lors de Shock Wave, le 14 Novembre, Sora Knight remporte le Parking Brawl Match face à Tom Vachon, Mr. Cobr4k, Dexter, Marcus Drake, Marlin, Terry Shockey et R32. Il lance ensuite parfaitement son Iron League en battant Ananke lors de Uprising du 10 Décembre, puis Terry Shockey à Annihilation, le 19 Décembre.</p>
+      - blocs:
+          - texte: >-
+              <p>Lors de Shock Wave, le 14 Novembre, Sora Knight remporte le
+              Parking Brawl Match face à Tom Vachon, Mr. Cobr4k, Dexter, Marcus
+              Drake, Marlin, Terry Shockey et R32. Il lance ensuite parfaitement
+              son Iron League en battant Ananke lors de Uprising du 10 Décembre,
+              puis Terry Shockey à Annihilation, le 19 Décembre.</p>
+            _block: texte
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
