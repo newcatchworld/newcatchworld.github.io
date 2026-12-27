@@ -4,6 +4,14 @@ federations: []
 genre: homme
 show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-c065ab53-871d-4901-b787-7d3cb9ee586a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1jMDY1YWI1My04NzFkLTQ5MDEtYjc4Ny03ZDNjYjllZTU4NmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lqs8qiiiv1CxxVlEdpEotdHo3AHOv1HKJm9G8IAc1xk
+presentation: >-
+  <p>Duc Geosta vient d’un duché en France, une région légendaire appelée
+  "Aéroval", réputée pour ses falaises et ses vents puissants, où il a grandi en
+  étudiant les arts du vol et de la lutte aérienne. Inspiré par les oiseaux et
+  les légendes de ducs volants, il a perfectionné son style spectaculaire en
+  Europe avant de signer avec Catch Attack. Il affirme être guidé par une quête
+  céleste : apporter la grâce et la victoire aux cieux de Catch Attack, défiant
+  les champions terrestres pour prouver sa suprématie.</p>
 prise_de_finition: B.F.T
 nationalite: France
 ville_origine: "-"
@@ -18,14 +26,7 @@ contrat_debut: 2026-07-14
 contrat_fin: 2028-03-01
 carriere: 2025-...
 instagram: https://www.instagram.com/geosta80/
-biographie: >-
-  <p>Duc Geosta vient d’un duché en France, une région légendaire appelée
-  "Aéroval", réputée pour ses falaises et ses vents puissants, où il a grandi en
-  étudiant les arts du vol et de la lutte aérienne. Inspiré par les oiseaux et
-  les légendes de ducs volants, il a perfectionné son style spectaculaire en
-  Europe avant de signer avec Catch Attack. Il affirme être guidé par une quête
-  céleste : apporter la grâce et la victoire aux cieux de Catch Attack, défiant
-  les champions terrestres pour prouver sa suprématie.</p>
+biographie: <p></p>
 historique: []
 sections:
   - titre: Débuts et Twitch Champion et perte du Titre (2025)
