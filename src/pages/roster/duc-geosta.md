@@ -1,12 +1,11 @@
 ---
 title: Duc Geosta
-contrat_debut: '2026-07-14'
-contrat_fin: '2028-03-01'
 federations: []
 genre: homme
 show: aftershock
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dmv8jo3-c065ab53-871d-4901-b787-7d3cb9ee586a.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG12OGpvMy1jMDY1YWI1My04NzFkLTQ5MDEtYjc4Ny03ZDNjYjllZTU4NmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lqs8qiiiv1CxxVlEdpEotdHo3AHOv1HKJm9G8IAc1xk
-prise_de_finition: Play of the Day / Jumping Complete Shot
+prise_de_finition: B.F.T
+nationalite: France
 ville_origine: "-"
 date_naissance: 1989-12-14
 naissance_approximative: false
@@ -15,6 +14,8 @@ palmares: |-
   Diamond Champion : 1 Fois
   Diamond Tag Team Champion : 1 Fois
   Twitch Champion : 1 Fois
+contrat_debut: 2026-07-14
+contrat_fin: 2028-03-01
 carriere: 2025-...
 instagram: https://www.instagram.com/geosta80/
 biographie: >-
@@ -61,15 +62,34 @@ sections:
               devenir les tout premiers Diamond Tag Team Champions.</p>
             _block: texte
         espace: false
-  - titre: Diamond Tag Team Champion, Perte du titre et Rivalité avec The Ministry (2026-...)
+  - titre: >-
+      Diamond Tag Team Champion, Perte du titre et Rivalité avec The Ministry
+      (2026-...)
     colonnes:
-    - blocs:
-      - _block: texte
-        texte: '<p>Lors de SummerBreak, le 1 Août, Duc Geosta et Kermitt battent Les Visiteurs et remportent le Diamond Tag Team Championship pour Les Petits Gigolos. Ils conservent leurs titres face aux mêmes adversaires lors de AfterShock du 17 Août.</p>
+      - blocs:
+          - texte: >-
+              <p>Lors de SummerBreak, le 1 Août, Duc Geosta et Kermitt battent
+              Les Visiteurs et remportent le Diamond Tag Team Championship pour
+              Les Petits Gigolos. Ils conservent leurs titres face aux mêmes
+              adversaires lors de AfterShock du 17 Août.</p>
 
-          <p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves et Luscious) fait ses débuts en battant Les Petits Gigolos et The Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine suivante, le 26 Octobre, Sundae fait semblant de tendre la main à Luscious avant de le gifler, mais Luscious remporte leur match.</p>
+              <p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves
+              et Luscious) fait ses débuts en battant Les Petits Gigolos et The
+              Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine
+              suivante, le 26 Octobre, Sundae fait semblant de tendre la main à
+              Luscious avant de le gifler, mais Luscious remporte leur
+              match.</p>
 
-          <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta et Sundae dans un Extreme Tag Team Match et remporte le Diamond Tag Team Championship, mettant fin à un règne de 105 jours. Lors de AfterShock du 7 Décembre, une bagarre éclate avant même la cloche et Les Petits Gigolos battent les champions. La semaine suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry conserve finalement ses titres face à Duc Geosta et Sundae à Annihilation, le 19 Décembre.</p>'
+              <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta
+              et Sundae dans un Extreme Tag Team Match et remporte le Diamond
+              Tag Team Championship, mettant fin à un règne de 105 jours. Lors
+              de AfterShock du 7 Décembre, une bagarre éclate avant même la
+              cloche et Les Petits Gigolos battent les champions. La semaine
+              suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry
+              conserve finalement ses titres face à Duc Geosta et Sundae à
+              Annihilation, le 19 Décembre.</p>
+            _block: texte
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
