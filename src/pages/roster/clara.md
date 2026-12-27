@@ -1,19 +1,22 @@
 ---
 title: Clara
-contrat_debut: '2026-07-14'
-contrat_fin: '2028-03-01'
+federations: []
 genre: femme
 show: uprising
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dniboa6-d90f7972-3964-43f1-bc46-83cb07bad2cc.png/v1/fill/w_856,h_933,q_70,strp/clara_women_s_national_champion_by_thetitorup_dniboa6-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTM2MyIsInBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYm9hNi1kOTBmNzk3Mi0zOTY0LTQzZjEtYmM0Ni04M2NiMDdiYWQyY2MucG5nIiwid2lkdGgiOiI8PTEyNTEifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.mZ524lvGRvn_nC1YBd8TVX2aOEspeT1ZACL4Bl45nfs
 surnom: The Silent Storm
 prise_de_finition: SVB / Diving Corkscrew Moonsault
+nationalite: France
 ville_origine: "-"
-date_naissance: '1995-09-24'
+date_naissance: 1995-09-24
+naissance_approximative: false
 infos: []
 palmares: |-
   Ring Women's Champion : 1 Fois
   Twitch Women's Champion : 2 Fois
   Women's National Champion : 1 Fois
+contrat_debut: 2026-07-14
+contrat_fin: 2028-03-01
 carriere: 2025-...
 twitch: https://www.twitch.tv/myclaraa
 instagram: https://www.instagram.com/cla1rav/
@@ -72,12 +75,18 @@ sections:
         espace: false
   - titre: Women's National Champion (2026-...)
     colonnes:
-    - blocs:
-      - texte: '<p>Lors d''Ultimate Ascension 2026, Clara remporte le Women''s National Championship dans un Triple Ladder Match en battant Just Emy et Riley Blackwell.</p>
+      - blocs:
+          - texte: >-
+              <p>Lors d'Ultimate Ascension 2026, Clara remporte le Women's
+              National Championship dans un Triple Ladder Match en battant Just
+              Emy et Riley Blackwell.</p>
 
-          <p>Just Emy cherche ensuite à reprendre son titre. Elle bat Clara lors de Uprising du 26 Novembre, mais Clara conserve le Women''s National Championship face à elle le 3 Décembre, puis la bat encore le 17 Décembre.</p>'
-        _block: texte
-      espace: false
+              <p>Just Emy cherche ensuite à reprendre son titre. Elle bat Clara
+              lors de Uprising du 26 Novembre, mais Clara conserve le Women's
+              National Championship face à elle le 3 Décembre, puis la bat
+              encore le 17 Décembre.</p>
+            _block: texte
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
