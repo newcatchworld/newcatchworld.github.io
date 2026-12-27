@@ -618,6 +618,33 @@ content:
         label: Titre
         type: string
         required: true
+      - name: show_infos
+        label: "Page de résultats d'un show : logo et tableau d'infos (laisser vide pour les autres pages)"
+        type: object
+        fields:
+          - name: logo
+            label: Logo du show (envoyé depuis votre ordinateur)
+            type: image
+            options:
+              path: images
+          - name: logo_adresse
+            label: OU adresse du logo en ligne (DeviantArt…)
+            type: string
+          - name: type
+            label: Type d'évènement
+            type: string
+          - name: jour
+            label: Jour de diffusion
+            type: string
+          - name: chaine
+            label: Diffusion (YouTube, Twitch…)
+            type: string
+          - name: duree
+            label: Durée
+            type: string
+          - name: theme
+            label: Theme song
+            type: string
       - *sections
       - name: ordre
         label: Position dans la liste de la rubrique (10, 20, 30…)

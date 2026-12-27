@@ -1,6 +1,13 @@
 ---
 title: Résultats NCW Uprising | 2026
 ordre: 10
+show_infos:
+  logo_adresse: ''
+  type: Show hebdomadaire
+  jour: Jeudi
+  chaine: Twitch
+  duree: 1h30 environ
+  theme: « When Worlds Collide » de Powerman 5000
 sections:
 - titre: JUILLET 2026
   colonnes:

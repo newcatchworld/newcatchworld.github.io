@@ -1,0 +1,27 @@
+{# Page de résultats d'un show : logo, tableau d'infos, puis les shows de l'année (voir lib/resultats.js) #}
+{% import "blocs.njk" as blocs with context %}
+<div class="container">
+  <div class="resultats-show">
+    {% set logo = show_infos.logo or show_infos.logo_adresse %}
+    {% if logo %}<p class="resultats-logo"><img src="{{ logo }}" alt="{{ title }}"></p>{% endif %}
+    <div class="profil">
+      <dl>
+        {% for l in show_infos | infosShow %}
+        <div><dt>{{ l.nom }}</dt><dd>{{ l.valeur }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+    {% for s in sections %}{% for c in s.colonnes %}{% for b in c.blocs %}
+    {% if b._block == "texte" %}
+      {% for sh in b.texte | shows %}
+      <section class="resultats-soiree">
+        {% if sh.titre %}<h2>{{ sh.titre | safe }}</h2>{% endif %}
+        {% if sh.matchs.length %}<ul>{% for m in sh.matchs %}<li>{{ m | safe }}</li>{% endfor %}</ul>{% endif %}
+      </section>
+      {% endfor %}
+    {% else %}
+      {{ blocs.afficher([b], collections, page, site) }}
+    {% endif %}
+    {% endfor %}{% endfor %}{% endfor %}
+  </div>
+</div>

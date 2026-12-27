@@ -1,5 +1,12 @@
 ---
 title: Résultats NCW AfterShock | 2026
+show_infos:
+  logo_adresse: ''
+  type: Show hebdomadaire
+  jour: Lundi
+  chaine: YouTube
+  duree: 1h30 environ
+  theme: « Two Faced » de Linkin Park
 sections:
   - titre: JUILLET 2026
     colonnes:
