@@ -9,6 +9,7 @@ photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a
 photo_zpw_adresse: https://zpw2k.e-monsite.com/medias/images/dnh7lxf-71bb4a19-3eed-464e-ad01-0a3a4b6ebde1.png?fx=r_625_681
 surnom: The Speed Demon
 prise_de_finition: The Coronation
+nationalite: France
 ville_origine: "-"
 date_naissance: 1995-04-14
 naissance_approximative: false
