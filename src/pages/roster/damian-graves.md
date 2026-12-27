@@ -1,7 +1,5 @@
 ---
 title: Damian Graves
-contrat_debut: '2026-07-14'
-contrat_fin: '2028-03-01'
 federations: []
 genre: homme
 show: aftershock
@@ -12,11 +10,15 @@ presentation: >-
   Calculateur et impassible, il considère chaque combat comme une nouvelle étape
   dans l’expansion du groupe et forme avec Luscious une équipe aussi méthodique
   que dangereuse.</p>
-prise_de_finition: "-"
+surnom: Unforgiven
+prise_de_finition: Black Mass / Float-Over DDT
 ville_origine: Le côté obscur
-date_naissance: '1985-11-02'
+date_naissance: 1985-11-02
+naissance_approximative: false
 infos: []
 palmares: "Diamond Tag Team Champion : 1 Fois"
+contrat_debut: 2026-07-14
+contrat_fin: 2028-03-01
 carriere: 2026-...
 ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xkol-02b4655d-4bd5-4291-800f-5c8fc1fee229.png/v1/fill/w_1280,h_449/catch_attack___diamond_tag_team_championship_by_thetitorup_dl6xkol-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDQ5IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a29sLTAyYjQ2NTVkLTRiZDUtNDI5MS04MDBmLTVjOGZjMWZlZTIyOS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.50mLO6JlayBLrFNO6ly1HzYNn13q_YJZF0txfO4JD3g
 ceinture_lien: /pages/championships/diamond-tag-team-championship.html
@@ -26,11 +28,26 @@ historique: []
 sections:
   - titre: Débuts avec The Ministry et Diamond Tag Team Champion (2026-...)
     colonnes:
-    - blocs:
-      - _block: texte
-        texte: '<p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves et Luscious) fait ses débuts en battant Les Petits Gigolos et The Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine suivante, le 26 Octobre, Sundae fait semblant de tendre la main à Luscious avant de le gifler, mais Luscious remporte leur match. Le même soir, Yoko Yamamoto, transformée après la morsure de Makura, rejoint The Ministry, dont Makura fait aussi partie.</p>
+      - blocs:
+          - texte: >-
+              <p>Lors de AfterShock du 19 Octobre, The Ministry (Damian Graves
+              et Luscious) fait ses débuts en battant Les Petits Gigolos et The
+              Acolytes dans un Tornado Triple Threat Tag Team Match. La semaine
+              suivante, le 26 Octobre, Sundae fait semblant de tendre la main à
+              Luscious avant de le gifler, mais Luscious remporte leur match. Le
+              même soir, Yoko Yamamoto, transformée après la morsure de Makura,
+              rejoint The Ministry, dont Makura fait aussi partie.</p>
 
-          <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta et Sundae dans un Extreme Tag Team Match et remporte le Diamond Tag Team Championship, mettant fin à un règne de 105 jours. Lors de AfterShock du 7 Décembre, une bagarre éclate avant même la cloche et Les Petits Gigolos battent les champions. La semaine suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry conserve finalement ses titres face à Duc Geosta et Sundae à Annihilation, le 19 Décembre.</p>'
+              <p>Lors de Shock Wave, le 14 Novembre, The Ministry bat Duc Geosta
+              et Sundae dans un Extreme Tag Team Match et remporte le Diamond
+              Tag Team Championship, mettant fin à un règne de 105 jours. Lors
+              de AfterShock du 7 Décembre, une bagarre éclate avant même la
+              cloche et Les Petits Gigolos battent les champions. La semaine
+              suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry
+              conserve finalement ses titres face à Duc Geosta et Sundae à
+              Annihilation, le 19 Décembre.</p>
+            _block: texte
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
