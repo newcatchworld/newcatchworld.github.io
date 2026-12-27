@@ -59,6 +59,9 @@ img { max-width: 100%; height: auto; }
 .nav-social { margin-left: 24px; }
 .nav-social a, .footer-social a { color: #fff; display: inline-flex; padding: 8px 12px; }
 .nav-social a:hover, .footer-social a:hover { color: var(--orange); }
+.nav-social { align-items: center; }
+.nav-langue svg { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(128,128,128,.6); }
+.nav-langue a:hover svg { box-shadow: 0 0 0 2px var(--orange); }
 .nav-toggle { display: none; background: none; border: 0; padding: 10px; cursor: pointer; }
 .nav-toggle span { display: block; width: 26px; height: 3px; background: #fff; margin: 5px 0; border-radius: 2px; }
 

@@ -51,7 +51,7 @@ sections:
               <p>Yavanah a réalisé une montée spectaculaire en 2026 malgré la
               perte du titre National face à Deci lors de Uprising du 15 Janvier
               2026, terminant un règne de 117 Jours. Son plus grand
-              accomplissement : Gagnante du Women's Battle Royale 2026 Cette
+              accomplissement : Gagnante du Women's Battle Royale 2026. Cette
               victoire lui garantit une place parmi l'élite. Elle cible ensuite
               Becca Kaplan et le championnat féminin mondial. Lors de leur
               confrontation, elle refuse de se laisser humilier et répond à la

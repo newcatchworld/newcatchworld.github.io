@@ -14,7 +14,7 @@ sections:
   colonnes:
   - blocs:
     - _block: texte
-      texte: <p>Hope devient la toute première Queen of the Ring de la NCW en battant Calamity en finale lors d'AfterShock du 28 Septembre 2026, après avoir battue Luna Snow, Just Emy et Becca Kaplan dans le tournoi. Elle obtient donc par cette victoire un match de championnat à Annihilation en décembre face à la NCW Women's Champion. </p>
+      texte: <p>Hope devient la toute première Queen of the Ring de la NCW en battant Calamity en finale lors d'AfterShock du 28 Septembre 2026, après avoir battu Luna Snow, Just Emy et Becca Kaplan dans le tournoi. Elle obtient donc par cette victoire un match de championnat à Annihilation en décembre face à la NCW Women's Champion. </p>
 - titre: The Obsession et Rivalité avec TYPE AV (2026-...)
   colonnes:
   - blocs:

@@ -60,7 +60,7 @@ sections:
               du ring. Mais Phenom a trouvé la parade parfaite en jetant son
               adversaire sur le champion. Ce dernier devra y réfléchir à deux
               fois avant de se battre à la déloyale contre son adversaire pour
-              le titre. A AfterShock du 5 Octobre, 0lys et Phenom se sont mal
+              le titre. À AfterShock du 5 Octobre, 0lys et Phenom se sont mal
               débrouillés et ont failli se saboter mutuellement en tant que
               partenaires d'équipe. En tentant de s'utiliser l'un l'autre comme
               marchepied vers la gloire, cela a mené à des engueulades entre les

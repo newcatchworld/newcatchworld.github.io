@@ -41,7 +41,7 @@ sections:
           - texte: >-
               <p>Just Emy a dominé la division Women's National. Elle termine
               l'histoire de Catch Attack avec un statut important : Dernière
-              Women's National Champion de Catch Attack Elle a notamment défendu
+              Women's National Champion de Catch Attack. Elle a notamment défendu
               son titre avec succès contre Deci.</p>
 
               <p>Lors de Uprising du 10 Septembre, Just Emy bat Morgane

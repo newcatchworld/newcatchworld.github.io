@@ -113,6 +113,16 @@ Le site s'adapte tout seul à la nouvelle adresse.
 
 ---
 
+## La version anglaise
+
+Le drapeau à droite du menu ouvre la même page en anglais. Ces pages se fabriquent toutes seules à chaque publication : vous n'écrivez qu'en français.
+
+- Les menus, dates, statistiques, types de matchs et règnes se traduisent automatiquement.
+- Les Bios et les articles sont traduits dans le dossier `traductions`. Un texte nouveau ou modifié s'affiche en français sur la version anglaise tant que sa traduction n'y est pas ajoutée.
+- Pour lister ce qui reste à traduire : `npm run traductions`.
+
+---
+
 ## Pour les curieux : voir le site sur son ordinateur
 
 Il faut installer Node.js (https://nodejs.org), puis lancer dans ce dossier :

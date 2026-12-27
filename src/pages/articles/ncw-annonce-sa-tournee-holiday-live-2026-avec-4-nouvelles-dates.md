@@ -14,6 +14,6 @@ sections:
         description: Holiday live tour 2026
     - _block: texte
       texte: |-
-        <p>La NCW a annoncé 4 dates de spectacles à travers la France dans le cadre de sa tournée annuelle « Holiday Live Tour ». Les événements seronts disponibles uniquement sur le <a href="https://www.patreon.com/cw/newcatchworld">Patreon</a> et les abonnés Membre de <a href="https://www.youtube.com/@TheTitorup">Youtube</a>.</p>
+        <p>La NCW a annoncé 4 dates de spectacles à travers la France dans le cadre de sa tournée annuelle « Holiday Live Tour ». Les événements seront disponibles uniquement sur le <a href="https://www.patreon.com/cw/newcatchworld">Patreon</a> et les abonnés Membre de <a href="https://www.youtube.com/@TheTitorup">Youtube</a>.</p>
         <p>Vous trouverez toutes les informations relatives à ces spectacles sur <a href="/agenda/">NCW.com/Events</a>.</p>
 ---

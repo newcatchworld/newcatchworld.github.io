@@ -12,5 +12,5 @@ sections:
   colonnes:
   - blocs:
     - _block: texte
-      texte: <p>Queen Doja fait ses débuts à la NCW en apparant aux cotés de la nWo qui comprend DG, Stephanie McMahon et "Hollywood" Tito. Elle devient la 3ème manager de "Hollywood" Tito.</p>
+      texte: <p>Queen Doja fait ses débuts à la NCW en apparaissant aux côtés de la nWo qui comprend DG, Stephanie McMahon et "Hollywood" Tito. Elle devient la 3ème manager de "Hollywood" Tito.</p>
 ---

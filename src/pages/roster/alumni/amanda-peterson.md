@@ -6,5 +6,5 @@ ville_origine: Colombus, Ohio
 carriere: '2026'
 palmares: '-'
 masquer_dans_liste: true
-biographie: <p>Jeune talent explosive, Amanda Peterson a rapidement attiré l’attention grâce à son agressivité naturelle et son endurance impressionnante. Sans peur face aux vétéranes, elle cherche à prouver que sa génération est prête à prendre le pouvoir. Chaque match est pour elle une opportunité de marquer les esprits.</p>
+biographie: <p>Jeune talent explosif, Amanda Peterson a rapidement attiré l’attention grâce à son agressivité naturelle et son endurance impressionnante. Sans peur face aux vétéranes, elle cherche à prouver que sa génération est prête à prendre le pouvoir. Chaque match est pour elle une opportunité de marquer les esprits.</p>
 ---

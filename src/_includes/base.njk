@@ -3,6 +3,10 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  {# Visiteur ayant choisi l'anglais : il retrouve directement la version anglaise (dossier /en/, fabriqué par lib/anglais.js) #}
+  <script data-langue>try{if(localStorage.getItem('langue')==='en')location.replace('{{ "/en" | url }}'+location.pathname.slice({{ ("/" | url).length - 1 }})+location.search+location.hash)}catch(e){}</script>
+  <link rel="alternate" hreflang="fr" href="https://newcatchworld.github.io{{ page.url }}">
+  <link rel="alternate" hreflang="en" href="https://newcatchworld.github.io/en{{ page.url }}">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ titre_onglet or title }}</title>
   {% if description %}<meta name="description" content="{{ description }}">{% endif %}
@@ -47,6 +51,7 @@
           {% if marque.twitch %}<li><a href="{{ marque.twitch }}" target="_blank" rel="noopener" aria-label="Twitch">{{ icones.twitch | safe }}</a></li>{% endif %}
           {% if marque.youtube %}<li><a href="{{ marque.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ icones.youtube | safe }}</a></li>{% endif %}
           {% if marque.instagram %}<li><a href="{{ marque.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ icones.instagram | safe }}</a></li>{% endif %}
+          <li class="nav-langue"><a href="/en{{ page.url }}" hreflang="en" lang="en" aria-label="English version" title="English version" onclick="try{localStorage.setItem('langue','en')}catch(e){}"><svg viewBox="0 0 60 40" width="24" height="16" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40M60 0 0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40M60 0 0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></a></li>
         </ul>
       </div>
     </div>

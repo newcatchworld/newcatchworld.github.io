@@ -27,7 +27,7 @@ ceinture_nom: Women's Intercontinental Championship
 ordre_champion: 100
 biographie: >-
   <p>Makura est une combattante féroce, connue pour sa ténacité et son agilité.
-  Surnommée la "Iron Woman", elle est passé d'une motarde ordinaire à une reine
+  Surnommée la "Iron Woman", elle est passée d'une motarde ordinaire à une reine
   Vampire dominante et sans pitié.</p>
 historique: []
 sections:
@@ -75,7 +75,7 @@ sections:
               sur une poupée et déclare que Yoko ne peut pas lui échapper.</p>
 
               <p>Lors de AfterShock du 28 Septembre, Makura est montée sur le
-              ring pour se mettre tout les fans dans la poche. Après sa promesse
+              ring pour se mettre tous les fans dans la poche. Après sa promesse
               de gagner son prochain affrontement, tout le monde attend
               désormais de voir si elle saura réaliser ses objectifs et prouver
               être une véritable adversaire dans son match pour le titre.</p>
@@ -87,11 +87,11 @@ sections:
               intentions, car ses plans ont été déjoués par sa défaite. Lors de
               Ultimate Ascension 2026, Yoko Yamamoto a remporté la victoire sur
               Makura dans un No Holds Barred Match pour le Women's Television
-              Championship dans un match très attendu. Les fans s'attendait à ce
+              Championship dans un match très attendu. Les fans s'attendaient à ce
               que ce match mette fin à leur rivalité, mais il est clair
               qu'aucune des deux n'est prête à enterrer la hache de guerre. Lors
               de AfterShock du 12 Octobre, Makura a demandé à Yoko de venir la
-              confronter sur le ring et l'a défié au combat. La championne a
+              confronter sur le ring et l'a défiée au combat. La championne a
               accepté, ce qui signifie qu'elle affrontera officiellement Makura
               très prochainement à nouveau.</p>
 

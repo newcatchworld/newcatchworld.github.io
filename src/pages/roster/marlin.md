@@ -36,13 +36,13 @@ sections:
               l’année.</p>
             _block: texte
         espace: false
-  - titre: Diverses matchs (2026)
+  - titre: Divers matchs (2026)
     colonnes:
       - blocs:
           - texte: >-
               <p>Marlin a été le visage de la fin de Catch Attack. Son
               accomplissement majeur : Dernier Ring World Champion de Catch
-              Attack Il conserve notamment contre Rider lors de Uprising : Basic
+              Attack. Il conserve notamment contre Rider lors de Uprising : Basic
               Instinct. Après Blood &amp; Honor, sa route croise celle de Tito,
               son futur challenger.</p>
             _block: texte

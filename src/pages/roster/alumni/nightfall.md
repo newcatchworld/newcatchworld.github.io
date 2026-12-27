@@ -10,5 +10,5 @@ sections:
   colonnes:
   - blocs:
     - _block: texte
-      texte: <p>Nightfall effectue ses débuts en entrant dans le Royal Rumble Match lors de Battle Royale 2026 en 25ème position, il réussi à remporter le match en éliminant en dernier Nitroz. Il gagne son ticket pour le main-event de Catchmania 2 face au champion de sa brand, le Diamond Champion.</p>
+      texte: <p>Nightfall effectue ses débuts en entrant dans le Royal Rumble Match lors de Battle Royale 2026 en 25ème position, il réussit à remporter le match en éliminant en dernier Nitroz. Il gagne son ticket pour le main-event de Catchmania 2 face au champion de sa brand, le Diamond Champion.</p>
 ---

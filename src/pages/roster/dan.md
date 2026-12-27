@@ -45,8 +45,7 @@ sections:
     colonnes:
       - blocs:
           - texte: >-
-              <p>Dan remporte le National Championship (date exacte à préciser
-              selon ton canon), marquant le début d’un règne dominant.<br/>
+              <p>Dan remporte le National Championship, marquant le début d’un règne dominant.<br/>
 
               Durant son run, il défend son titre contre plusieurs adversaires
               importants, prouvant qu’il est l’un des piliers de la

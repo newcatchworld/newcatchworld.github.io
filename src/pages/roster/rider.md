@@ -64,7 +64,7 @@ sections:
               l'Elimination Chamber masculin de Blood &amp; Honor 2026 après
               avoir gagné sa qualification contre Lotux. Après la Chamber, il
               obtient une opportunité contre Marlin : Ring World Championship,
-              Marlin def. Rider Même avec cette défaite, il reste installé comme
+              Marlin def. Rider. Même avec cette défaite, il reste installé comme
               une superstar du haut de carte.</p>
             _block: texte
         espace: false

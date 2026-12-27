@@ -16,16 +16,16 @@ ordre: 20
 biographie: |-
   <p>Connu comme l’aigri originel ou encore le râleur professionnel, The Titorup est une figure incontournable. Passionné de jeux vidéo, de films, et de courses automobiles, il a GTA, Red Dead Redemption, et Yavanah qui coulent dans ses veines. Avec lui, c’est du sérieux… ou presque.</p>
   <p>- A participé à plusieurs matchs marquants en équipe avec Sundae.</p>
-  <p>- A perdu sa malette contre Dan pour le Ring World Title.</p>
+  <p>- A perdu sa mallette contre Dan pour le Ring World Title.</p>
 sections:
 - titre: '"Hollywood" Tito et Ascension (2025)'
   colonnes:
   - blocs:
     - _block: texte
       texte: |-
-        <p>Tito connaît une ascension fulgurante après Catchfest ou il se renomme en "Hollywood" Tito et parodiant Hulk Hogan. En octobre 2025, il s’impose face à Sundae à Glory Storm, marquant un premier tournant dans sa carrière. Il devient ensuite l’un des visages les plus populaires du roster en remportant le Triple Threat de Clash of Champions (Nuit 1) face à Sora Knight et Rider.</p>
+        <p>Tito connaît une ascension fulgurante après Catchfest, où il se renomme "Hollywood" Tito en parodiant Hulk Hogan. En octobre 2025, il s’impose face à Sundae à Glory Storm, marquant un premier tournant dans sa carrière. Il devient ensuite l’un des visages les plus populaires du roster en remportant le Triple Threat de Clash of Champions (Nuit 1) face à Sora Knight et Rider.</p>
         <p>À Supreme Confrontation, Tito est choisi comme leader de son équipe dans le 4v4 Elimination Tag Match, affrontant notamment Duc Geosta et Phenom. Après une première finale conclue par un double décompte, le match est relancé et Tito bat Geosta pour offrir la victoire à son équipe (Maetys, Djow et Baldwin), établissant définitivement son statut de leader et de star montante.</p>
-        <p>Tito a complètement changé de dimension en 2026. Avec la création de la nWo aux côtés de DG et Stephanie McMahon, il devient beaucoup plus arrogant et manipulateur. Moment majeur : Vainqueur du Men's Elimination Chamber à Blood &amp; Honor 2026 Il gagne sa place pour affronter le champion mondial. Sa rivalité contre Marlin débute, mais Tito commence à perdre le soutien du public après avoir refusé un défi direct du champion.</p>
+        <p>Tito a complètement changé de dimension en 2026. Avec la création de la nWo aux côtés de DG et Stephanie McMahon, il devient beaucoup plus arrogant et manipulateur. Moment majeur : Vainqueur du Men's Elimination Chamber à Blood &amp; Honor 2026. Il gagne sa place pour affronter le champion mondial. Sa rivalité contre Marlin débute, mais Tito commence à perdre le soutien du public après avoir refusé un défi direct du champion.</p>
 - titre: Rivalité avec Marlin et Retraite (2026)
   colonnes:
   - blocs:

@@ -1,4 +1,5 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { versionAnglaise } from "./lib/anglais.js";
 import { ironLeague } from "./lib/iron-league.js";
 import { lignesProfil } from "./lib/profil.js";
 import { infosPpv, lignesTableau, lignesTexte } from "./lib/ppv.js";
@@ -73,6 +74,16 @@ export default function (eleventyConfig) {
     if (data.brouillon) return false;
     // Évènements passés : retirés du site automatiquement (le site est reconstruit chaque nuit)
     if (data.page?.inputPath?.includes("/agenda/") && estPasse(data.date)) return false;
+  });
+
+  // Version anglaise : chaque page est recopiée et traduite dans /en/ (lib/anglais.js, textes dans traductions/)
+  eleventyConfig.addWatchTarget("./traductions/");
+  eleventyConfig.on("eleventy.after", ({ directories, results }) => {
+    let manquants;
+    try { manquants = versionAnglaise(results, directories.output, process.env.PATH_PREFIX || "/"); }
+    catch (e) { console.error("[anglais] version anglaise non créée, le site français est publié normalement :", e); return; }
+    if (process.env.TRADUCTIONS) console.log(manquants.size ? [...manquants].map(([fr, m]) => `${m.page}\n   ${fr}`).join("\n") : "Tout est traduit.");
+    else if (manquants.size) console.log(`[anglais] ${manquants.size} texte(s) pas encore traduit(s) : npm run traductions`);
   });
 
   eleventyConfig.addPassthroughCopy("src/medias");

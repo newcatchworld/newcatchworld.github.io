@@ -10,5 +10,5 @@ sections:
   colonnes:
   - blocs:
     - _block: texte
-      texte: <p>Stephanie McMahon fait ses débuts à Catch Attack en tant que manageuse de "Hollywood" Tito et donc membre de la nWo aux cotés de DG.</p>
+      texte: <p>Stephanie McMahon fait ses débuts à Catch Attack en tant que manageuse de "Hollywood" Tito et donc membre de la nWo aux côtés de DG.</p>
 ---

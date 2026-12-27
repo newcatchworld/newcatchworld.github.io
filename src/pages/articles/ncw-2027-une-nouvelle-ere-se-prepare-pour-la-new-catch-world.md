@@ -82,7 +82,7 @@ sections:
         <p>Elle ne souhaite donc pas prétendre que cette époque n’a jamais existé.</p>
         <p>Au contraire, certains événements et certaines traditions considérés comme suffisamment importants ont été conservés précisément parce qu’ils font désormais partie de l’ADN de la fédération.</p>
         <h2>MISE EN AVANT DE LA CULTURE POP</h2>
-        <p>La NCW mettra plus en avant des produits de la culture pop, notamment les sorties de films, jeux-vidéos ou encore musique récentes. Comme fait lors de SummerBreak avec le le film Evil Dead Burn, ou la musique principale du film était le thème du PLE, ainsi que le logo du film sur le ring et atour. En Novembre, Supreme Confrontation mettre en avant le jeu-vidéo Grand Theft Auto VI. En 2027, chaque PLE ou presque aura son "sponsor".</p>
+        <p>La NCW mettra plus en avant des produits de la culture pop, notamment les sorties de films, jeux-vidéos ou encore musique récentes. Comme fait lors de SummerBreak avec le film Evil Dead Burn, où la musique principale du film était le thème du PLE, ainsi que le logo du film sur le ring et autour. En Novembre, Supreme Confrontation mettra en avant le jeu-vidéo Grand Theft Auto VI. En 2027, chaque PLE ou presque aura son "sponsor".</p>
         <h2>2026 était la reconstruction. 2027 sera l’affirmation.</h2>
         <p>La renaissance de juillet 2026 avait un objectif : faire revenir la fédération et reprendre une histoire brutalement interrompue quelques mois auparavant.</p>
         <p>2027 aura une mission différente.</p>

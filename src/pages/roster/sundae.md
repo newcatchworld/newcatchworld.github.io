@@ -29,7 +29,7 @@ biographie: >-
   <p>- Figure notable de la Team Rimbaud à Supreme Confrontation.</p>
 historique: []
 sections:
-  - titre: Diverses matchs et Alliance avec les Petits Gigolos (2025-2026)
+  - titre: Divers matchs et Alliance avec les Petits Gigolos (2025-2026)
     colonnes:
       - blocs:
           - texte: >-

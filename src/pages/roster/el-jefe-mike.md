@@ -22,7 +22,7 @@ sections:
     colonnes:
       - blocs:
           - texte: >-
-              <p>Ele Jefe Mike effectue ses débuts lors d'AfterShock du 2
+              <p>El Jefe Mike effectue ses débuts lors d'AfterShock du 2
               Février, El Jefe Mike bat Djow dans un match simple, et les deux
               font preuve de respect après le match. La semaine suivante, lors
               du 9 Février, Jason Walker bat Djow, et El Jefe Mike est venu

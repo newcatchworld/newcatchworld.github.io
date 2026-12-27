@@ -19,9 +19,9 @@ sections:
     colonnes:
       - blocs:
           - texte: >-
-              <p>Lors de Uprising du 17 Septembre,  Marcus Drake est a demandé à
+              <p>Lors de Uprising du 17 Septembre,  Marcus Drake a demandé à
               Terry Shockey de venir lui faire face sur le ring, à la vue du
-              public, mais sa requête est restéee sans réponse. Les fans sont
+              public, mais sa requête est restée sans réponse. Les fans sont
               nombreux à douter de son courage depuis cette absence. La semaine
               suivante le 24 Septembre, Terry Shockey était si déterminé à
               décrocher la victoire dans son match contre Marcus Drake, qu'il a
@@ -36,10 +36,10 @@ sections:
               <p>La semaine suivante lors de Uprising du 1 Octobre, sans montrer
               le moindre respect envers son adversaire Sora Knight, Marcus Drake
               est sorti du ring et a tenté de quitter son match après s'être
-              éssouflé. Terry Shockey a joué le rôle d'exécuteur et, sous
+              essoufflé. Terry Shockey a joué le rôle d'exécuteur et, sous
               l'approbation du public, a empêché son rival de s'enfuir afin que
               Sora Knight puisse le ramener sur le ring et gagner le match.
-              Marucus Drake a subit une légère blessure à la suite de ce
+              Marcus Drake a subi une légère blessure à la suite de ce
               match.</p>
 
               <p>Lors de Uprising du 8 Octobre, Marcus Drake bat une nouvelle

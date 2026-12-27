@@ -13,7 +13,7 @@ biographie: |-
   <p>- Vainqueur d'un 4v4 Elimination Tag Match à Supreme Confrontation.</p>
   <p>- Une des figures les plus respectées de la fédération en 2024.</p>
 sections:
-- titre: Débuts et premier Ring World Champion 2024)
+- titre: Débuts et premier Ring World Champion (2024)
   colonnes:
   - blocs:
     - _block: texte

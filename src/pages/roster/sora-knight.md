@@ -52,7 +52,7 @@ sections:
               <p>Sora commence 2026 comme l'une des stars appréciées du public.
               Il se qualifie pour l'Elimination Chamber après une victoire
               contre Maetys. Mais après Blood &amp; Honor, une nouvelle menace
-              apparaît : Un mystérieux homme masqué commence à le cibler.
+              apparaît : un mystérieux homme masqué commence à le cibler :
               attaques en coulisses, attaques après ses matchs, refus de
               confrontation directe.</p>
             _block: texte

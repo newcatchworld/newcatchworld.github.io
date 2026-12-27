@@ -54,9 +54,9 @@ sections:
               et réclame le match de CatchMania 2 qui n'a jamais eu lieu.</p>
 
               <p>Lors de AfterShock du 10 Août, Hiaraa et Aphrodite se sont mal
-              débrouillés et ont failli se saboter mutuellement en tant que
+              débrouillées et ont failli se saboter mutuellement en tant que
               partenaires d'équipe face à Emilie et Madison Payne. En tentant de
-              s'utiliser l'un l'autre comme marchepied vers la gloire, cela a
+              s'utiliser l'une l'autre comme marchepied vers la gloire, cela a
               mené à des engueulades entre les deux, qui ont eu du mal contre
               une équipe unie. Lors de AfterShock du 17 Août, les états d'âme
               s'enflamment après la surenchère entre les rivales lors de leur
@@ -65,14 +65,14 @@ sections:
               quitter le match. Paradoxalement, Aphrodite s'est retrouvée au
               centre de l'attention comme elle le souhaitait, mais s'est mise en
               situation épineuse, et a dû affronter Calamity et Cynthia Garcia
-              seule, et a gagnée. Lors de AfterShock du 24 Août, Aphrodite a
+              seule, et a gagné. Lors de AfterShock du 24 Août, Aphrodite a
               fait une apparition effrayante après le match de Hiaraa face à
               Phaedra, utilisant l'obscurité pour lancer une attaque hostile.
               Cette monstrueuse offensive est un avertissement : face à
-              Aphrodite aucun endroit n'est sûr, et Hiaraa ne verra eput-être
+              Aphrodite aucun endroit n'est sûr, et Hiaraa ne verra peut-être
               pas sa prochaine attaque venir. Lors de AfterShock du 31 Août,
               Hiaraa est apparue au bord du ring avant le match de Aphrodite
-              face à Madison Payne avec de sombrs projets : pénétrer sur le ring
+              face à Madison Payne avec de sombres projets : pénétrer sur le ring
               et attaquer Aphrodite pour que le match se termine sur une
               disqualification. La tension entre les deux échappe à tout
               contrôle, ces deux-là faisant tout pour se blesser
@@ -82,13 +82,13 @@ sections:
               apparition effrayante après le match de Hiaraa face à Lafraiseda,
               utilisant l'obscurité pour lancer une attaque hostile. Cette
               monstrueuse offensive est un avertissement : face à Aphrodite
-              aucun endroit n'est sûr, et Hiaraa ne verra eput-être pas sa
+              aucun endroit n'est sûr, et Hiaraa ne verra peut-être pas sa
               prochaine attaque venir. Lors de AfterShock du 21 Septembre,
               Aphrodite a appelé Hiaraa à venir sur le ring et a proposé à la
               championne un affrontement dans un Inferno Match. Hiaraa n'a eu
               aucune honte à rejeter immédiatement cette demande, au grand
               regret des fans et de Aphrodite. Après cet événement, les fans
-              espère assister à sa chute et à la fin rapide de son règne. La
+              espèrent assister à sa chute et à la fin rapide de son règne. La
               semaine suivante le 28 Septembre, Aphrodite s'est fait piéger par
               l'attaque sournoise de Hiaraa après leur un contre un face à
               Phaedra. La championne envoie un message fort à sa rivale en lui
@@ -100,7 +100,7 @@ sections:
               et en attaquant Hiaraa dans son match face à Madison Payne. Malgré
               une action légale mais peu glorieuse, Hiaraa cherchera
               probablement une occasion de prendre sa revanche pour cette
-              attaque qui à mené à sa défaite.</p>
+              attaque qui a mené à sa défaite.</p>
 
               <p>Lors de AfterShock du 12 Octobre, Hiaraa se venge en attaquant
               Aphrodite et Madison Carter après leur match. La semaine suivante,
