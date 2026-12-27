@@ -1,16 +1,19 @@
 ---
 title: Bonono
-contrat_debut: '2026-07-14'
-contrat_fin: '2028-03-01'
+federations: []
 genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/uefk4.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_2821883.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWZrNC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.sEOxVNBMmqgXsWH--LNQVEjDl0_WTp3TN9XMr5EzGI4
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-5a463a40-8619-4bd6-84e1-9079b8b40a16.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS01YTQ2M2E0MC04NjE5LTRiZDYtODRlMS05MDc5YjhiNDBhMTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.xoWZ1VeyZrf40AV0cKJNy35kbo3-Tn8QG-R7oGF1YWM
 prise_de_finition: Sweet Shin Music / Butterfly DDT
-ville_origine: "-"
-date_naissance: '1991-10-11'
+nationalite: France
+ville_origine: Paris
+date_naissance: 1991-10-11
+naissance_approximative: false
 infos: []
 palmares: "Ring Tag Team Champion : 4 Fois"
+contrat_debut: 2026-07-14
+contrat_fin: 2028-03-01
 carriere: 2024-...
 biographie: >-
   <p>Figure emblématique de l’humour et de l’audace, Bonono est un catcheur
@@ -79,11 +82,22 @@ sections:
         espace: false
   - titre: NCW World Tag Team Champion et Perte du titre (2026)
     colonnes:
-    - blocs:
-      - _block: texte
-        texte: '<p>Lors de Shock Wave, le 14 Novembre, The Anarchists et Les Loubards se neutralisent sur un double décompte à l''extérieur, ce qui permet aux Loubards de garder leurs titres. Les deux équipes se retrouvent le 28 Novembre à Supreme Confrontation : The Anarchists battent Granpita et Rider et remportent le NCW World Tag Team Championship pour la 4e fois.</p>
+      - blocs:
+          - texte: >-
+              <p>Lors de Shock Wave, le 14 Novembre, The Anarchists et Les
+              Loubards se neutralisent sur un double décompte à l'extérieur, ce
+              qui permet aux Loubards de garder leurs titres. Les deux équipes
+              se retrouvent le 28 Novembre à Supreme Confrontation : The
+              Anarchists battent Granpita et Rider et remportent le NCW World
+              Tag Team Championship pour la 4e fois.</p>
 
-          <p>Lors de Uprising du 17 Décembre, ils sont surpris par Maetys et Junior Palmer. Deux jours plus tard, à Annihilation, ils perdent leurs titres face à The Nation, après un règne de 21 jours. Ils se relancent lors de Uprising du 24 Décembre en battant The Killer Clowns dans un Tornado Tag Team Match.</p>'
+              <p>Lors de Uprising du 17 Décembre, ils sont surpris par Maetys et
+              Junior Palmer. Deux jours plus tard, à Annihilation, ils perdent
+              leurs titres face à The Nation, après un règne de 21 jours. Ils se
+              relancent lors de Uprising du 24 Décembre en battant The Killer
+              Clowns dans un Tornado Tag Team Match.</p>
+            _block: texte
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
