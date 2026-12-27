@@ -1,16 +1,19 @@
 ---
 title: Azazyel
-contrat_debut: '2026-07-14'
-contrat_fin: '2028-03-01'
+federations: []
 genre: homme
 show: uprising
 banniere_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/ueflp.png/v1/fill/w_1280,h_720,q_80,strp/videoframe_2870664.png-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91ZWZscC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.b5xyYGx8WKGWqIJdh2PR3Uno6NiDAd6vRPoVHa08sbA
 photo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dnibfui-1b38bd87-3f31-498c-9474-a64cf7fb9084.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wZTc3NzhhNS01MmRkLTQ2YzEtYTg1Ny0yYzQ3NzA2NzhmZDgvZG5pYmZ1aS0xYjM4YmQ4Ny0zZjMxLTQ5OGMtOTQ3NC1hNjRjZjdmYjkwODQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.rDpq_3_-MvmwZdrQi4xF61rOObXidlwwRRu_Gu3zLhE
 prise_de_finition: Bear Hug
+nationalite: France
 ville_origine: "-"
-date_naissance: '1988-01-19'
+date_naissance: 1988-01-19
+naissance_approximative: false
 infos: []
 palmares: "Ring Tag Team Champion : 4 Fois"
+contrat_debut: 2026-07-14
+contrat_fin: 2028-03-01
 carriere: 2024-...
 twitch: https://www.twitch.tv/azazyel_17
 biographie: >-
@@ -69,11 +72,22 @@ sections:
         espace: false
   - titre: NCW World Tag Team Champion et Perte du titre (2026)
     colonnes:
-    - blocs:
-      - _block: texte
-        texte: '<p>Lors de Shock Wave, le 14 Novembre, The Anarchists et Les Loubards se neutralisent sur un double décompte à l''extérieur, ce qui permet aux Loubards de garder leurs titres. Les deux équipes se retrouvent le 28 Novembre à Supreme Confrontation : The Anarchists battent Granpita et Rider et remportent le NCW World Tag Team Championship pour la 4e fois.</p>
+      - blocs:
+          - texte: >-
+              <p>Lors de Shock Wave, le 14 Novembre, The Anarchists et Les
+              Loubards se neutralisent sur un double décompte à l'extérieur, ce
+              qui permet aux Loubards de garder leurs titres. Les deux équipes
+              se retrouvent le 28 Novembre à Supreme Confrontation : The
+              Anarchists battent Granpita et Rider et remportent le NCW World
+              Tag Team Championship pour la 4e fois.</p>
 
-          <p>Lors de Uprising du 17 Décembre, ils sont surpris par Maetys et Junior Palmer. Deux jours plus tard, à Annihilation, ils perdent leurs titres face à The Nation, après un règne de 21 jours. Ils se relancent lors de Uprising du 24 Décembre en battant The Killer Clowns dans un Tornado Tag Team Match.</p>'
+              <p>Lors de Uprising du 17 Décembre, ils sont surpris par Maetys et
+              Junior Palmer. Deux jours plus tard, à Annihilation, ils perdent
+              leurs titres face à The Nation, après un règne de 21 jours. Ils se
+              relancent lors de Uprising du 24 Décembre en battant The Killer
+              Clowns dans un Tornado Tag Team Match.</p>
+            _block: texte
+        espace: false
 masquer_dans_liste: false
 brouillon: false
 ---
