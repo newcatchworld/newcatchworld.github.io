@@ -32,7 +32,8 @@ sections:
               Nation, il effectue un heel turn. Son entrée dans le clan est
               officialisée à Annihilation, le 19 Décembre, le soir où Aric
               Diamond et Shoot Hudson deviennent NCW World Tag Team
-              Champions.</p>
+              Champions.
+              Lors de AfterShock du 28 Décembre, de nouveau accompagné par Shoot Hudson, qui n'intervient pas, Blackstar prend sa revanche en battant Dreynnito.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false

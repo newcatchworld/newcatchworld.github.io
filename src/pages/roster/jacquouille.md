@@ -35,7 +35,8 @@ sections:
 
               <p>Ils se relancent en battant The Acolytes lors de AfterShock du
               14 Septembre. Lors de AfterShock du 21 Décembre, ils battent The
-              Nation, tout juste devenus NCW World Tag Team Champions.</p>
+              Nation, tout juste devenus NCW World Tag Team Champions.
+              La semaine suivante, le 28 Décembre, ils affrontent The Ministry pour le Diamond Tag Team Championship, mais s'inclinent.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false

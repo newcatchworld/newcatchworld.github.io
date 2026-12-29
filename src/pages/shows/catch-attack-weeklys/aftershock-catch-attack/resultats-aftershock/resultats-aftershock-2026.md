@@ -67,6 +67,7 @@ sections:
               Rules Match :</strong> Antho def.
               Sundae</p></li><li><p><strong>Diamond Championship :</strong> 0lys
               (c) def. Fraga Rousakis</p></li></ul><p></p>
+              <p><strong>AFTERSHOCK - 28/12/2026</strong></p><ul><li><p><strong>Iron League :</strong> Phenom def. Fraga Rousakis</p></li><li><p>Vivi Palette def. Beverly Bush</p></li><li><p>Blackstar def. Dreynnito</p></li><li><p>Hiaraa &amp; Mimi def. Makura &amp; Yoko Yamamoto</p></li><li><p>The Vanguard (Antho &amp; Baldwin) def. Les Petits Gigolos (Sundae &amp; Kermitt)</p></li><li><p><strong>Diamond Tag Team Championship :</strong> The Ministry (c) def. Les Visiteurs</p></li></ul><p></p>
             _block: texte
         espace: false
 ordre: 10

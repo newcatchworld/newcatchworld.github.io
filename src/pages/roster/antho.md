@@ -89,7 +89,8 @@ sections:
           - texte: >-
               <p>Phenom, Antho et Baldwin s'allient pour former The Vanguard.
               Ils disputent leur premier match en équipe lors de AfterShock du 9
-              Novembre et s'inclinent face à The Ministry et Godefroy.</p>
+              Novembre et s'inclinent face à The Ministry et Godefroy.
+              Lors de AfterShock du 28 Décembre, Antho et Baldwin offrent au clan sa première victoire en équipe en battant Sundae et Kermitt, des Petits Gigolos.</p>
             _block: texte
         espace: false
   - titre: Statistiques à Catchmania

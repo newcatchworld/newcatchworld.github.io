@@ -45,7 +45,8 @@ sections:
               cloche et Les Petits Gigolos battent les champions. La semaine
               suivante, le 14 Décembre, Kermitt bat Luscious. The Ministry
               conserve finalement ses titres face à Duc Geosta et Sundae à
-              Annihilation, le 19 Décembre.</p>
+              Annihilation, le 19 Décembre.
+              Lors de AfterShock du 28 Décembre, ils les conservent aussi face aux Visiteurs.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false
