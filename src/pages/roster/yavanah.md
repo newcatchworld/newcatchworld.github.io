@@ -70,7 +70,7 @@ sections:
     colonnes:
     - blocs:
       - _block: texte
-        texte: <p>Lors d'Annihilation, le 19 Décembre, Yavanah bat Lilian Kennedy et remporte le NCW Women's World Championship pour la 3e fois. Elle réussit sa première défense cinq jours plus tard, lors de Uprising du 24 Décembre, face à Amber Weaver.</p>
+        texte: <p>Lors d'Annihilation, le 19 Décembre, Yavanah bat Lilian Kennedy et remporte le NCW Women's World Championship pour la 3e fois. Elle réussit sa première défense cinq jours plus tard, lors de Uprising du 24 Décembre, face à Amber Weaver. Lors de Uprising du 31 Décembre, elle bat Clara et Just Emy dans un Triple Threat Match, sans que son titre soit en jeu.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

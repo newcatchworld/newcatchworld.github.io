@@ -38,6 +38,12 @@ sections:
         texte: '<p>Koyuki Arai fait ses débuts lors de Uprising du 22 Octobre et s''incline face à Naksyh. La semaine suivante, le 31 Octobre, elle fait équipe avec Kayleigh Von sous le nom de TYPE AV : pour leur premier match ensemble, elles battent Clara et Hope. Elles battent ensuite Hope et Naksyh à Shock Wave, le 14 Novembre.</p>
 
           <p>Lors de Uprising du 3 Décembre, TYPE AV bat Kali Karpenter et Jackie Young. La semaine suivante, le 10 Décembre, une bagarre éclate avec Crimson Veil avant la cloche, et TYPE AV remporte le match. Lors d''Annihilation, le 19 Décembre, Koyuki Arai et Kayleigh Von battent Hope et Naksyh dans un Extreme Rules Tag Team Match et deviennent les toutes premières NCW Women''s World Tag Team Champions. Lors de Uprising du 24 Décembre, elles sont surprises par Deci et Kali Karpenter.</p>'
+  - titre: Rivalité avec Crimson Veil (2026-...)
+    colonnes:
+      - blocs:
+          - _block: texte
+            texte: >-
+              <p>Lors de Uprising du 26 Novembre, Koyuki Arai bat Morgane Lovecraft. Lors de Uprising du 10 Décembre, Crimson Veil et TYPE AV se battent avant même la cloche, et TYPE AV remporte le match. La semaine suivante, le 17 Décembre, Koyuki Arai bat aussi Lilian Kennedy. Lors de Uprising du 31 Décembre, Lilian Kennedy prend sa revanche en battant Koyuki Arai, avec Morgane Lovecraft et Kayleigh Von au bord du ring.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

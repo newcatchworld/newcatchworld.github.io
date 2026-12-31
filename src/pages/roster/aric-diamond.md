@@ -38,7 +38,7 @@ sections:
       - _block: texte
         texte: '<p>Shoot Hudson fait ses débuts lors de AfterShock du 9 Novembre dans un Triple Threat Match pour le Television Championship de Djow. Aric Diamond arrive à son tour le 16 Novembre : les deux hommes font équipe avec Kevin Trioux et s''inclinent face à The Ministry et Godefroy.</p>
 
-          <p>Réunis sous le nom de The Nation, Aric Diamond et Shoot Hudson battent The Anarchists à Annihilation, le 19 Décembre, et deviennent NCW World Tag Team Champions. Le même soir, l''entrée de Blackstar dans le clan est officialisée. Lors de AfterShock du 21 Décembre, ils s''inclinent face aux Visiteurs, sans que leurs titres soient en jeu.</p>'
+          <p>Réunis sous le nom de The Nation, Aric Diamond et Shoot Hudson battent The Anarchists à Annihilation, le 19 Décembre, et deviennent NCW World Tag Team Champions. Le même soir, l''entrée de Blackstar dans le clan est officialisée. Lors de AfterShock du 21 Décembre, ils s''inclinent face aux Visiteurs, sans que leurs titres soient en jeu. Lors de Uprising du 31 Décembre, The Nation remporte son premier match à trois. Aric Diamond, Shoot Hudson et Blackstar y battent R32, Hacksaw et Mumpo.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

@@ -65,7 +65,7 @@ sections:
               Parking Brawl Match face à Tom Vachon, Mr. Cobr4k, Dexter, Marcus
               Drake, Marlin, Terry Shockey et R32. Il lance ensuite parfaitement
               son Iron League en battant Ananke lors de Uprising du 10 Décembre,
-              puis Terry Shockey à Annihilation, le 19 Décembre.</p>
+              puis Terry Shockey à Annihilation, le 19 Décembre. Lors de Uprising du 31 Décembre, il bat Rider et signe sa troisième victoire en trois matchs.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false

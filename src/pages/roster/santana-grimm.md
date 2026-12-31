@@ -30,7 +30,7 @@ sections:
     colonnes:
     - blocs:
       - _block: texte
-        texte: <p>Santana Grimm dispute son premier match à la NCW lors de Uprising du 5 Novembre et s'incline face à Sora Knight.</p>
+        texte: <p>Santana Grimm dispute son premier match à la NCW lors de Uprising du 5 Novembre et s'incline face à Sora Knight. Lors de Uprising du 31 Décembre, Santana Grimm obtient sa première victoire dans un 8-Man Tag Team Match, avec Granpita, Tom Vachon et Terry Shockey.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

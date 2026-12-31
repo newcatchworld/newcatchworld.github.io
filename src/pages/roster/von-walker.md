@@ -31,7 +31,7 @@ sections:
     colonnes:
     - blocs:
       - _block: texte
-        texte: <p>Von Walker fait des débuts remarqués lors de Uprising du 12 Novembre en battant Darth dans un No Disqualification Match, avec l'aide d'une intervention de Dan.</p>
+        texte: <p>Von Walker fait des débuts remarqués lors de Uprising du 12 Novembre en battant Darth dans un No Disqualification Match, avec l'aide d'une intervention de Dan. Lors de Uprising du 31 Décembre, il affronte Dan, alors National Champion, et s'incline.</p>
 masquer_dans_liste: false
 brouillon: false
 ---

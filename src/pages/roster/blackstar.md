@@ -33,7 +33,7 @@ sections:
               officialisée à Annihilation, le 19 Décembre, le soir où Aric
               Diamond et Shoot Hudson deviennent NCW World Tag Team
               Champions.
-              Lors de AfterShock du 28 Décembre, de nouveau accompagné par Shoot Hudson, qui n'intervient pas, Blackstar prend sa revanche en battant Dreynnito.</p>
+              Lors de AfterShock du 28 Décembre, de nouveau accompagné par Shoot Hudson, qui n'intervient pas, Blackstar prend sa revanche en battant Dreynnito. Lors de Uprising du 31 Décembre, The Nation remporte son premier match à trois. Aric Diamond, Shoot Hudson et Blackstar y battent R32, Hacksaw et Mumpo.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false

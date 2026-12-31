@@ -26,4 +26,10 @@ sections:
     - blocs:
       - _block: texte
         texte: <p>Lors de SummerBreak, le 2 Août, Morgane Lovecraft bat Kelly Valentine et devient Women's National Champion. Elle perd le titre face à Just Emy lors de Uprising du 10 Septembre, après un règne de 39 jours.</p>
+  - titre: Rivalité avec TYPE AV (2026-...)
+    colonnes:
+      - blocs:
+          - _block: texte
+            texte: >-
+              <p>Lors de Uprising du 26 Novembre, Koyuki Arai bat Morgane Lovecraft. Lors de Uprising du 10 Décembre, Crimson Veil et TYPE AV se battent avant même la cloche, et TYPE AV remporte le match. La semaine suivante, le 17 Décembre, Koyuki Arai bat aussi Lilian Kennedy. Lors de Uprising du 31 Décembre, Lilian Kennedy prend sa revanche en battant Koyuki Arai, avec Morgane Lovecraft et Kayleigh Von au bord du ring.</p>
 ---

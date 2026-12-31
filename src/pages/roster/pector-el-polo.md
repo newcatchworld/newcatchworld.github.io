@@ -103,7 +103,7 @@ sections:
 
               <p>Lors d'Annihilation, le 19 Décembre, Pector remporte la 8-Man
               Battle Royale et devient le challenger n°1 au NCW World
-              Championship pour Uprising : New Year's Revolution.</p>
+              Championship pour Uprising : New Year's Revolution. Lors de Uprising du 31 Décembre, une semaine avant ce match, Pector s'incline avec The Anarchists et Ananke face à l'équipe du nouveau champion, Granpita.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false

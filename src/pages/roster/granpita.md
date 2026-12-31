@@ -89,7 +89,7 @@ sections:
               battent Darth et Yavanah. Lors d'Annihilation, le 19 Décembre,
               Granpita s'incline face à Darth dans un Ladder Match, mais il
               obtient une seconde chance : lors de Uprising du 24 Décembre, il
-              bat Darth et devient NCW World Champion pour la première fois.</p>
+              bat Darth et devient NCW World Champion pour la première fois. Lors de Uprising du 31 Décembre, une semaine avant de défendre son titre face à Pector, Granpita s'impose avec Tom Vachon, Santana Grimm et Terry Shockey face à The Anarchists, Pector et Ananke.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false

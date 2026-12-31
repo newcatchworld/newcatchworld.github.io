@@ -123,7 +123,7 @@ sections:
       - _block: texte
         texte: '<p>Lors de Shock Wave, le 14 Novembre, Dan bat Ananke et devient National Champion pour la 3e fois.</p>
 
-          <p>Il conserve son titre deux fois face à Rider, lors de Uprising du 10 Décembre puis du 17 Décembre, et une fois face à Niles Pratt lors d''Annihilation, le 19 Décembre.</p>'
+          <p>Il conserve son titre deux fois face à Rider, lors de Uprising du 10 Décembre puis du 17 Décembre, et une fois face à Niles Pratt lors d''Annihilation, le 19 Décembre. Lors de Uprising du 31 Décembre, il bat aussi Von Walker, sans que son titre soit en jeu.</p>'
 masquer_dans_liste: false
 brouillon: false
 ---

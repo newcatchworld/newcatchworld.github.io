@@ -84,7 +84,7 @@ sections:
               <p>Just Emy cherche ensuite à reprendre son titre. Elle bat Clara
               lors de Uprising du 26 Novembre, mais Clara conserve le Women's
               National Championship face à elle le 3 Décembre, puis la bat
-              encore le 17 Décembre.</p>
+              encore le 17 Décembre. Lors de Uprising du 31 Décembre, les deux rivales s'inclinent face à Yavanah dans un Triple Threat Match, sans que les titres soient en jeu.</p>
             _block: texte
         espace: false
 masquer_dans_liste: false
