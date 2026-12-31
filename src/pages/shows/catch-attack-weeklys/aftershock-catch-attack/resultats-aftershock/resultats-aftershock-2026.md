@@ -1,13 +1,14 @@
 ---
 title: Résultats NCW AfterShock | 2026
 show_infos:
-  logo: /medias/images/logo-2027.png
-  logo_adresse: ""
+  logo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u3byav.png/v1/fill/w_1280,h_366/ncw_aftershock_logo_2027_by_thetitorup_dnmifgd-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MzY2IiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91M2J5YXYucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.89GxOFMe0rAvLibbHIyG8QLiRDsIku3JDkvDynlDMJA
   type: Show hebdomadaire
   jour: Lundi
   chaine: YouTube
   duree: 1h30 environ
   theme: « Two Faced » de Linkin Park
+ppv_infos: {}
+resultats_tableaux: false
 sections:
   - titre: JUILLET 2026
     colonnes:
@@ -66,8 +67,16 @@ sections:
               def. Madison Carter &amp; Mimi</p></li><li><p><strong>Extreme
               Rules Match :</strong> Antho def.
               Sundae</p></li><li><p><strong>Diamond Championship :</strong> 0lys
-              (c) def. Fraga Rousakis</p></li></ul><p></p>
-              <p><strong>AFTERSHOCK - 28/12/2026</strong></p><ul><li><p><strong>Iron League :</strong> Phenom def. Fraga Rousakis</p></li><li><p>Vivi Palette def. Beverly Bush</p></li><li><p>Blackstar def. Dreynnito</p></li><li><p>Hiaraa &amp; Mimi def. Makura &amp; Yoko Yamamoto</p></li><li><p>The Vanguard (Antho &amp; Baldwin) def. Les Petits Gigolos (Sundae &amp; Kermitt)</p></li><li><p><strong>Diamond Tag Team Championship :</strong> The Ministry (c) def. Les Visiteurs</p></li></ul><p></p>
+              (c) def. Fraga Rousakis</p></li></ul><p></p> <p><strong>AFTERSHOCK
+              - 28/12/2026</strong></p><ul><li><p><strong>Iron League :</strong>
+              Phenom def. Fraga Rousakis</p></li><li><p>Vivi Palette def.
+              Beverly Bush</p></li><li><p>Blackstar def.
+              Dreynnito</p></li><li><p>Hiaraa &amp; Mimi def. Makura &amp; Yoko
+              Yamamoto</p></li><li><p>The Vanguard (Antho &amp; Baldwin) def.
+              Les Petits Gigolos (Sundae &amp;
+              Kermitt)</p></li><li><p><strong>Diamond Tag Team Championship
+              :</strong> The Ministry (c) def. Les
+              Visiteurs</p></li></ul><p></p>
             _block: texte
         espace: false
 ordre: 10
