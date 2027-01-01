@@ -1,13 +1,14 @@
 ---
 title: Résultats NCW Uprising | 2026
 show_infos:
-  logo: /medias/images/logo-2028.png
-  logo_adresse: ""
+  logo_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/0e7778a5-52dd-46c1-a857-2c4770678fd8/u3byun.png/v1/fill/w_1222,h_390/ncw_uprising_logo_2027_by_thetitorup_dnmifxn-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MzkwIiwicGF0aCI6Ii91LzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC91M2J5dW4ucG5nIiwid2lkdGgiOiI8PTEyMjIifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.ANtFk-dxhyGamXXKhYvPvHoBGXZgzdzdi8s9W-BuTHA
   type: Show hebdomadaire
   jour: Jeudi
   chaine: Twitch
   duree: 1h30 environ
-  theme: « When Worlds Collide » de Powerman 5000
+  theme: « Upside Down » de Ho99o9
+ppv_infos: {}
+resultats_tableaux: false
 sections:
   - titre: JUILLET 2026
     colonnes:
