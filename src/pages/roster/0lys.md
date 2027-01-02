@@ -16,10 +16,6 @@ palmares: "Diamond Champion : 1 Fois"
 contrat_debut: 2026-07-14
 contrat_fin: 2028-03-01
 carriere: 2024-...
-ceinture_image: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e7778a5-52dd-46c1-a857-2c4770678fd8/dl6xke3-11a4e451-89d7-4e0f-aca8-90c7789545ca.png/v1/fill/w_1280,h_519/catch_attack___diamond_championship_by_thetitorup_dl6xke3-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTE5IiwicGF0aCI6Ii9mLzBlNzc3OGE1LTUyZGQtNDZjMS1hODU3LTJjNDc3MDY3OGZkOC9kbDZ4a2UzLTExYTRlNDUxLTg5ZDctNGUwZi1hY2E4LTkwYzc3ODk1NDVjYS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.9WcurGmgU8kQzrJ63B3cGW5lbSbAgJRdre6P8WqJTkA
-ceinture_lien: /pages/championships/diamond-championship.html
-ceinture_nom: Ring Championship
-ordre_champion: 70
 biographie: "<p>0lys est une jeune étoile montante connue pour sa vivacité et sa créativité sur le ring. Avec un style technique et aérien, il\_excelle dans les moments décisifs, surprenant souvent ses adversaires avec des contres imprévus.</p>\n<p>- A formé une équipe mémorable avec Excess Ritalin, remportant plusieurs victoires.</p>\n<p>- A participé à des matchs dynamiques dans la division tag-team, se distinguant par son agilité.</p>\n<p>- A eu des segments backstage humoristiques, renforçant sa popularité auprès du public.</p>"
 historique: []
 sections:
@@ -48,7 +44,7 @@ sections:
               durable, servant souvent de catalyseur aux storylines midcard.</p>
             _block: texte
         espace: false
-  - titre: Diamond Champion (2026-...)
+  - titre: Diamond Champion et Retrait du titre (2026-2027)
     colonnes:
       - blocs:
           - texte: >-
@@ -70,7 +66,7 @@ sections:
               Ascension, le 10 Octobre, puis à AfterShock le 19 Octobre. Il le
               bat encore le 30 Novembre dans l'Iron League. Lors de AfterShock
               du 14 Décembre, 0lys conserve le Diamond Championship face à
-              Phenom.</p>
+              Phenom. Le 2 Janvier 2027, le Diamond Championship est officiellement retiré : 0lys en est le dernier champion, après un règne de 103 jours.</p>
             _block: texte
         espace: false
   - titre: Rivalité avec Fraga Rousakis (2026-...)

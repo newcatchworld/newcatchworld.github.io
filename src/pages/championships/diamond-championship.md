@@ -4,10 +4,12 @@ vignette_adresse: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e77
 ordre: 80
 sections: []
 regnes:
+- separateur: Titre retiré le 2 janvier 2027
 - champion: 0lys
   debut: '2026-09-21'
   evenement: AfterShock
-  texte: 0lys a remporté le Diamond Championship en battant Phenom lors d'AfterShock.
+  jours: 103
+  texte: 0lys a remporté le Diamond Championship en battant Phenom lors d'AfterShock. Il en est le dernier champion.
 - champion: Phenom
   debut: '2026-08-03'
   evenement: AfterShock
